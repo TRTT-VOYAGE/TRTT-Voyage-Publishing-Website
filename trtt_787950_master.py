@@ -126,7 +126,6 @@ def _affiliate_list() -> str:
     """List the Amazon Picks hub, configured general CTA, and travel partners."""
     items = [
         ("TRTT Voyage Amazon Picks — six approved items", "https://www.trttvoyage.com/p/amazon-picks.html"),
-        ("Amazon travel essentials", AMAZON_LINK),
         ("Aviasales flight comparison", AFFILIATES["aviasales"]),
         ("Klook activities and experiences", AFFILIATES["klook"]),
         ("Airalo travel eSIM options", AFFILIATES["airalo"]),
