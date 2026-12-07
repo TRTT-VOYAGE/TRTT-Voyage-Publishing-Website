@@ -25,5 +25,5 @@ for(const file of listHtml(dist)){
 const builtIndex=path.join(dist,'index.html');
 if(!fs.existsSync(builtIndex))throw new Error('Build failed: dist/index.html was not created.');
 const html=fs.readFileSync(builtIndex,'utf8');
-for(const [needle,message] of [['TRTT','brand missing'],['VOYAGE','TRTT Voyage branding missing'],['787950 LOCKED','marker missing'],['https://cocvghuj-trtt-news-bot.vercel.app','Travel Tools link missing'],['Private Vault is intentionally excluded from the public GitHub Pages build.','public vault exclusion notice missing'],['hero-flight.svg','hero plane-and-city artwork missing']])if(!html.includes(needle))throw new Error('Build failed: '+message+'.');
+for(const [needle,message] of [['TRTT','brand missing'],['VOYAGE','TRTT Voyage branding missing'],['787950 LOCKED','marker missing'],['https://trttvoyage.vercel.app','Travel Tools link missing'],['Private Vault is intentionally excluded from the public GitHub Pages build.','public vault exclusion notice missing'],['hero-flight.svg','hero plane-and-city artwork missing']])if(!html.includes(needle))throw new Error('Build failed: '+message+'.');
 console.log('Build verified: TRTT Voyage homepage, marker and public assets are present.');

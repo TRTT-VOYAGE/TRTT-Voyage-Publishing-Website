@@ -12,7 +12,7 @@
   if (document.getElementById("trtt-menu-loader")) return;
   var script = document.createElement("script");
   script.id = "trtt-menu-loader";
-  script.src = "https://cocvghuj-trtt-news-bot.vercel.app/trtt-blog-menu.js";
+  script.src = "https://trttvoyage.vercel.app/trtt-blog-menu.js";
   script.async = true;
   script.onerror = function () {
     if (window.console && console.warn) console.warn("TRTT navigation could not be loaded.");

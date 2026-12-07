@@ -5,7 +5,7 @@
   var STYLE_ID = "trtt-final-menu-styles";
   var scriptUrl = document.currentScript && document.currentScript.src
     ? document.currentScript.src
-    : "https://cocvghuj-trtt-news-bot.vercel.app/trtt-blog-menu.js";
+    : "https://trttvoyage.vercel.app/trtt-blog-menu.js";
   var configUrl = new URL("blog-control.json", scriptUrl).href;
 
   function hideLegacyLeftMenu() {
@@ -50,7 +50,7 @@
         { label: "Home", url: "/" },
         { label: "Latest News", url: "/search/label/TRTT%20News" },
         { label: "Europe Travel", url: "/search/label/Europe%20Travel" },
-        { label: "Travel Tools", url: "https://cocvghuj-trtt-news-bot.vercel.app/super-app.html" },
+        { label: "Travel Tools", url: "https://trttvoyage.vercel.app/super-app.html" },
         { label: "About", url: "/p/about-us.html" }
       ];
     }

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var BASE = "https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@ab12821c5b78c4e044a3bfb35d664c26f0b603a8/trtt-control/";
+  var BASE = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@ab12821c5b78c4e044a3bfb35d664c26f0b603a8/trtt-control/";
   var VERSION = "106-universe-room-pinned-20261112";
 
   function loadCss() {
@@ -16,7 +16,7 @@
         return;
       }
       css.setAttribute("data-trtt-fallback", "1");
-      css.href = "https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@main/trtt-control/trtt-app-106.css?v=" + VERSION;
+      css.href = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@main/trtt-control/trtt-app-106.css?v=" + VERSION;
     };
     (document.head || document.documentElement).appendChild(css);
   }
@@ -33,7 +33,7 @@
         return;
       }
       app.setAttribute("data-trtt-fallback", "1");
-      app.src = "https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@main/trtt-control/trtt-app-106.js?v=" + VERSION;
+      app.src = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@main/trtt-control/trtt-app-106.js?v=" + VERSION;
     };
     (document.head || document.documentElement).appendChild(app);
   }

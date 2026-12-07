@@ -9,7 +9,7 @@ module.exports = async function handler(req, res) {
   if (!auth.ok) return res.status(auth.status).json({ error: auth.error });
   try {
     const url = new URL(req.url, "https://command-center.local");
-    const repository = url.searchParams.get("repository") || "Cocvghuj/Cocvghuj-trtt-news-bot";
+    const repository = url.searchParams.get("repository") || "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website";
     await appendAuditEvent({ action: "github.read", resource: repository, status: "requested", summary: "Read-only GitHub repository metadata requested." });
     const data = await getRepositoryMetadata(repository);
     await appendAuditEvent({ action: "github.read", resource: repository, status: "completed", summary: "GitHub repository metadata retrieved." });

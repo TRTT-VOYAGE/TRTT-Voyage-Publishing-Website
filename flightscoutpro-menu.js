@@ -9,7 +9,7 @@
 
   var scriptUrl = document.currentScript && document.currentScript.src
     ? document.currentScript.src
-    : "https://cocvghuj-trtt-news-bot.vercel.app/flightscoutpro-menu.js";
+    : "https://trttvoyage.vercel.app/flightscoutpro-menu.js";
   var base = new URL(".", scriptUrl);
   var configUrl = new URL("flightscoutpro-control.json", base).href;
   var cssUrl = new URL("assets/css/flightscoutpro-theme.css", base).href;

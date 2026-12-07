@@ -1,6 +1,6 @@
 # TRTT UNIVERSE-এর নেতৃত্ব ও প্রযুক্তিগত কাঠামো প্রকাশ
 
-![TRTT UNIVERSE leadership and technology framework](https://raw.githubusercontent.com/Cocvghuj/Cocvghuj-trtt-news-bot/main/assets/trtt-leadership-framework.svg)
+![TRTT UNIVERSE leadership and technology framework](https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/assets/trtt-leadership-framework.svg)
 
 **সানলুরি, সার্ডিনিয়া, ইতালি** — TRTT UNIVERSE প্রকল্পের নেতৃত্ব, প্রকাশনা-সংক্রান্ত অনুমোদন, কৃত্রিম বুদ্ধিমত্তাভিত্তিক উন্নয়ন, তথ্য যাচাই এবং ওপেন-সোর্স সংস্করণ নিয়ন্ত্রণের জন্য একটি সমন্বিত কাঠামো তুলে ধরেছে।
 

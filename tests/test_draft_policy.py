@@ -40,7 +40,7 @@ class DraftOnlyPolicyTests(unittest.TestCase):
             "<img src=\"https://images.unsplash.com/",
             "787950 LOCKED", "EC 261/2004", "Ghost-SIM = eSIM",
             "Sanluri", "Sardinia", "Cagliari", "Bergamo",
-            "https://cocvghuj-trtt-news-bot.vercel.app",
+            "https://trttvoyage.vercel.app",
             "https://www.trttvoyage.com/p/amazon-picks.html",
             "aviasales.tpo.lv/Fb8U9yav?marker=787950",
             "klook.tpo.lv/TWKnemhz?marker=787950",
@@ -61,7 +61,7 @@ class DraftOnlyPolicyTests(unittest.TestCase):
         self.assertIn("RV_ALLOWED_HOSTS", vault)
         self.assertIn("rv-ai-question", vault)
         self.assertIn("rv-ai-ask", vault)
-        self.assertIn("https://cocvghuj-trtt-news-bot.vercel.app/api/answer", vault)
+        self.assertIn("https://trttvoyage.vercel.app/api/answer", vault)
         self.assertIn("trttnews24bd.blogspot.com", vault)
         self.assertIn("trttnews24bd.com", vault)
         self.assertIn("www.trttnews24bd.com", vault)

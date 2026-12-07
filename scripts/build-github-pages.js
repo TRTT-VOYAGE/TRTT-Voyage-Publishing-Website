@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'dist-pages');
-const repo = process.env.GITHUB_REPOSITORY || 'TRTT-VOYAGE/Cocvghuj-trtt-news-bot';
+const repo = process.env.GITHUB_REPOSITORY || 'TRTT-VOYAGE/TRTT-Voyage-Publishing-Website';
 const [owner, repository] = repo.split('/');
 if (!owner || !repository) throw new Error('GITHUB_REPOSITORY must be owner/name.');
 const BASE_PATH = '/' + repository + '/';

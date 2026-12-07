@@ -20,7 +20,7 @@ HISTORY_FILE = ROOT / "drafted_history.txt"
 TIME_ZONE = ZoneInfo("Europe/Rome")
 BATCH_SIZE = 1
 MARKER = "787950 LOCKED"
-LIVE_APP = "https://cocvghuj-trtt-news-bot.vercel.app"
+LIVE_APP = "https://trttvoyage.vercel.app"
 AFFILIATES = {
     "aviasales": "https://aviasales.tpo.lv/Fb8U9yav?marker=787950",
     "klook": "https://klook.tpo.lv/TWKnemhz?marker=787950",
@@ -75,7 +75,7 @@ def append_history(key: str) -> None:
     temporary.replace(HISTORY_FILE)
 
 
-def _load_today_route() -> tuple[dict[str, Any], dict[str, Any]]:
+def _load_today_route() -> tuple[dict[str, Any], dict[str, Any] | None]:
     today = target_date()
     if not QUEUE_FILE.is_file() or QUEUE_FILE.stat().st_size == 0:
         raise AssertionError(f"30-day queue is missing or empty: {QUEUE_FILE}")
@@ -97,8 +97,10 @@ def _load_today_route() -> tuple[dict[str, Any], dict[str, Any]]:
         raise AssertionError(f"Queue must contain exactly one entry for {today}; found {len(matches)}.")
     entry = matches[0]
     route = entry.get("route")
+    if entry.get("status") == "pending" and route is None:
+        return queue, None
     if entry.get("status") != "ready" or not isinstance(route, dict):
-        raise AssertionError(f"No route is ready for {today}; refusing to invent a route or draft.")
+        raise AssertionError(f"Queue entry for {today} must be ready with a route or pending without one.")
     required = ("from", "to", "iata_from", "iata_to", "date", "price", "airline", "category")
     missing = [field for field in required if not str(route.get(field, "")).strip()]
     if missing:
@@ -362,9 +364,12 @@ def _require_configuration() -> str:
 
 def main() -> int:
     run_started = time.monotonic()
-    blog_id = _require_configuration()
     queue, route = _load_today_route()
     today = target_date()
+    if route is None:
+        print(f"SKIP: No source-verified route is queued for {today}; no Blogger connection or draft was attempted.")
+        return 0
+    blog_id = _require_configuration()
     history = load_history()
     if any(item.startswith(today + " | ") for item in history):
         print(f"SKIP: A daily draft was already confirmed for {today}; one-draft-per-day guard.")

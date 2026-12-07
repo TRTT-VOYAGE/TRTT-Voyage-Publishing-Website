@@ -1,11 +1,12 @@
 {
-  "name": "cocvghuj-trtt-news-bot",
+  "name": "trttvoyage-publishing",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "build": "node build.js",
     "test:command-center": "node --test tests/command-center*.test.js",
     "test:legacy": "node --check trtt-blog-menu.js && node tests/test-trtt-blog-menu.js && node scripts/validate-answer-engine.js && node scripts/validate-control-assets.js",
-    "test": "npm run test:command-center && npm run test:legacy"
+    "test:identity": "node --test tests/brand-identity.test.js",
+    "test": "npm run test:command-center && npm run test:legacy && npm run test:identity"
   }
 }

@@ -10,13 +10,13 @@ body: JSON.stringify({
       content: `
 TASK: PUSH DESIGN TO GITHUB
 
-Create a complete index.html for https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/
+Create a complete index.html for https://www.trttvoyage.com/
 
 REQUIREMENTS:
 - Use Tailwind CSS CDN: https://cdn.tailwindcss.com
-- Title: Cocvghuj TRTT News Bot - Sanluri Sardinia Live
+- Title: TRTT Voyage Publishing Hub - Sanluri Sardinia Live
 - Hero: Roksana Boutique - Marker 787950 - Sanluri
-- 3 product cards with Buy Now button linking to https://cocvghuj.github.io/
+- 3 product cards with Buy Now button linking to https://www.trttvoyage.com/
 - SEO: meta description, alt tags, schema markup
 - Footer: Last updated ${new Date().toISOString()} - Marker 787950
 - Design: Modern, mobile responsive, gradient, Italian colors

@@ -10,7 +10,7 @@
   var MARKER = "787950";
   var BLOG = "https://trttnews24bd.blogspot.com";
   var FEED = BLOG + "/feeds/posts/default";
-  var VERCEL = "https://cocvghuj-trtt-news-bot.vercel.app/?marker=787950";
+  var VERCEL = "https://trttvoyage.vercel.app/?marker=787950";
   var DISCLOSURE = "Disclosure: As an Amazon Associate and Travelpayouts partner, TRTT Voyage earns from qualifying purchases.";
   var CREDIT = "Built by Cocvghuj on GitHub";
   var TEAM_CREDIT = "Made With Muse. Instruction from Muse. Fixed by ChatGPT.";
@@ -620,7 +620,7 @@
 
   function addVercelDisclosureCredit(body) {
     var exists = Array.from(body.querySelectorAll("a[href]")).some(function (link) {
-      return link.href.indexOf("cocvghuj-trtt-news-bot.vercel.app") !== -1;
+      return link.href.indexOf("trttvoyage.vercel.app") !== -1;
     });
     if (!exists) {
       var card = element("p", "trtt-enh-vercel");

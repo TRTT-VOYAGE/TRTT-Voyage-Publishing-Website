@@ -1,6 +1,6 @@
 # Blogger Static Pages Setup Guide — TRTT Voyage
 
-This repository contains English-language page source templates for TRTT Voyage. The legacy source directory `pages/trttnews24bd/` is intentionally retained as an internal integration identifier so existing mappings are not broken. It is not the public brand name.
+This repository contains English-language page source templates for TRTT Voyage. The legacy source directory `pages/trttnews24bd/` is retained as an internal integration identifier so existing mappings are not broken; it is not the public brand name.
 
 ## TRTT Voyage page sources
 - `pages/trttnews24bd/about-us.html` — About Us
@@ -8,16 +8,16 @@ This repository contains English-language page source templates for TRTT Voyage.
 - `pages/trttnews24bd/privacy-policy.html` — Privacy Notice
 - `pages/trttnews24bd/disclaimer.html` — Disclaimer and Affiliate Disclosure
 
-The root static-site pages are also maintained at `about.html`, `contact.html`, `privacy.html`, and `disclaimer.html`.
+Root static-site pages are also maintained at `about.html`, `contact.html`, `privacy.html`, and `disclaimer.html`.
 
 ## Public identity
 - Brand: [TRTT Voyage](https://trttvoyage.com)
-- Owner: Engr. Abu Taher
-- GitHub: [@Cocvghuj](https://github.com/Cocvghuj)
-- GitHub organization: [Trttvoyage](https://github.com/Trttvoyage)
+- Owner: Abu Taher
+- GitHub owner: [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE)
+- Publishing source: [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
 
 ## Separate project boundary
-FlightScoutPro has its own source pages under `pages/flightscoutpro/`. Those pages, ownership details, credentials, and publishing workflows are separate. Do not copy FlightScoutPro contact details or branding into TRTT Voyage pages.
+FlightScoutPro has its own source pages under `pages/flightscoutpro/`. Those pages, ownership details and publishing workflows are separate. Do not copy FlightScoutPro contact details or branding into TRTT Voyage pages.
 
 ## Installation and publishing boundary
 These files are source templates. Updating a GitHub file does not prove that a Blogger page has been installed or updated. The Blogger content-sync workflow is currently disabled. The Owner must review and manually approve Blogger changes.

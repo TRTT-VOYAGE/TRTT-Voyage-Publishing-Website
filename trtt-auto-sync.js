@@ -16,15 +16,15 @@
     MARKER: '787950',
     PIN: '7879',
     BLOG_NAME: 'trttnews24bd',
-    SUPERSTORE_URL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/?marker=787950',
-    ROKSANA_FINAL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/roksana-boutique-final.html',
-    ROKSANA_STORE: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/roksana-nila-cloths-store.html',
-    GUIDE_URL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/blog/ultimate-europe-travel-guide-2026.html',
+    SUPERSTORE_URL: 'https://trttvoyage.vercel.app/?marker=787950',
+    ROKSANA_FINAL: null,
+    ROKSANA_STORE: null,
+    GUIDE_URL: 'https://trttvoyage.vercel.app/blog/ultimate-europe-travel-guide-2026.html',
     BLOG_URL: 'https://trttnews24bd.blogspot.com',
     FLIGHTSCOUT_URL: 'https://flightscoutpro.blogspot.com',
-    GITHUB_REPO: 'https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot',
+    GITHUB_REPO: 'https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website',
     HERO_IMAGE: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80',
-    LOGO_URL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/trtt-original-logo.jpeg'
+    LOGO_URL: 'https://trttvoyage.vercel.app/trtt-voyage-logo.svg'
   };
 
   let userCountry = 'it';
@@ -229,7 +229,7 @@
       a.style.cursor = 'default';
     });
 
-    document.querySelectorAll('a[href*="cocvghuj-trtt-news-bot.vercel.app"]').forEach(a => {
+    document.querySelectorAll('a[href*="trttvoyage.vercel.app"]').forEach(a => {
       a.href = CONFIG.SUPERSTORE_URL;
       a.setAttribute('target', '_blank');
       a.setAttribute('rel', 'noopener');
@@ -256,7 +256,7 @@
         TRTT News 24 BD participates in verified travel affiliate programs (Aviasales, Airalo, Kiwitaxi, Amazon) under <strong>Marker ${CONFIG.MARKER}</strong>. Please review our Privacy Policy for details.
       </div>
       <div style="display:flex; gap:8px; align-items:center;">
-        <a href="https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/privacy.html" target="_blank" style="color: #93c5fd; text-decoration: underline; font-size: 11px;">Privacy Policy</a>
+        <a href="https://trttvoyage.vercel.app/privacy.html" target="_blank" style="color: #93c5fd; text-decoration: underline; font-size: 11px;">Privacy Policy</a>
         <button id="trtt-accept-cookie" style="background: #FFD700; color: #0f172a; font-weight: 800; border: none; padding: 7px 16px; border-radius: 6px; cursor: pointer; font-size: 11px;">
           Accept &amp; Continue
         </button>
@@ -370,10 +370,9 @@
                style="background:#FFD700; color:#000000; font-weight:900; font-size:13px; padding:11px 22px; border-radius:12px; text-decoration:none; box-shadow:0 4px 15px rgba(255,215,0,0.3);">
               🚀 Launch SuperStore Hub (21 Tools) &rarr;
             </a>
-            <a href="${CONFIG.ROKSANA_FINAL}" target="_blank" rel="noopener"
-               style="background:#21262d; color:#FFD700; font-weight:800; font-size:12px; padding:10px 16px; border-radius:12px; text-decoration:none; border:1px solid #30363d;">
-              ❤️ Roksana Boutique Final
-            </a>
+            <span aria-disabled="true" title="Destination not verified" style="background:#21262d; color:#8b949e; font-weight:700; font-size:12px; padding:10px 16px; border-radius:12px; border:1px solid #30363d;">
+              ❤️ Boutique catalogue link pending verification
+            </span>
           </div>
         </div>
 

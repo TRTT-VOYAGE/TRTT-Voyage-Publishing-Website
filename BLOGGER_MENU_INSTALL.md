@@ -9,8 +9,8 @@ The public TRTT Voyage homepage already has a Blogger menu. **Do not add a dupli
 After the owner-reviewed menu-loader PR is merged and the production assets are verified, the existing HTML/JavaScript gadget should reference these production assets:
 
 ```html
-<link rel="stylesheet" href="https://cocvghuj-trtt-news-bot-git-main-trtt6.vercel.app/trtt-theme.css">
-<script defer src="https://cocvghuj-trtt-news-bot-git-main-trtt6.vercel.app/trtt-blog-menu.js"></script>
+<link rel="stylesheet" href="https://trttvoyage.vercel.app/trtt-theme.css">
+<script defer src="https://trttvoyage.vercel.app/trtt-blog-menu.js"></script>
 ```
 
 Do not install a feature-branch Preview URL as a permanent Blogger asset. If the existing gadget already contains the verified URLs, do not duplicate or re-add it.

@@ -1,7 +1,7 @@
 (function(){
 "use strict";
-var ROOT="trtt-future-world",STYLE="trtt-future-world-ui",CSS_URL="https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@0c378219ddf06794e30114ad6ba7372e032debc6/trtt-future-blog.css";
-var HUB="https://cocvghuj-trtt-news-bot.vercel.app/";
+var ROOT="trtt-future-world",STYLE="trtt-future-world-ui",CSS_URL="https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@0c378219ddf06794e30114ad6ba7372e032debc6/trtt-future-blog.css";
+var HUB="https://trttvoyage.vercel.app/";
 var LINKS=[
  {title:"About Us",desc:"Who we are, what we believe and why we travel",href:"/p/about-us.html"},
  {title:"TRTT Voyage Hub",desc:"Your gateway to tools, routes and the wider TRTT world",href:HUB,external:true}

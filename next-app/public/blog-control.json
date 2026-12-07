@@ -23,17 +23,17 @@
     {
       "id": "marketplace",
       "label": "Travel Marketplace",
-      "href": "https://cocvghuj-trtt-news-bot.vercel.app/#marketplace"
+      "href": "https://trttvoyage.vercel.app/#marketplace"
     },
     {
       "id": "map",
       "label": "Map Explorer",
-      "href": "https://cocvghuj-trtt-news-bot.vercel.app/#marketplace"
+      "href": "https://trttvoyage.vercel.app/#marketplace"
     },
     {
       "id": "flight-scout",
       "label": "Flight Scout Pro",
-      "href": "https://cocvghuj-trtt-news-bot.vercel.app/flight-scout-pro"
+      "href": "https://trttvoyage.vercel.app/flight-scout-pro"
     },
     {
       "id": "news",
