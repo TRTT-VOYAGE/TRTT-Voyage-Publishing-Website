@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRTT VOYAGE | SMART EU261 AUTO-DISTANCE & LEGAL PROOF ENGINE</title>
+<style>
+  :root {
+    --bg-dark: #09090b;
+    --panel-bg: #121216;
+    --fire-orange: #ff5500;
+    --fire-gold: #ffaa00;
+    --cyan-glow: #00f0ff;
+    --emerald: #10b981;
+    --border-color: #27272a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  body {
+    background-color: var(--bg-dark);
+    color: #f4f4f5;
+    padding: 20px;
+    background-image: radial-gradient(circle at 50% 0%, rgba(255, 85, 0, 0.14), transparent 60%);
+  }
+  .engine-box {
+    max-width: 960px;
+    margin: 0 auto;
+    background: var(--panel-bg);
+    border: 1px solid var(--fire-orange);
+    border-radius: 10px;
+    box-shadow: 0 0 35px rgba(255, 85, 0, 0.18);
+    overflow: hidden;
+  }
+  .header {
+    background: linear-gradient(90deg, #18181b, #2a1205, #18181b);
+    padding: 22px;
+    border-bottom: 1px solid var(--fire-orange);
+    text-align: center;
+  }
+  .header h1 { color: var(--fire-gold); font-size: 1.45rem; letter-spacing: 1px; }
+  .header p { color: var(--cyan-glow); font-size: 0.85rem; margin-top: 6px; font-family: monospace; }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 22px;
+  }
+  @media (max-width: 680px) { .form-grid { grid-template-columns: 1fr; } }
+
+  .input-group { display: flex; flex-direction: column; gap: 6px; }
+  .input-group label { font-size: 0.85rem; color: #a1a1aa; font-weight: bold; }
+  .input-group input, .input-group select {
+    background: #18181b;
+    border: 1px solid var(--border-color);
+    color: #fff;
+    padding: 11px 12px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+  }
+  .input-group input:focus, .input-group select:focus { border-color: var(--fire-orange); }
+
+  .distance-preview {
+    grid-column: 1 / -1;
+    background: #0d0d10;
+    border: 1px dashed var(--cyan-glow);
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 0.95rem;
+    color: var(--cyan-glow);
+  }
+
+  .btn-verify {
+    grid-column: 1 / -1;
+    background: linear-gradient(45deg, var(--fire-orange), #cc2200);
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+  .btn-verify:hover { box-shadow: 0 0 22px rgba(255, 85, 0, 0.55); }
+
+  /* Result Panel */
+  .result-panel {
+    display: none;
+    padding: 22px;
+    border-top: 1px solid var(--border-color);
+    background: #0d0d10;
+  }
+  .verdict-card {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid var(--emerald);
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+  .verdict-card.ineligible {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: #ef4444;
+  }
+  .amount-badge {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: var(--fire-gold);
+    margin: 6px 0;
+  }
+  .airline-box {
+    background: #18181b;
+    border: 1px solid var(--fire-gold);
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .airline-box a {
+    color: #000;
+    background: var(--fire-gold);
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.82rem;
+  }
+  .letter-box {
+    background: #050505;
+    border: 1px solid #333;
+    padding: 16px;
+    border-radius: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.85rem;
+    color: #e4e4e7;
+    white-space: pre-wrap;
+    line-height: 1.55;
+    margin-top: 10px;
+  }
+  .action-btns { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .btn-sub {
+    background: #27272a;
+    color: var(--cyan-glow);
+    border: 1px solid var(--cyan-glow);
+    padding: 9px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+  .btn-sub:hover { background: var(--cyan-glow); color: #000; }
+  .footer-note {
+    text-align: center;
+    padding: 14px;
+    font-size: 0.8rem;
+    color: #71717a;
+    border-top: 1px solid var(--border-color);
+  }
+</style>
+</head>
+<body>
+
+<div class="engine-box">
+  <div class="header">
+    <h1>👑 TRUTH FIRST — SMART EU261 AUTO-DISTANCE & PROOF ENGINE</h1>
+    <p>HAVERSINE GPS DISTANCE + STATUTORY LAW + DIRECT AIRLINE PORTAL | TRTT VOYAGE OS</p>
+  </div>
+
+  <div class="form-grid">
+    <div class="input-group">
+      <label>Passenger Full Name</label>
+      <input type="text" id="p-name" placeholder="e.g. Abu Taher">
+    </div>
+    <div class="input-group">
+      <label>Select Airline</label>
+      <select id="airline-select">
+        <option value="ITA Airways|https://ita-airways.com">ITA Airways (AZ)</option>
+        <option value="Ryanair|https://ryanair.com">Ryanair (FR)</option>
+        <option value="Wizz Air|https://wizzair.com">Wizz Air (W6)</option>
+        <option value="Lufthansa|https://lufthansa.com">Lufthansa (LH)</option>
+        <option value="Emirates|https://emirates.com">Emirates (EK)</option>
+        <option value="Qatar Airways|https://qatarairways.com">Qatar Airways (QR)</option>
+        <option value="Turkish Airlines|https://turkishairlines.com">Turkish Airlines (TK)</option>
+        <option value="British Airways|https://britishairways.com">British Airways (BA)</option>
+        <option value="EasyJet|https://easyjet.com">EasyJet (U2)</option>
+        <option value="Other Airline|https://europa.eu">Other Airline (EU Official Portal)</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label>Departure Airport</label>
+      <select id="dep-airport" onchange="updateLiveDistance()"></select>
+    </div>
+    <div class="input-group">
+      <label>Arrival Airport</label>
+      <select id="arr-airport" onchange="updateLiveDistance()"></select>
+    </div>
+
+    <div class="input-group">
+      <label>Flight Number & Booking Ref (PNR)</label>
+      <input type="text" id="f-num" placeholder="e.g. AZ1582 / PNR: X9K2LP">
+    </div>
+    <div class="input-group">
+      <label>Flight Date</label>
+      <input type="date" id="f-date">
+    </div>
+
+    <div class="input-group" style="grid-column: 1 / -1;">
+      <label>Disruption Type & Delay at Final Destination</label>
+      <select id="disruption">
+        <option value="eligible">Delayed 3+ Hours at Arrival</option>
+        <option value="eligible">Flight Cancelled (< 14 Days Notice)</option>
+        <option value="eligible">Denied Boarding (Overbooked)</option>
+        <option value="extraordinary">Cancelled due to Extreme Weather / War / ATC Strike</option>
+        <option value="under3">Delayed Less Than 3 Hours</option>
+      </select>
+    </div>
+
+    <div class="distance-preview" id="live-dist-box">
+      📡 GPS RADAR: Select Departure & Arrival Airports to Calculate Exact Distance...
+    </div>
+
+    <button class="btn-verify" onclick="generateProof()">⚡ CALCULATE EXACT KM & GENERATE LEGAL PROOF</button>
+  </div>
+
+  <div class="result-panel" id="result-panel">
+    <div class="verdict-card" id="verdict-card">
+      <div id="verdict-title" style="font-weight: bold; font-size: 1.1rem;"></div>
+      <div class="amount-badge" id="comp-amount"></div>
+      <div id="verdict-desc" style="font-size: 0.88rem; color: #d4d4d8;"></div>
+    </div>
+
+    <div id="letter-section">
+      <div class="airline-box">
+        <div>
+          <strong style="color: var(--fire-gold);">🎯 DIRECT AIRLINE CLAIM PORTAL:</strong>
+          <span id="selected-airline-name" style="color: #fff;"></span>
+        </div>
+        <a id="airline-link" href="#" target="_blank">OPEN OFFICIAL CLAIM FORM ↗</a>
+      </div>
+
+      <strong style="color: var(--fire-gold); font-size: 0.9rem;">📜 VERIFIED EU261 LEGAL CLAIM LETTER (READY TO SUBMIT):</strong>
+      <div class="letter-box" id="claim-letter"></div>
+      <div class="action-btns">
+        <button class="btn-sub" onclick="copyLetter()">📋 COPY LEGAL CLAIM</button>
+        <button class="btn-sub" onclick="downloadProof()">⬇️ DOWNLOAD PROOF (.TXT)</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    ⚖️ Haversine Great-Circle Distance Formula + <strong>Regulation (EC) No 261/2004</strong> | Built by <strong>ASHES KING (TRTT VOYAGE)</strong>
+  </div>
+</div>
+
+<script>
+  // Major Global & European Airports Database [Name, Lat, Lon]
+  const airports = {
+    "CAG": ["Cagliari Elmas, Italy (CAG)", 39.2515, 9.0543],
+    "FCO": ["Rome Fiumicino, Italy (FCO)", 41.8003, 12.2389],
+    "MXP": ["Milan Malpensa, Italy (MXP)", 45.6301, 8.7231],
+    "LIN": ["Milan Linate, Italy (LIN)", 45.4451, 9.2767],
+    "VCE": ["Venice Marco Polo, Italy (VCE)", 45.5053, 12.3519],
+    "NAP": ["Naples International, Italy (NAP)", 40.8860, 14.2908],
+    "BLQ": ["Bologna Guglielmo Marconi, Italy (BLQ)", 44.5354, 11.2887],
+    "DAC": ["Dhaka Hazrat Shahjalal, Bangladesh (DAC)", 23.8433, 90.3978],
+    "CGP": ["Chattogram Shah Amanat, Bangladesh (CGP)", 22.2496, 91.8133],
+    "LHR": ["London Heathrow, UK (LHR)", 51.4700, -0.4543],
+    "STN": ["London Stansted, UK (STN)", 51.8850, 0.2350],
+    "CDG": ["Paris Charles de Gaulle, France (CDG)", 49.0097, 2.5479],
+    "FRA": ["Frankfurt Airport, Germany (FRA)", 50.0379, 8.5622],
