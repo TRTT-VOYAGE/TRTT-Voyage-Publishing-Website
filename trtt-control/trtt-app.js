@@ -76,7 +76,7 @@
     frame.loading = "eager";
     frame.referrerPolicy = "strict-origin-when-cross-origin";
     frame.setAttribute("allow", "clipboard-write");
-    frame.src = "https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@029dc213ca60e9e90390aeb7a74a1fb141cfd92f/trtt-control/trtt-universe-thinking-room-106.html";
+    frame.src = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@029dc213ca60e9e90390aeb7a74a1fb141cfd92f/trtt-control/trtt-universe-thinking-room-106.html";
 
     shell.appendChild(frame);
     shell.appendChild(close);
@@ -165,7 +165,7 @@
     { name: "KKday", cat: "Experiences", domain: "kkday.com", icon: "🗺️", url: "https://kkday.tpo.lv/JaAfTgGF?marker=787950", desc: "Curated local experiences, island hopping, and authentic travel activities." },
     { name: "Radical Storage", cat: "Luggage", domain: "radicalstorage.com", icon: "🧳", url: "https://radicalstorage.tpo.lv/WkGqxIsD?marker=787950", desc: "Secure luggage storage near train stations, airports, and city hubs worldwide." },
     { name: "Amazon Flight Gear", cat: "Travel Gear", domain: "amazon.com", icon: "🎒", url: "https://amzn.to/4shg6Hn?marker=787950", desc: "Curated flight backpacks, carry-on bags, power banks, and accessories." },
-    { name: "SuperStore Portal", cat: "21-in-1 Hub", domain: "vercel.app", icon: "🚀", url: "https://cocvghuj-trtt-news-bot.vercel.app/?marker=787950", desc: "Complete 21-in-1 travel dashboard uniting all verified tools under one roof." }
+    { name: "SuperStore Portal", cat: "21-in-1 Hub", domain: "vercel.app", icon: "🚀", url: "https://trttvoyage.vercel.app/?marker=787950", desc: "Complete 21-in-1 travel dashboard uniting all verified tools under one roof." }
   ];
 
   var QUICK_PROMPTS = [
@@ -444,7 +444,7 @@
       ovContent.appendChild(loadingBox);
 
       // Call the production Vercel Answer Engine with proper question payload
-      fetch("https://cocvghuj-trtt-news-bot.vercel.app/api/answer", {
+      fetch("https://trttvoyage.vercel.app/api/answer", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ question: query })
@@ -489,7 +489,7 @@
           var srcGrid = node("div", "trtt-sources-grid");
           sources.slice(0, 4).forEach(function (s) {
             var sc = node("a", "trtt-source-card");
-            var sourceUrl = safeExternalUrl(s.url) || "https://cocvghuj-trtt-news-bot.vercel.app/?marker=787950";
+            var sourceUrl = safeExternalUrl(s.url) || "https://trttvoyage.vercel.app/?marker=787950";
             sc.href = sourceUrl;
             sc.target = "_blank";
             sc.rel = "noopener noreferrer";
