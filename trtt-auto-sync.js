@@ -224,7 +224,9 @@
           'https://amzn.to/4tmjVeR',
           'https://amzn.to/4j6yfVj'
         ];
-        if (!approvedAmazonLinks.some(url => a.href.startsWith(url))) {
+        const currentAmazonUrl = new URL(a.href);
+        const approvedAmazonPaths = new Set(approvedAmazonLinks.map(url => new URL(url).pathname));
+        if (currentAmazonUrl.hostname !== 'amzn.to' || !approvedAmazonPaths.has(currentAmazonUrl.pathname)) {
           a.href = 'https://www.trttvoyage.com/p/amazon-picks.html';
         }
       } else {
