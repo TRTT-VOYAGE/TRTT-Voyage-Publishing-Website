@@ -6,10 +6,16 @@ const path = require("node:path");
 const html = fs.readFileSync(path.join(__dirname, "..", "ashes-king-command-center.html"), "utf8");
 
 test("Ashes King page uses public GitHub API endpoints and displays only public telemetry", () => {
-  assert.match(html, /api\.github\.com\/users\/TRTT-VOYAGE/);
-  assert.match(html, /events\/public\?per_page=5/);
+  assert.match(html, /const API="https:\/\/api\.github\.com"/);
+  assert.match(html, /API\+"\/users\/TRTT-VOYAGE"/);
+  assert.match(html, /API\+"\/users\/TRTT-VOYAGE\/events\/public\?per_page=5"/);
   assert.match(html, /public_repos/);
   assert.match(html, /followers/);
+});
+
+test("public GitHub polling stays below the unauthenticated hourly request budget", () => {
+  assert.match(html, /setInterval\(sync,300000\)/);
+  assert.match(html, /refreshes every 5 minutes/);
 });
 
 test("page does not mislabel every GitHub event as automated GitOps", () => {
