@@ -1,0 +1,34 @@
+"use strict";
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const html = fs.readFileSync(path.join(__dirname, "..", "ashes-king-command-center.html"), "utf8");
+
+test("Ashes King page uses public GitHub API endpoints and displays only public telemetry", () => {
+  assert.match(html, /api\.github\.com\/users\/TRTT-VOYAGE/);
+  assert.match(html, /events\/public\?per_page=5/);
+  assert.match(html, /public_repos/);
+  assert.match(html, /followers/);
+});
+
+test("page does not mislabel every GitHub event as automated GitOps", () => {
+  assert.match(html, /not assumed to be automated/);
+  assert.match(html, /not a complete audit log/);
+});
+
+test("audio starts only from an explicit user click and has a stop control", () => {
+  assert.match(html, /drum-btn.*addEventListener\("click"/s);
+  assert.match(html, /STOP WAR DRUMS/);
+  assert.doesNotMatch(html, /autoplay/i);
+});
+
+test("terminal renders untrusted input as text, not HTML", () => {
+  assert.match(html, /document\.createTextNode/);
+  assert.doesNotMatch(html, /terminal\.innerHTML/);
+});
+
+test("page includes accessible labels and reduced-motion support", () => {
+  assert.match(html, /aria-live/);
+  assert.match(html, /prefers-reduced-motion/);
+});
