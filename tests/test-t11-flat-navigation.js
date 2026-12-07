@@ -47,7 +47,7 @@ assert.deepEqual(labels, [
 ]);
 assert.equal(links.length, 7, "primary menu must stay compact");
 assert.ok(
-  hrefs.includes("https://cocvghuj-trtt-news-bot.vercel.app/?marker=787950"),
+  hrefs.includes("https://trttvoyage.vercel.app/?marker=787950"),
   "existing Travel Tools URL and marker must be preserved"
 );
 assert.match(html, /aria-controls="primary-nav"/, "mobile toggle must still control the menu");
