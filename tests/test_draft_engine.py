@@ -143,6 +143,24 @@ class DraftEngineRegressionTests(unittest.TestCase):
             self.assertIs(call["isDraft"], True)
             self.assertIn("2026-11-07 | Cagliari to Bergamo | 2026-11-07", history_path.read_text(encoding="utf-8"))
 
+    def test_main_skips_pending_route_without_blogger_credentials_or_connection(self):
+        fixed_now = datetime(2026, 12, 7, 12, 0, tzinfo=ZoneInfo("Europe/Rome"))
+        queue = make_queue(fixed_now)
+        queue["days"][0] = {"date": "2026-12-07", "status": "pending", "route": None}
+        with tempfile.TemporaryDirectory() as directory:
+            queue_path = Path(directory) / "30days.json"
+            queue_path.write_text(json.dumps(queue), encoding="utf-8")
+            with (
+                mock.patch.object(engine, "QUEUE_FILE", queue_path),
+                mock.patch.object(engine, "publish_date", return_value=fixed_now),
+                mock.patch.object(engine, "build", side_effect=AssertionError("Must not connect to Blogger")),
+                mock.patch.dict(os.environ, {}, clear=True),
+            ):
+                output = io.StringIO()
+                with redirect_stdout(output):
+                    self.assertEqual(engine.main(), 0)
+            self.assertIn("SKIP: No source-verified route is queued", output.getvalue())
+
     def test_daily_guard_skips_a_second_draft_for_the_same_date(self):
         fixed_now = datetime(2026, 11, 7, 12, 0, tzinfo=ZoneInfo("Europe/Rome"))
         with tempfile.TemporaryDirectory() as directory:
