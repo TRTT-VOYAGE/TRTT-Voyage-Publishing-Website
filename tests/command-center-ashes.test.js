@@ -43,3 +43,8 @@ test("page includes accessible labels and reduced-motion support", () => {
 test("TRTT Voyage homepage exposes a direct navigation link to the ASHES KING command center", () => {
   assert.ok(homepage.includes('href="/ashes-king-command-center.html"'));
 });
+
+test("GitHub Pages explicit public allowlist includes the ASHES KING command-center page", () => {
+  const pagesBuild = fs.readFileSync(path.join(__dirname, "..", "scripts", "build-github-pages.js"), "utf8");
+  assert.ok(pagesBuild.includes("'ashes-king-command-center.html'"));
+});
