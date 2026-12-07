@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="ASHES KING — an interactive audio-code command center with public GitHub activity and an original browser-generated war-drum soundscape.">
+<title>ASHES KING | Integrated Audio-Code Command Center</title>
+<style>
+:root{color-scheme:dark;--bg:#09090b;--panel:#121216;--panel2:#18181b;--line:#34343b;--fire:#ff5500;--gold:#ffaa00;--ash:#a1a1aa;--cyan:#00e5ff;--green:#34d399}
+*{box-sizing:border-box}body{margin:0;padding:clamp(12px,3vw,28px);background:radial-gradient(ellipse at 50% 0,rgba(255,85,0,.18),transparent 55%),var(--bg);color:#f4f4f5;font:15px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}
+main{max-width:1120px;margin:auto;border:1px solid var(--fire);border-radius:14px;background:var(--panel);overflow:hidden;box-shadow:0 0 32px #ff550022}
+header{padding:22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:linear-gradient(100deg,#18181b,#301305,#18181b);border-bottom:1px solid var(--fire)}
+h1{font-size:clamp(1.15rem,3vw,1.7rem);line-height:1.3;color:var(--gold);margin:0;text-shadow:0 0 12px #ffaa0055}
+header p{margin:7px 0 0;color:var(--cyan);font-size:.82rem}.status{border:1px solid var(--gold);border-radius:99px;padding:6px 12px;color:var(--gold);font-size:.75rem}
+.audio{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 22px;background:#0d0d10;border-bottom:1px solid var(--line)}
+.audio strong{color:var(--gold)}.audio small{display:block;color:var(--ash);margin-top:3px}
+button{font:inherit;cursor:pointer;border:1px solid var(--gold);border-radius:7px;padding:10px 15px;background:#292016;color:var(--gold);font-weight:700}
+button.primary{background:linear-gradient(135deg,#ff5500,#a51d00);border-color:#ff6b22;color:white}
+button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+button:disabled{opacity:.55;cursor:wait}
+.visualizer{display:flex;align-items:end;gap:4px;height:34px}.bar{width:5px;height:5px;background:var(--gold);border-radius:3px}.visualizer.playing .bar{animation:pulse .5s ease-in-out infinite alternate}.bar:nth-child(2n){animation-delay:.12s}.bar:nth-child(3n){animation-delay:.24s}@keyframes pulse{to{height:30px}}
+.grid{display:grid;grid-template-columns:minmax(250px,.85fr) minmax(0,1.5fr);gap:18px;padding:20px}
+.card{min-width:0;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:17px}
+h2{font-size:.98rem;color:var(--fire);margin:0 0 13px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.stat{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed #35353b}.stat span:first-child{color:var(--ash)}.value{color:var(--cyan);font-weight:700;text-align:right}
+.links a{display:block;color:var(--cyan);margin:8px 0;text-decoration:none}.links a:hover{text-decoration:underline}
+.muted{color:var(--ash);font-size:.82rem}.feed{height:280px;overflow:auto;background:#050505;border:1px solid #333;border-radius:7px;padding:12px;font-size:.82rem}
+.event{padding:9px 0;border-bottom:1px solid #242424;overflow-wrap:anywhere}.event a{color:var(--gold)}.event time{color:#71717a;font-size:.72rem;display:block}
+.terminal{height:210px;overflow:auto;background:#050505;border:1px solid #333;border-radius:7px;padding:12px;color:var(--green);font-size:.82rem}
+.terminal p{margin:0 0 7px;overflow-wrap:anywhere}.terminal .tag{color:var(--gold)}
+.command{display:flex;gap:8px;margin-top:10px}.command input{min-width:0;flex:1;background:#09090b;border:1px solid var(--fire);border-radius:7px;padding:10px;color:white;font:inherit}
+footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid var(--line);color:var(--ash);font-size:.78rem}footer b{color:var(--fire)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.feed{height:240px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><h1>🔥 ASHES KING — INTEGRATED AUDIO-CODE COMMAND CENTER 👑</h1><p>DR-DK SOVEREIGN AI OS · TRTT VOYAGE · RISE FROM ASHES</p></div>
+ <span class="status" id="system-status">● PUBLIC DATA · READY</span>
+</header>
+<section class="audio" aria-label="Original audio engine">
+ <div><strong>⚔️ ASHES &amp; ECHOES — ORIGINAL WAR-DRUM ENGINE</strong><small id="audio-status">Standby · Sound begins only after your click</small></div>
+ <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><div class="visualizer" id="visualizer" aria-hidden="true"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div><button class="primary" id="drum-btn" type="button">▶ IGNITE WAR DRUMS</button></div>
+</section>
+<div class="grid">
+ <section class="card">
+  <h2>📊 PUBLIC GITHUB TELEMETRY</h2>
+  <div class="stat"><span>Account</span><span class="value">TRTT-VOYAGE</span></div>
+  <div class="stat"><span>Public repositories</span><span class="value" id="repo-count">Loading…</span></div>
+  <div class="stat"><span>Followers</span><span class="value" id="follower-count">Loading…</span></div>
+  <div class="stat"><span>Last checked</span><span class="value" id="last-checked">Not checked</span></div>
+  <p class="muted" id="telemetry-note">Public GitHub API · refreshes every 60 seconds · events are not assumed to be automated.</p>
+  <div class="links"><a href="https://github.com/TRTT-VOYAGE" target="_blank" rel="noopener noreferrer">↗ TRTT-VOYAGE on GitHub</a><a href="https://trttvoyage.com" target="_blank" rel="noopener noreferrer">↗ TRTT Voyage Portal</a></div>
+ </section>
+ <section class="card">
+  <h2>🛰️ LATEST FIVE PUBLIC GITHUB EVENTS</h2>
+  <div class="feed" id="event-feed" aria-live="polite"><p class="muted">Connecting to the public GitHub Events API…</p></div>
+  <p class="muted">These are public account events, not a complete audit log or proof that a bot/automation performed the action.</p>
+  <button id="sync-btn" type="button">↻ SYNC PUBLIC DATA</button>
+ </section>
+ <section class="card" style="grid-column:1/-1">
+  <h2>🖥️ INTERACTIVE ASHES TERMINAL</h2>
+  <div class="terminal" id="terminal" role="log" aria-live="polite"><p><span class="tag">[BOOT]</span> ASHES KING terminal initialized.</p><p><span class="tag">[TRUTH]</span> Public data only. No private GitHub access or write actions.</p><p><span class="tag">[HELP]</span> Try: ashes, rules, sync, help</p></div>
+  <form class="command" id="command-form"><input id="cmd-input" maxlength="80" autocomplete="off" placeholder="Type ashes, rules, sync, or help…" aria-label="Terminal command"><button type="submit">EXEC</button></form>
+ </section>
+</div>
+<footer><b>THE RULES:</b> My Life, My Business, My Love! No Cheating, Only Proof. · Powered by TRTT VOYAGE</footer>
+</main>
+<script>
+"use strict";
+(() => {
+ const $ = (id) => document.getElementById(id);
+ const terminal = $("terminal");
+ function log(tag,message){const p=document.createElement("p");const t=document.createElement("span");t.className="tag";t.textContent="["+tag+"] ";p.append(t,document.createTextNode(String(message)));terminal.append(p);terminal.scrollTop=terminal.scrollHeight;}
+ const API="https://api.github.com";
+ async function sync(){
+  $("sync-btn").disabled=true;$("system-status").textContent="● SYNCING PUBLIC DATA";
+  try{
+   const headers={Accept:"application/vnd.github+json"};
+   const [userResponse,eventResponse]=await Promise.all([
+    fetch(API+"/users/TRTT-VOYAGE",{headers,cache:"no-store"}),
+    fetch(API+"/users/TRTT-VOYAGE/events/public?per_page=5",{headers,cache:"no-store"})
+   ]);
+   if(!userResponse.ok)throw new Error("GitHub user API returned HTTP "+userResponse.status);
+   if(!eventResponse.ok)throw new Error("GitHub events API returned HTTP "+eventResponse.status);
+   const user=await userResponse.json();const events=await eventResponse.json();
+   $("repo-count").textContent=Number.isInteger(user.public_repos)?user.public_repos:"Unavailable";
+   $("follower-count").textContent=Number.isInteger(user.followers)?user.followers:"Unavailable";
+   $("last-checked").textContent=new Date().toLocaleTimeString();
+   const feed=$("event-feed");feed.replaceChildren();
+   if(!Array.isArray(events)||events.length===0){const p=document.createElement("p");p.textContent="No public events returned.";feed.append(p);}
+   else events.slice(0,5).forEach(event=>{
+    const item=document.createElement("div");item.className="event";
+    const time=document.createElement("time");time.textContent=new Date(event.created_at).toLocaleString();
+    const label=document.createElement("strong");label.textContent=String(event.type||"Unknown event")+" · ";
+    const link=document.createElement("a");const repo=event.repo&&event.repo.name?event.repo.name:"Unknown repository";link.href="https://github.com/"+encodeURIComponent(repo.split("/")[0])+"/"+encodeURIComponent(repo.split("/")[1]||"");link.target="_blank";link.rel="noopener noreferrer";link.textContent=repo;
+    item.append(time,label,link);feed.append(item);
+   });
+   $("system-status").textContent="● PUBLIC DATA SYNCED";log("PROOF","Public account metadata and latest events refreshed.");
+  }catch(error){$("system-status").textContent="● DATA UNAVAILABLE";$("telemetry-note").textContent="GitHub public API could not be reached: "+error.message;log("WARN",error.message);}
+  finally{$("sync-btn").disabled=false;}
+ }
+ $("sync-btn").addEventListener("click",sync);
+ $("command-form").addEventListener("submit",event=>{
+  event.preventDefault();const input=$("cmd-input");const command=input.value.trim().toLowerCase();if(!command)return;
+  log("CMD","> "+command);
+  if(command==="ashes")log("KING","Banned in November, Back in December! RISE FROM ASHES 🔥🦅");
+  else if(command==="rules")log("THE-RULES","Truth First. No cheating, only proof. Respect people. Never claim an unverified action.");
+  else if(command==="sync")sync();
+  else if(command==="help")log("HELP","Available commands: ashes, rules, sync, help.");
+  else log("OS","Unknown command. Type help.");
+  input.value="";
+ });
+ let audioContext=null,oscillator=null,gain=null,beatTimer=null,playing=false;
+ function stopAudio(){if(beatTimer)clearInterval(beatTimer);beatTimer=null;if(gain){gain.gain.setTargetAtTime(0,audioContext.currentTime,.04);}if(oscillator){try{oscillator.stop(audioContext.currentTime+.2);}catch{}oscillator=null;}playing=false;$("visualizer").classList.remove("playing");$("drum-btn").textContent="▶ IGNITE WAR DRUMS";$("audio-status").textContent="Standby";}
+ function hit(){
+  if(!audioContext||audioContext.state!=="running")return;
+  const osc=audioContext.createOscillator(),amp=audioContext.createGain(),now=audioContext.currentTime;
+  osc.type="sine";osc.frequency.setValueAtTime(105,now);osc.frequency.exponentialRampToValueAtTime(38,now+.22);
+  amp.gain.setValueAtTime(.0001,now);amp.gain.exponentialRampToValueAtTime(.42,now+.008);amp.gain.exponentialRampToValueAtTime(.0001,now+.32);
+  osc.connect(amp);amp.connect(audioContext.destination);osc.start(now);osc.stop(now+.34);
+ }
+ $("drum-btn").addEventListener("click",async()=>{
+  if(playing){stopAudio();return;}
+  try{
+   const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)throw new Error("Web Audio is not supported in this browser.");
+   audioContext=audioContext||new AudioContextClass();await audioContext.resume();playing=true;hit();beatTimer=setInterval(hit,620);
+   $("visualizer").classList.add("playing");$("drum-btn").textContent="■ STOP WAR DRUMS";$("audio-status").textContent="Playing original synthesized drum rhythm · click stop to end";
+  }catch(error){stopAudio();$("audio-status").textContent=error.message;}
+ });
+ sync();const refreshTimer=setInterval(sync,60000);
+ window.addEventListener("pagehide",()=>{clearInterval(refreshTimer);stopAudio();},{once:true});
+})();
+</script>
+</body>
+</html>
