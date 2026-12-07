@@ -16,15 +16,15 @@
     MARKER: '787950',
     PIN: '7879',
     BLOG_NAME: 'trttnews24bd',
-    SUPERSTORE_URL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/?marker=787950',
-    ROKSANA_FINAL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/roksana-boutique-final.html',
-    ROKSANA_STORE: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/roksana-nila-cloths-store.html',
-    GUIDE_URL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/blog/ultimate-europe-travel-guide-2026.html',
+    SUPERSTORE_URL: 'https://cocvghuj.github.io/TRTT-Voyage-Publishing-Website/?marker=787950',
+    ROKSANA_FINAL: 'https://cocvghuj.github.io/TRTT-Voyage-Publishing-Website/roksana-boutique-final.html',
+    ROKSANA_STORE: 'https://cocvghuj.github.io/TRTT-Voyage-Publishing-Website/roksana-nila-cloths-store.html',
+    GUIDE_URL: 'https://cocvghuj.github.io/TRTT-Voyage-Publishing-Website/blog/ultimate-europe-travel-guide-2026.html',
     BLOG_URL: 'https://trttnews24bd.blogspot.com',
     FLIGHTSCOUT_URL: 'https://flightscoutpro.blogspot.com',
-    GITHUB_REPO: 'https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot',
+    GITHUB_REPO: 'https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website',
     HERO_IMAGE: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80',
-    LOGO_URL: 'https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/trtt-original-logo.jpeg'
+    LOGO_URL: 'https://cocvghuj.github.io/TRTT-Voyage-Publishing-Website/trtt-original-logo.jpeg'
   };
 
   let userCountry = 'it';
@@ -256,7 +256,7 @@
         TRTT News 24 BD participates in verified travel affiliate programs (Aviasales, Airalo, Kiwitaxi, Amazon) under <strong>Marker ${CONFIG.MARKER}</strong>. Please review our Privacy Policy for details.
       </div>
       <div style="display:flex; gap:8px; align-items:center;">
-        <a href="https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/privacy.html" target="_blank" style="color: #93c5fd; text-decoration: underline; font-size: 11px;">Privacy Policy</a>
+        <a href="https://cocvghuj.github.io/TRTT-Voyage-Publishing-Website/privacy.html" target="_blank" style="color: #93c5fd; text-decoration: underline; font-size: 11px;">Privacy Policy</a>
         <button id="trtt-accept-cookie" style="background: #FFD700; color: #0f172a; font-weight: 800; border: none; padding: 7px 16px; border-radius: 6px; cursor: pointer; font-size: 11px;">
           Accept &amp; Continue
         </button>
