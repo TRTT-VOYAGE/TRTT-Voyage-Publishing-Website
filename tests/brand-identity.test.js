@@ -32,14 +32,14 @@ test('Answer Engine deployment docs use the canonical repository identity', () =
 
 test('active GitHub repository references use the canonical owner and repository', () => {
   for (const content of [hubGuide, copilotPrompt, appPage, autoSync]) {
-    assert.match(content, /TRTT-VOYAGE\\/TRTT-Voyage-Publishing-Website|github\\.com\\/TRTT-VOYAGE/);
-    assert.doesNotMatch(content, /github\\.com\\/Cocvghuj/i);
+    assert.ok(content.includes('TRTT-VOYAGE/TRTT-Voyage-Publishing-Website') || content.includes('github.com/TRTT-VOYAGE'));
+    assert.doesNotMatch(content, /github\.com\/Cocvghuj/i);
   }
 });
 
 test('publishing prompt uses the public TRTT Voyage website, not the retired profile', () => {
   const prompt = fs.readFileSync(path.join(root, 'bot.js'), 'utf8');
-  assert.match(prompt, /https:\\/\\/www\\.trttvoyage\\.com\\//);
+  assert.ok(prompt.includes('https://www.trttvoyage.com/'));
   assert.doesNotMatch(prompt, /Cocvghuj/i);
 });
 
