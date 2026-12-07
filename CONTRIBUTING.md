@@ -1,44 +1,47 @@
-# Contributing to TRTT VoyageHub & Roksana Boutique
+# Contributing to TRTT Voyage
 
-Thank you for your interest in contributing to the **TRTT VoyageHub SuperStore & Roksana Nila Boutique** repository!
-
-This project is dedicated to providing high-speed, transparent travel utilities, consumer rights assistance under European law (EC 261/2004), and authentic Bengali boutique fashion.
+Thank you for helping improve **TRTT Voyage**, the independent travel, publishing and digital-tools project.
 
 ---
 
 ## Code of Conduct
-All contributors and participants are expected to adhere to our [Code of Conduct](./CODE_OF_CONDUCT.md). Please treat all members of the community with utmost respect and empathy.
 
----
+All contributors are expected to follow the [Code of Conduct](./CODE_OF_CONDUCT.md). Be respectful, constructive and transparent.
 
-## How Can You Contribute?
+## How to contribute
 
-### 1. Reporting Bugs
-- Search existing [Issues](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot/issues) to verify if the issue has already been reported.
-- If not, create a new issue using our **Bug Report** template.
-- Include reproduction steps, browser/system specifications, and screenshots if applicable.
+### Report a bug
+Search the [repository issues](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/issues) first. Include reproducible steps, expected and actual behavior, and relevant environment details. Do not include credentials or private personal data.
 
-### 2. Suggesting Enhancements & New Tools
-- We welcome suggestions for new travel tools, flight deals calculators, and design improvements.
-- Open an issue using the **Feature Request** template.
+### Suggest an improvement
+Open a feature request in this repository. Explain the user problem, proposed outcome and any privacy, licensing or operational implications.
 
-### 3. Pull Requests (PRs)
-- Fork the repository and create a descriptive feature branch from `main`.
-- Adhere to our existing clean coding patterns (HTML5, Tailwind CSS, TypeScript, and Python 3.11).
-- Ensure all affiliate links maintain the approved tracking marker: `787950 LOCKED`.
-- Run local builds (`npm run build`) before submitting to verify that files in `dist/` compile cleanly.
-- Submit your Pull Request detailing your changes.
+### Submit a pull request
+1. Create a descriptive feature branch from `main`.
+2. Keep the change scoped and preserve existing content and integrations.
+3. Run the relevant tests and `npm run build`.
+4. Record any checks that could not be run as **NOT TESTED**.
+5. Explain the change, evidence and production boundaries in the PR.
 
----
+The approved affiliate marker `787950 LOCKED` must be preserved where affiliate integration requires it. Do not add credentials or private account data.
 
-## Editorial & Content Guidelines
-- **E-E-A-T Compliance:** All travel articles and logistical insights must reflect genuine field experience and consumer transparency.
-- **Privacy (GDPR):** Never commit personal contact data, customer orders, or credentials into public files. All sensitive values must use GitHub Secrets.
+## Editorial and content standards
 
----
+- Date and source-check factual/news content.
+- Distinguish verified facts from commentary and AI-assisted drafts.
+- Preserve image, font, code and article provenance.
+- Disclose affiliate relationships clearly near applicable links.
+- A draft or merged source file is not proof of a live Blogger publication.
+
+## Ownership and project identity
+
+- Public brand: **TRTT Voyage**.
+- GitHub owner: [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE).
+- Canonical source repository: [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website).
+- Founder and repository owner: **Abu Taher**.
+
+Technical legacy identifiers may remain where existing workflows or deployed integrations still depend on them. Do not rename or remove those identifiers without a compatibility audit.
 
 ## Contact
-For direct questions or collaboration:
-- **Lead Developer:** Abu Taher ([@Cocvghuj](https://github.com/Cocvghuj))
-- **Email:** engrtaher2017@gmail.com
-- **Jurisdiction:** Sanluri, South Sardinia, Italy & Dhaka, Bangladesh
+
+For collaboration, use the repository's [GitHub issues](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/issues) or the official links in the [README](./README.md).
