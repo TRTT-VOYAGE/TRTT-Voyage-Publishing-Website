@@ -1,0 +1,46 @@
+name: DR-DK AI Video & News Studio
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'  # প্রতি ২ ঘণ্টা পরপর অটোমেটিক চলবে
+  workflow_dispatch:       # ম্যানুয়ালি রান করার বাটন
+
+permissions:
+  contents: write
+
+jobs:
+  generate-and-publish-video:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Sovereign Repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install System Fonts & FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu
+
+      - name: Install Python Dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run DR-DK Video Studio Engine
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python studio_engine.py
+
+      - name: Commit State Proof (Truth First)
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "DR-DK Sovereign Bot"
+          git add last_video_id.txt
+          git commit -m "🎬 Video Studio Proof: Updated last published video ID" || exit 0
+          git push
