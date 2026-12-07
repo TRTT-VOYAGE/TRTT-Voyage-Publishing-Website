@@ -163,12 +163,44 @@
       "description": "City luggage-storage locations"
     },
     {
-      "id": "amazon-flight-gear",
-      "name": "Amazon Travel Essentials",
+      "id": "travelpayouts-core",
+      "name": "Travelpayouts Partner Network",
+      "network": "direct",
+      "category": "Travel booking network",
+      "url": "https://tpo.lv/?marker=787950",
+      "description": "Travelpayouts partner network landing page"
+    },
+    {
+      "id": "booking-hotels",
+      "name": "Booking.com Hotels",
+      "network": "direct",
+      "category": "Hotels",
+      "url": "https://www.booking.com/?aid=787950&marker=787950",
+      "description": "Hotel search and accommodation options"
+    },
+    {
+      "id": "aviasales-hotels",
+      "name": "Aviasales Hotels",
+      "network": "direct",
+      "category": "Hotels",
+      "url": "https://www.aviasales.com/hotels/?marker=787950",
+      "description": "Hotel search through Aviasales"
+    },
+    {
+      "id": "airalo-hotels",
+      "name": "Airalo",
+      "network": "direct",
+      "category": "eSIM & connectivity",
+      "url": "https://www.airalo.com/?marker=787950",
+      "description": "Airalo website and eSIM information"
+    },
+    {
+      "id": "amazon-picks",
+      "name": "Amazon Picks — six approved items",
       "network": "amazon-associates",
-      "category": "Travel essentials",
-      "url": "https://amzn.to/4shg6Hn?marker=787950",
-      "description": "Travel accessories and flight essentials"
+      "category": "Amazon Associates",
+      "url": "https://www.trttvoyage.com/p/amazon-picks.html",
+      "description": "Hub for the six owner-approved Amazon product links"
     }
   ]
 }
