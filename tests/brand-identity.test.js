@@ -26,7 +26,6 @@ const runtimePaths = [
   'scripts/draft_news.py',
   'scripts/validate-answer-engine.js',
   'api/command-center/github-repo.js',
-  'scripts/build-github-pages.js',
   'about.html',
   'contact.html',
   'latest_travel_news.html',
