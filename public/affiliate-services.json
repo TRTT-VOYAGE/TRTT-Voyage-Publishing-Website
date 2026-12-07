@@ -201,6 +201,294 @@
       "category": "Amazon Associates",
       "url": "https://www.trttvoyage.com/p/amazon-picks.html",
       "description": "Hub for the six owner-approved Amazon product links"
+    },
+    {
+      "id": "aviasales-nov30",
+      "name": "Aviasales — updated link",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://aviasales.tpo.lv/LLbLTymw?marker=787950",
+      "description": "Flight search and route comparison"
+    },
+    {
+      "id": "klook-nov30",
+      "name": "Klook — updated link",
+      "network": "travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://klook.tpo.lv/ECszEI4n?marker=787950",
+      "description": "Tours and local activities"
+    },
+    {
+      "id": "yesim-nov30",
+      "name": "Yesim — updated link",
+      "network": "travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://yesim.tpo.lv/oBpDlHIB?marker=787950",
+      "description": "Travel eSIM plans"
+    },
+    {
+      "id": "kiwitaxi-nov30",
+      "name": "KiwiTaxi — updated link",
+      "network": "travelpayouts",
+      "category": "Airport transfers",
+      "url": "https://kiwitaxi.tpo.lv/BZ6Jk3DB?marker=787950",
+      "description": "Airport transfer and ride booking"
+    },
+    {
+      "id": "localrent-nov30",
+      "name": "Localrent — updated link",
+      "network": "travelpayouts",
+      "category": "Car rental",
+      "url": "https://localrent.tpo.lv/vkHYKTkb?marker=787950",
+      "description": "Local car-rental providers"
+    },
+    {
+      "id": "travelpayouts-landing-nov30",
+      "name": "Travelpayouts — updated partner link",
+      "network": "travelpayouts",
+      "category": "Travel booking network",
+      "url": "https://tpo.lv/Vdz9laoh?marker=787950",
+      "description": "Travelpayouts partner landing page"
+    },
+    {
+      "id": "tiqets-nov30",
+      "name": "Tiqets — updated link",
+      "network": "travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://tiqets.tpo.lv/t1qGiSU0?marker=787950",
+      "description": "Museum and attraction tickets"
+    },
+    {
+      "id": "airhelp-plus-nov30",
+      "name": "AirHelp+ subscription",
+      "network": "travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://airhelp.tpo.lv/oDsTSipD?marker=787950",
+      "description": "AirHelp+ subscription offer"
+    },
+    {
+      "id": "airhelp-missed-connection-nov30",
+      "name": "AirHelp missed connection insurance",
+      "network": "travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://airhelp.tpo.lv/lwrc2rhc?marker=787950",
+      "description": "Missed-connection insurance offer"
+    },
+    {
+      "id": "airhelp-us-nov30",
+      "name": "AirHelp+ US",
+      "network": "travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://airhelp.tpo.lv/0leqr0LK?marker=787950",
+      "description": "AirHelp+ US offer"
+    },
+    {
+      "id": "gocity-nov30",
+      "name": "Go City — updated link",
+      "network": "travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://gocity.tpo.lv/ie9SfSi1?marker=787950",
+      "description": "City passes and attractions"
+    },
+    {
+      "id": "economybookings-nov30",
+      "name": "EconomyBookings — updated link",
+      "network": "travelpayouts",
+      "category": "Car rental",
+      "url": "https://economybookings.tpo.lv/GR0RF3Na?marker=787950",
+      "description": "Car-rental booking"
+    },
+    {
+      "id": "bikesbooking-nov30",
+      "name": "BikesBooking",
+      "network": "travelpayouts",
+      "category": "Vehicle rental",
+      "url": "https://bikesbooking.tpo.lv/4yuKSJBK?marker=787950",
+      "description": "Bike and motorbike rentals"
+    },
+    {
+      "id": "qeeq-nov30",
+      "name": "QEEQ — updated link",
+      "network": "travelpayouts",
+      "category": "Car rental",
+      "url": "https://qeeq.tpo.lv/w2Kz1rY2?marker=787950",
+      "description": "Car-rental booking"
+    },
+    {
+      "id": "wegotrip-nov30",
+      "name": "WeGoTrip",
+      "network": "travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://wegotrip.tpo.lv/RTqzrqnC?marker=787950",
+      "description": "Audio tours and travel experiences"
+    },
+    {
+      "id": "auto-europe-nov30",
+      "name": "Auto Europe",
+      "network": "travelpayouts",
+      "category": "Car rental",
+      "url": "https://autoeurope.tpo.lv/69QiMTCS?marker=787950",
+      "description": "Car-rental comparison and booking"
+    },
+    {
+      "id": "radical-storage-nov30",
+      "name": "Radical Storage — updated link",
+      "network": "travelpayouts",
+      "category": "Luggage storage",
+      "url": "https://radicalstorage.tpo.lv/20ZD2gCy?marker=787950",
+      "description": "Luggage storage locations"
+    },
+    {
+      "id": "intui-nov30",
+      "name": "Intui — updated link",
+      "network": "travelpayouts",
+      "category": "Airport transfers",
+      "url": "https://intui.tpo.lv/hIWNopsW?marker=787950",
+      "description": "Airport transfer services"
+    },
+    {
+      "id": "compensair-nov30",
+      "name": "Compensair — updated link",
+      "network": "travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://compensair.tpo.lv/V5XYe3D8?marker=787950",
+      "description": "Flight compensation claims"
+    },
+    {
+      "id": "saily-nov30",
+      "name": "Saily — updated link",
+      "network": "travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://saily.tpo.lv/iVdEFv3R?marker=787950",
+      "description": "Travel eSIM plans"
+    },
+    {
+      "id": "kkday-nov30",
+      "name": "KKday — updated link",
+      "network": "travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://kkday.tpo.lv/uWaD3sgW?marker=787950",
+      "description": "Tours and travel experiences"
+    },
+    {
+      "id": "kiwi-uk-nov30",
+      "name": "Kiwi.com — United Kingdom",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/yW5FfJE7?marker=787950",
+      "description": "Kiwi.com flight link for united kingdom"
+    },
+    {
+      "id": "kiwi-us-nov30",
+      "name": "Kiwi.com — United States",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/tQYiNXZp?marker=787950",
+      "description": "Kiwi.com flight link for united states"
+    },
+    {
+      "id": "kiwi-fi-nov30",
+      "name": "Kiwi.com — Finland",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/BQmK3jcN?marker=787950",
+      "description": "Kiwi.com flight link for finland"
+    },
+    {
+      "id": "kiwi-it-nov30",
+      "name": "Kiwi.com — Italy",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/4my2bxiv?marker=787950",
+      "description": "Kiwi.com flight link for italy"
+    },
+    {
+      "id": "kiwi-da-nov30",
+      "name": "Kiwi.com — Denmark",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/rdZnTwN4?marker=787950",
+      "description": "Kiwi.com flight link for denmark"
+    },
+    {
+      "id": "kiwi-de-nov30",
+      "name": "Kiwi.com — Germany",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/YhQtD71z?marker=787950",
+      "description": "Kiwi.com flight link for germany"
+    },
+    {
+      "id": "kiwi-last-minute-nov30",
+      "name": "Kiwi.com — Last-minute flights",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/hrOaeUes?marker=787950",
+      "description": "Kiwi.com flight link for last-minute flights"
+    },
+    {
+      "id": "kiwi-country-to-country-nov30",
+      "name": "Kiwi.com — Country-to-country flights",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/Cx2zJyqH?marker=787950",
+      "description": "Kiwi.com flight link for country-to-country flights"
+    },
+    {
+      "id": "kiwi-fr-nov30",
+      "name": "Kiwi.com — France",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/obZFXBy7?marker=787950",
+      "description": "Kiwi.com flight link for france"
+    },
+    {
+      "id": "kiwi-es-nov30",
+      "name": "Kiwi.com — Spain",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/rGJhTpBJ?marker=787950",
+      "description": "Kiwi.com flight link for spain"
+    },
+    {
+      "id": "kiwi-br-nov30",
+      "name": "Kiwi.com — Brazil",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/Y67XEqFv?marker=787950",
+      "description": "Kiwi.com flight link for brazil"
+    },
+    {
+      "id": "kiwi-pl-nov30",
+      "name": "Kiwi.com — Poland",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/LJURWLT6?marker=787950",
+      "description": "Kiwi.com flight link for poland"
+    },
+    {
+      "id": "kiwi-nl-nov30",
+      "name": "Kiwi.com — Netherlands",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/w7aSNoKS?marker=787950",
+      "description": "Kiwi.com flight link for netherlands"
+    },
+    {
+      "id": "kiwi-in-nov30",
+      "name": "Kiwi.com — India",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/gv6j6hpL?marker=787950",
+      "description": "Kiwi.com flight link for india"
+    },
+    {
+      "id": "kiwi-cz-nov30",
+      "name": "Kiwi.com — Czechia",
+      "network": "travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/vZq26l6w?marker=787950",
+      "description": "Kiwi.com flight link for czechia"
     }
   ]
 }
