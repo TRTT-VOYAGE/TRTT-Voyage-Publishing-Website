@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-var ROOT="trtt-future-world",STYLE="trtt-future-world-ui",CSS_URL="https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@2e478198f620cdfd8522833c1a41860331d8deda/trtt-future-blog.css";
+var ROOT="trtt-future-world",STYLE="trtt-future-world-ui",CSS_URL="https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@2e478198f620cdfd8522833c1a41860331d8deda/trtt-future-blog.css";
 var HUB="https://cocvghuj-trtt-news-bot.vercel.app/?marker=787950";
 var LINKS=[
  {title:"Home",desc:"Return to the TRTT Voyage travel desk",href:"/"},
