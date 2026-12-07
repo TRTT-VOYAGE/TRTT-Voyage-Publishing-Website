@@ -13,6 +13,26 @@ const hubGuide = fs.readFileSync(path.join(root, 'docs/TRTT-CENTRAL-HUB-ARCHITEC
 const copilotPrompt = fs.readFileSync(path.join(root, 'COPILOT_ONE_SHOT_PROMPT.md'), 'utf8');
 const appPage = fs.readFileSync(path.join(root, 'next-app/app/page.tsx'), 'utf8');
 const autoSync = fs.readFileSync(path.join(root, 'trtt-auto-sync.js'), 'utf8');
+const runtimePaths = [
+  'trtt-app.js',
+  'trtt-loader.js',
+  'public/trtt-loader.js',
+  'trtt-app.css',
+  'trtt-control/trtt-loader.js',
+  'trtt-control/trtt-app.js',
+  'trtt-all-in-one.js',
+  'public/trtt-all-in-one.js',
+  'trtt-voyage-menu.js',
+  'scripts/draft_news.py',
+  'scripts/validate-answer-engine.js',
+  'api/command-center/github-repo.js',
+  'scripts/build-github-pages.js',
+  'about.html',
+  'contact.html',
+  'latest_travel_news.html',
+  'blogger-vault-embed.html'
+];
+const runtime = runtimePaths.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]);
 
 test('package metadata uses the canonical TRTT Voyage project name', () => {
   assert.equal(pkg.name, 'trttvoyage-publishing');
@@ -35,6 +55,29 @@ test('active GitHub repository references use the canonical owner and repository
     assert.ok(content.includes('TRTT-VOYAGE/TRTT-Voyage-Publishing-Website') || content.includes('github.com/TRTT-VOYAGE'));
     assert.doesNotMatch(content, /github\.com\/Cocvghuj/i);
   }
+});
+
+test('active runtime endpoints use the assigned canonical Vercel alias', () => {
+  for (const [file, content] of runtime) {
+    assert.doesNotMatch(content, /cocvghuj-trtt-news-bot\.vercel\.app/i, file);
+  }
+  assert.match(runtime.find(([file]) => file === 'trtt-voyage-menu.js')[1], /trttvoyage\.vercel\.app/);
+  assert.match(runtime.find(([file]) => file === 'scripts/validate-answer-engine.js')[1], /trttvoyage\.vercel\.app/);
+});
+
+test('CDN and raw GitHub loaders use the current repository path with their pinned refs intact', () => {
+  for (const file of ['trtt-app.js', 'trtt-loader.js', 'public/trtt-loader.js', 'trtt-app.css', 'trtt-control/trtt-loader.js', 'trtt-control/trtt-app.js']) {
+    const content = fs.readFileSync(path.join(root, file), 'utf8');
+    assert.match(content, /TRTT-VOYAGE\/TRTT-Voyage-Publishing-Website/, file);
+    assert.doesNotMatch(content, /Cocvghuj\/Cocvghuj-trtt-news-bot/i, file);
+  }
+});
+
+test('GitHub Pages compatibility URLs are isolated and documented as pending migration', () => {
+  assert.match(autoSync, /cocvghuj\.github\.io/i);
+  const pagesBuilder = fs.readFileSync(path.join(root, 'scripts/build-github-pages.js'), 'utf8');
+  assert.match(pagesBuilder, /cocvghuj\.github\.io/i);
+  assert.match(pagesBuilder, /TRTT-VOYAGE\/TRTT-Voyage-Publishing-Website/);
 });
 
 test('publishing prompt uses the public TRTT Voyage website, not the retired profile', () => {
