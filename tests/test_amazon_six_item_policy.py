@@ -2,6 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
+from config import AMAZON_LINK
 from trtt_787950_master import AMAZON_ITEMS, link_approved_amazon_mentions
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,7 +45,8 @@ class AmazonSixItemPolicyTests(unittest.TestCase):
 
     def test_draft_engine_uses_hub_for_general_amazon_call_to_action(self):
         source = (ROOT / "trtt_787950_master.py").read_text(encoding="utf-8")
-        self.assertIn("https://www.trttvoyage.com/p/amazon-picks.html", source)
+        self.assertIn("AMAZON_LINK", source)
+        self.assertEqual(AMAZON_LINK, "https://www.trttvoyage.com/p/amazon-picks.html")
         self.assertNotIn("https://amzn.to/4shg6Hn", source)
         self.assertIn("six approved items", source)
 
