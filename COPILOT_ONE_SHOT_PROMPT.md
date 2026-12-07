@@ -4,7 +4,7 @@ Copy the prompt below into GitHub Copilot Chat in Agent mode while this reposito
 
 ---
 
-You are working in `Cocvghuj/Cocvghuj-trtt-news-bot`, branch `main`. Complete the TRTT News 24 BD / Roksana Nila Answer Engine repository preparation as one focused task.
+You are working in `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`, branch `main`. Complete the TRTT News 24 BD / Roksana Nila Answer Engine repository preparation as one focused task.
 
 ## Read first
 1. `AGENTS.md`
