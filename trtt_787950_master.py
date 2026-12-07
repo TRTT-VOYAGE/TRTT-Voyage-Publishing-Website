@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-from config import AMAZON_LINK
+from config import AFFILIATE_SERVICES, AMAZON_LINK
 
 ROOT = Path(__file__).resolve().parent
 QUEUE_FILE = ROOT / "news" / "queue" / "30days.json"
@@ -21,12 +21,7 @@ TIME_ZONE = ZoneInfo("Europe/Rome")
 BATCH_SIZE = 1
 MARKER = "787950 LOCKED"
 LIVE_APP = "https://trttvoyage.vercel.app"
-AFFILIATES = {
-    "aviasales": "https://aviasales.tpo.lv/Fb8U9yav?marker=787950",
-    "klook": "https://klook.tpo.lv/TWKnemhz?marker=787950",
-    "airalo": "https://airalo.tpo.lv/ZZoQC7Mz?marker=787950",
-    "gettransfer": "https://gettransfer.tpo.lv/1u8zRU5s?marker=787950",
-}
+AFFILIATES = {service["id"]: service["url"] for service in AFFILIATE_SERVICES}
 
 
 def publish_date() -> datetime:
@@ -125,11 +120,15 @@ def _plain_word_count(content: str) -> int:
 def _affiliate_list() -> str:
     """List the Amazon Picks hub, configured general CTA, and travel partners."""
     items = [
-        ("TRTT Voyage Amazon Picks — six approved items", "https://www.trttvoyage.com/p/amazon-picks.html"),
+        ("TRTT Voyage Amazon Picks — six approved items", AMAZON_LINK),
         ("Aviasales flight comparison", AFFILIATES["aviasales"]),
         ("Klook activities and experiences", AFFILIATES["klook"]),
         ("Airalo travel eSIM options", AFFILIATES["airalo"]),
         ("GetTransfer airport transfers", AFFILIATES["gettransfer"]),
+        ("Yesim travel eSIM options", AFFILIATES["yesim-nov30"]),
+        ("Kiwitaxi airport transfers", AFFILIATES["kiwitaxi-nov30"]),
+        ("Localrent car rentals", AFFILIATES["localrent-nov30"]),
+        ("Tiqets attraction tickets", AFFILIATES["tiqets-nov30"]),
     ]
     return "<ul>" + "".join(
         (f'<li><a href="{html.escape(url, quote=True)}" rel="noopener">{label}</a></li>'
