@@ -265,7 +265,7 @@ var question=aiInput.value.trim();if(!question){aiStatus.textContent='Please ent
 if(question.length>2000){aiStatus.textContent='Maximum 2,000 characters.';return;}
 aiButton.disabled=true;aiResults.replaceChildren();aiStatus.textContent='Gemini ও OpenRouter-এ প্রশ্ন পাঠানো হচ্ছে…';
 try{
-var response=await fetch('https://cocvghuj-trtt-news-bot.vercel.app/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:question})});
+var response=await fetch('https://trttvoyage.vercel.app/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:question})});
 var payload=await response.json().catch(function(){return {};});
 if(!response.ok||!payload.ok){
 if(payload.errors){renderProvider('Gemini · Google Search grounding',payload.results&&payload.results.gemini,payload.errors.gemini);renderProvider('OpenRouter · Web Search',payload.results&&payload.results.openrouter,payload.errors.openrouter);aiStatus.textContent=payload.error||'One or more AI providers failed. See details below.';return;}
