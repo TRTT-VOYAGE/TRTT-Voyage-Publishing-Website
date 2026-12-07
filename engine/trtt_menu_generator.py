@@ -8,7 +8,7 @@ from datetime import datetime
 
 CONFIG = {
     "MARKER": "787950",
-    "【entity-AMAZON¦canonical_name=Amazon】": "https://www.trttvoyage.com/p/amazon-picks.html",
+    "AMAZON": "https://www.trttvoyage.com/p/amazon-picks.html",
     "BLOG": "https://trttnews24bd.blogspot.com",
     "VERCEL": "https://cocvghuj-trtt-news-bot.vercel.app",
     "BLOG_NAME": "trttnews24bd",
@@ -32,14 +32,14 @@ MENU_PYTHONIC = [
         "url": f"{CONFIG['VERCEL']}/?marker={CONFIG['MARKER']}&sub_id=python_explore_{CONFIG['MARKER']}",
         "description": "Super App - Travel planning + Buy What You Need - Flights + eSIM + Taxi + 【entity-Amazon¦canonical_name=Amazon】",
         "icon": "🚀",
-        "python_code": "def explore_your_life():\n    return {\n        'flights': 'aviasales.tp.st/Fb8U9yav?marker=787950',\n        '【entity-airhelp¦canonical_name=AirHelp】': '【entity-airhelp¦canonical_name=AirHelp】.tp.st/3ItXS0E4?marker=787950 600€',\n        'esim': '【entity-airalo¦canonical_name=Airalo】.tp.st/ZZoQC7Mz?marker=787950',\n        'taxi': 'kiwitaxi.tp.st/tIZcbMOB?marker=787950 # Fixed tIZcbMOB',\n        '【entity-amazon¦canonical_name=Amazon】': 'amzn.to/4shg6Hn'\n    }",
+        "python_code": "def explore_your_life():\n    return {\n        'flights': 'aviasales.tp.st/Fb8U9yav?marker=787950',\n        '【entity-airhelp¦canonical_name=AirHelp】': '【entity-airhelp¦canonical_name=AirHelp】.tp.st/3ItXS0E4?marker=787950 600€',\n        'esim': '【entity-airalo¦canonical_name=Airalo】.tp.st/ZZoQC7Mz?marker=787950',\n        'taxi': 'kiwitaxi.tp.st/tIZcbMOB?marker=787950 # Fixed tIZcbMOB',\n        'Amazon Picks': 'https://www.trttvoyage.com/p/amazon-picks.html'\n    }",
         "marker_locked": True,
         "sub_links": [
             {"name": "✈️ Aviasales Fb8U9yav", "url": f"https://aviasales.tp.st/Fb8U9yav?marker={CONFIG['MARKER']}&sub_id=python_aviasales_{CONFIG['MARKER']}"},
             {"name": "💸 【entity-AirHelp¦canonical_name=AirHelp】 3ItXS0E4 600€", "url": f"https://airhelp.tp.st/3ItXS0E4?marker={CONFIG['MARKER']}&sub_id=python_airhelp_{CONFIG['MARKER']}"},
             {"name": "📱 【entity-Airalo¦canonical_name=Airalo】 ZZoQC7Mz", "url": f"https://airalo.tp.st/ZZoQC7Mz?marker={CONFIG['MARKER']}&sub_id=python_airalo_{CONFIG['MARKER']}"},
             {"name": "🚕 Kiwitaxi tIZcbMOB Fixed", "url": f"https://kiwitaxi.tp.st/tIZcbMOB?marker={CONFIG['MARKER']}&sub_id=python_kiwitaxi_{CONFIG['MARKER']}"},
-            {"name": "🎒 Amazon 4shg6Hn", "url": CONFIG['AMAZON']}
+            {"name": "🛍️ Amazon Picks — six approved items", "url": CONFIG['AMAZON']}
         ]
     }
 ]
