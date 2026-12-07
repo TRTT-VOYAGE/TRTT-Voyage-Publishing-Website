@@ -13,7 +13,7 @@
   },
   "menu": [
     {"id":"home","label":"Home","href":"/"},
-    {"id":"search","label":"Flight Search","href":"https://cocvghuj-trtt-news-bot.vercel.app/tools/flight-search.html"},
+    {"id":"search","label":"Flight Search","href":"https://trttvoyage.vercel.app/tools/flight-search.html"},
     {"id":"deals","label":"Flight Deals","href":"/search/label/Flight%20Deals"},
     {"id":"rights","label":"Passenger Rights","href":"/search/label/Passenger%20Rights"},
     {"id":"airport","label":"Airport & Transit","href":"/search/label/Airport%20Transit"},
