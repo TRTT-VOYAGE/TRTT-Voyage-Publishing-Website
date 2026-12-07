@@ -51,7 +51,7 @@ footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid va
   <div class="stat"><span>Public repositories</span><span class="value" id="repo-count">Loading…</span></div>
   <div class="stat"><span>Followers</span><span class="value" id="follower-count">Loading…</span></div>
   <div class="stat"><span>Last checked</span><span class="value" id="last-checked">Not checked</span></div>
-  <p class="muted" id="telemetry-note">Public GitHub API · refreshes every 60 seconds · events are not assumed to be automated.</p>
+  <p class="muted" id="telemetry-note">Public GitHub API · refreshes every 5 minutes · events are not assumed to be automated.</p>
   <div class="links"><a href="https://github.com/TRTT-VOYAGE" target="_blank" rel="noopener noreferrer">↗ TRTT-VOYAGE on GitHub</a><a href="https://trttvoyage.com" target="_blank" rel="noopener noreferrer">↗ TRTT Voyage Portal</a></div>
  </section>
  <section class="card">
@@ -130,7 +130,7 @@ footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid va
    $("visualizer").classList.add("playing");$("drum-btn").textContent="■ STOP WAR DRUMS";$("audio-status").textContent="Playing original synthesized drum rhythm · click stop to end";
   }catch(error){stopAudio();$("audio-status").textContent=error.message;}
  });
- sync();const refreshTimer=setInterval(sync,60000);
+ sync();const refreshTimer=setInterval(sync,300000);
  window.addEventListener("pagehide",()=>{clearInterval(refreshTimer);stopAudio();},{once:true});
 })();
 </script>
