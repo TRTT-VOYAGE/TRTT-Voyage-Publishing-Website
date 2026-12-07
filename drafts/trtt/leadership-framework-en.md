@@ -1,6 +1,6 @@
 # TRTT UNIVERSE Introduces Its Leadership and Technology Framework
 
-![TRTT UNIVERSE leadership and technology framework](https://raw.githubusercontent.com/Cocvghuj/Cocvghuj-trtt-news-bot/main/assets/trtt-leadership-framework.svg)
+![TRTT UNIVERSE leadership and technology framework](https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/assets/trtt-leadership-framework.svg)
 
 **Sanluri, Sardinia, Italy** — TRTT UNIVERSE has outlined a leadership and technology framework that brings together strategic direction, publisher oversight, AI-assisted development, information research and open-source version control.
 
