@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var base = "https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@ab12821c5b78c4e044a3bfb35d664c26f0b603a8/";
+  var base = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@ab12821c5b78c4e044a3bfb35d664c26f0b603a8/";
   var version = "106-universe-room-pinned-20261112";
 
   if (!document.getElementById("trtt-control-css")) {
