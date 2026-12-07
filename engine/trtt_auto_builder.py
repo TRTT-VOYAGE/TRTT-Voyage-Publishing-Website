@@ -3,7 +3,7 @@
 import json, os, datetime
 
 MARKER = "787950"
-VERCEL_URL = f"https://cocvghuj-trtt-news-bot.vercel.app/?marker={MARKER}"
+VERCEL_URL = f"https://trttvoyage.vercel.app/?marker={MARKER}"
 # পরে trttsite.com / trttpayout.com কিনলে এখানে Change করবি
 # VERCEL_URL = f"https://trttsite.com/?marker={MARKER}"
 # VERCEL_URL = f"https://trttpayout.com/?marker={MARKER}"
