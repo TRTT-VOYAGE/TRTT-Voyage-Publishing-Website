@@ -229,7 +229,7 @@
       a.style.cursor = 'default';
     });
 
-    document.querySelectorAll('a[href*="cocvghuj-trtt-news-bot.vercel.app"]').forEach(a => {
+    document.querySelectorAll('a[href*="trttvoyage.vercel.app"]').forEach(a => {
       a.href = CONFIG.SUPERSTORE_URL;
       a.setAttribute('target', '_blank');
       a.setAttribute('rel', 'noopener');
