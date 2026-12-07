@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 import config
+from trtt_787950_master import AFFILIATES, _affiliate_list
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -147,6 +148,22 @@ class AffiliateCatalogTests(unittest.TestCase):
                 )
             else:
                 self.assertEqual(configured["url"], catalog_service["url"])
+
+    def test_draft_engine_uses_the_canonical_catalog_for_new_owner_links(self):
+        expected = {
+            "aviasales": "https://aviasales.tpo.lv/LLbLTymw?marker=787950",
+            "klook-nov30": "https://klook.tpo.lv/ECszEI4n?marker=787950",
+            "yesim-nov30": "https://yesim.tpo.lv/oBpDlHIB?marker=787950",
+            "kiwitaxi-nov30": "https://kiwitaxi.tpo.lv/BZ6Jk3DB?marker=787950",
+            "localrent-nov30": "https://localrent.tpo.lv/vkHYKTkb?marker=787950",
+            "tiqets-nov30": "https://tiqets.tpo.lv/t1qGiSU0?marker=787950",
+        }
+        for service_id, url in expected.items():
+            with self.subTest(service_id=service_id):
+                self.assertEqual(AFFILIATES[service_id], url)
+        draft_links = _affiliate_list()
+        for url in expected.values():
+            self.assertIn(url, draft_links)
 
     def test_super_app_has_every_catalog_entry(self):
         parser = AffiliateAnchorParser()
