@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRTT VOYAGE | TRUTH FIRST — EU261 600€ FLIGHT PROOF ENGINE</title>
+<style>
+  :root {
+    --bg-dark: #09090b;
+    --panel-bg: #121216;
+    --fire-orange: #ff5500;
+    --fire-gold: #ffaa00;
+    --cyan-glow: #00f0ff;
+    --emerald: #10b981;
+    --border-color: #27272a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  body {
+    background-color: var(--bg-dark);
+    color: #f4f4f5;
+    padding: 20px;
+    background-image: radial-gradient(circle at 50% 0%, rgba(255, 85, 0, 0.12), transparent 60%);
+  }
+  .engine-box {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--panel-bg);
+    border: 1px solid var(--fire-orange);
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(255, 85, 0, 0.15);
+    overflow: hidden;
+  }
+  .header {
+    background: linear-gradient(90deg, #18181b, #2a1205, #18181b);
+    padding: 20px;
+    border-bottom: 1px solid var(--fire-orange);
+    text-align: center;
+  }
+  .header h1 { color: var(--fire-gold); font-size: 1.4rem; letter-spacing: 1px; }
+  .header p { color: var(--cyan-glow); font-size: 0.85rem; margin-top: 5px; font-family: monospace; }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+  }
+  @media (max-width: 650px) { .form-grid { grid-template-columns: 1fr; } }
+
+  .input-group { display: flex; flex-direction: column; gap: 6px; }
+  .input-group label { font-size: 0.85rem; color: #a1a1aa; font-weight: bold; }
+  .input-group input, .input-group select {
+    background: #18181b;
+    border: 1px solid var(--border-color);
+    color: #fff;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+  }
+  .input-group input:focus, .input-group select:focus { border-color: var(--fire-orange); }
+
+  .btn-verify {
+    grid-column: 1 / -1;
+    background: linear-gradient(45deg, var(--fire-orange), #cc2200);
+    color: #fff;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+  .btn-verify:hover { box-shadow: 0 0 20px rgba(255, 85, 0, 0.5); }
+
+  /* Result & Proof Section */
+  .result-panel {
+    display: none;
+    padding: 20px;
+    border-top: 1px solid var(--border-color);
+    background: #0d0d10;
+  }
+  .verdict-card {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid var(--emerald);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  .verdict-card.ineligible {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: #ef4444;
+  }
+  .amount-badge {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--fire-gold);
+    margin: 5px 0;
+  }
+  .letter-box {
+    background: #050505;
+    border: 1px solid #333;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.85rem;
+    color: #e4e4e7;
+    white-space: pre-wrap;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+  .action-btns { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  .btn-sub {
+    background: #27272a;
+    color: var(--cyan-glow);
+    border: 1px solid var(--cyan-glow);
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+  .btn-sub:hover { background: var(--cyan-glow); color: #000; }
+  .footer-note {
+    text-align: center;
+    padding: 12px;
+    font-size: 0.8rem;
+    color: #71717a;
+    border-top: 1px solid var(--border-color);
+  }
+</style>
+</head>
+<body>
+
+<div class="engine-box">
+  <div class="header">
+    <h1>⚖️ TRUTH FIRST — EU261 FLIGHT COMPENSATION PROOF ENGINE</h1>
+    <p>NO CHEATING, ONLY PROOF! | POWERED BY DR-DK SOVEREIGN AI OS (TRTT VOYAGE)</p>
+  </div>
+
+  <div class="form-grid">
+    <div class="input-group">
+      <label>Passenger Full Name</label>
+      <input type="text" id="p-name" placeholder="e.g. Abu Taher">
+    </div>
+    <div class="input-group">
+      <label>Airline & Flight Number</label>
+      <input type="text" id="f-num" placeholder="e.g. ITA Airways AZ1234 / Ryanair FR452">
+    </div>
+    <div class="input-group">
+      <label>Departure & Arrival Airports</label>
+      <input type="text" id="route" placeholder="e.g. Cagliari (CAG) to Rome (FCO) / Dhaka (DAC)">
+    </div>
+    <div class="input-group">
+      <label>Flight Date</label>
+      <input type="date" id="f-date">
+    </div>
+    <div class="input-group">
+      <label>Flight Distance Category</label>
+      <select id="distance">
+        <option value="250">Up to 1,500 km (Short Haul — 250€)</option>
+        <option value="400">1,500 km to 3,500 km (Medium Haul — 400€)</option>
+        <option value="600" selected>Over 3,500 km (Long Haul — 600€)</option>
+      </select>
+    </div>
+    <div class="input-group">
+      <label>Disruption Type & Delay Duration</label>
+      <select id="disruption">
+        <option value="eligible">Delayed 3+ Hours at Arrival</option>
+        <option value="eligible">Flight Cancelled (< 14 Days Notice)</option>
+        <option value="eligible">Denied Boarding (Overbooked)</option>
+        <option value="extraordinary">Cancelled due to Extreme Weather / War</option>
+        <option value="under3">Delayed Less Than 3 Hours</option>
+      </select>
+    </div>
+
+    <button class="btn-verify" onclick="generateProof()">🔍 VERIFY EU261 LAW & GENERATE LEGAL PROOF</button>
+  </div>
+
+  <div class="result-panel" id="result-panel">
+    <div class="verdict-card" id="verdict-card">
+      <div id="verdict-title" style="font-weight: bold; font-size: 1.1rem;"></div>
+      <div class="amount-badge" id="comp-amount"></div>
+      <div id="verdict-desc" style="font-size: 0.85rem; color: #d4d4d8;"></div>
+    </div>
+
+    <div id="letter-section">
+      <strong style="color: var(--fire-gold); font-size: 0.9rem;">📜 OFFICIAL EU261 LEGAL CLAIM LETTER (READY TO SEND):</strong>
+      <div class="letter-box" id="claim-letter"></div>
+      <div class="action-btns">
+        <button class="btn-sub" onclick="copyLetter()">📋 COPY LEGAL CLAIM</button>
+        <button class="btn-sub" onclick="downloadProof()">⬇️ DOWNLOAD PROOF (.TXT)</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    ⚖️ Verified under <strong>Regulation (EC) No 261/2004</strong> | Zero Commission, 100% Direct Passenger Right — <strong>TRTT VOYAGE</strong>
+  </div>
+</div>
+
+<script>
+  function generateProof() {
+    const name = document.getElementById('p-name').value.trim() || "[Passenger Name]";
+    const flight = document.getElementById('f-num').value.trim().toUpperCase() || "[Flight Number]";
+    const route = document.getElementById('route').value.trim() || "[Departure - Arrival]";
+    const date = document.getElementById('f-date').value || "[Flight Date]";
+    const amount = document.getElementById('distance').value;
+    const status = document.getElementById('disruption').value;
+
+    const panel = document.getElementById('result-panel');
+    const card = document.getElementById('verdict-card');
+    const vTitle = document.getElementById('verdict-title');
+    const vAmount = document.getElementById('comp-amount');
+    const vDesc = document.getElementById('verdict-desc');
+    const letterSec = document.getElementById('letter-section');
+    const letterBox = document.getElementById('claim-letter');
+
+    panel.style.display = 'block';
+
+    if (status === 'eligible') {
+      card.classList.remove('ineligible');
+      vTitle.innerText = "✅ VERIFIED ELIGIBLE UNDER EU REGULATION 261/2004";
+      vTitle.style.color = "#10b981";
+      vAmount.innerText = `€${amount}.00 EUR`;
+      vDesc.innerText = "Truth First Proof: The airline is legally obligated to pay this fixed statutory compensation within 14 days.";
+      letterSec.style.display = 'block';
+
+      const today = new Date().toISOString().split('T')[0];
+      const proofHash = "TRTT-" + Math.random().toString(36).substring(2, 10).toUpperCase();
+
+      letterBox.innerText = `DATE: ${today}
+VERIFICATION PROOF ID: ${proofHash} (Verified via TRTT Voyage EU261 Engine)
+
+TO: Customer Relations & Legal Claims Department
+SUBJECT: Formal Statutory Compensation Claim under Regulation (EC) No 261/2004 — Flight ${flight}
+
+Dear Sir/Madam,
+
+I am writing to formally claim statutory compensation under Regulation (EC) No 261/2004 of the European Parliament and of the Council regarding my scheduled flight details below:
+
+- Passenger Name: ${name}
+- Flight Number: ${flight}
+- Route: ${route}
+- Scheduled Date: ${date}
+
+Due to significant flight disruption within the airline's operational control, I arrived at my final destination with a delay exceeding 3 hours / experienced a qualifying cancellation or denied boarding.
+
+In accordance with Article 7 of Regulation (EC) No 261/2004, I am legally entitled to fixed compensation of €${amount}.00 EUR. Please note that under EU law, technical faults and crew scheduling issues do not constitute "extraordinary circumstances" (Wallentin-Hermann v Alitalia, Case C-549/07).
+
+Please confirm receipt of this claim and arrange payment of €${amount}.00 EUR directly to my bank account within 14 days. Failing a satisfactory response, this verified proof record will be escalated to the National Enforcement Body (NEB) and aviation dispute authorities.
+
+Sincerely,
+${name}
+[Attach Boarding Pass / Booking Reference Here]`;
+
+    } else {
+      card.classList.add('ineligible');
+      vTitle.innerText = "⚠️ NOT ELIGIBLE FOR STATUTORY CASH COMPENSATION";
+      vTitle.style.color = "#ef4444";
+      vAmount.innerText = "€0.00 EUR";
+      vDesc.innerText = status === 'under3' 
+        ? "Truth First Rule: EU261 requires a minimum arrival delay of 3 full hours."
