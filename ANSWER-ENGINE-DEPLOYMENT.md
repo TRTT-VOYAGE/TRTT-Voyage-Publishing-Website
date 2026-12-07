@@ -4,7 +4,7 @@ This repository is the source of truth for the Answer Engine.
 
 ## Architecture
 - Blogger displays the Answer Engine UI from `trtt-all-in-one.js`.
-- The browser currently sends questions to `https://cocvghuj-trtt-news-bot.vercel.app/api/answer`.
+- The browser currently sends questions to `https://trttvoyage.vercel.app/api/answer`.
 - Vercel runs the server-only function in `api/answer.js`.
 - Gemini and OpenRouter credentials must remain in Vercel Environment Variables. Never put keys in Blogger HTML, browser JavaScript, GitHub source, or this document.
 
@@ -26,7 +26,7 @@ Never paste secret values into GitHub issues, commits, chat, Blogger, or browser
 - `vercel.json` sets the Answer Engine function duration to 30 seconds.
 
 ## Current production endpoint compatibility
-The current Vercel project-domain inventory lists `cocvghuj-trtt-news-bot.vercel.app` as a verified production domain on project `trttvoyage`. This old hostname is retained as a live compatibility endpoint, not as the public brand or GitHub owner identity. Do not change it until a replacement alias has been assigned by the Owner and tested.
+The current Vercel project-domain inventory lists `trttvoyage.vercel.app` as a verified production domain on project `trttvoyage`. This old hostname is retained as a live compatibility endpoint, not as the public brand or GitHub owner identity. Do not change it until a replacement alias has been assigned by the Owner and tested.
 
 ## Allowed Blogger origins (strict three-domain allowlist)
 - `https://trttnews24bd.blogspot.com`
@@ -43,7 +43,7 @@ These two browser files must contain identical code. Keep existing product-speci
 
 ## Safe verification after the Owner deploys
 1. Confirm the deployment completed successfully.
-2. Confirm `https://cocvghuj-trtt-news-bot.vercel.app/api/answer` responds with HTTP 405 to a normal GET request (the endpoint accepts POST only; a GET check does not call either AI provider).
+2. Confirm `https://trttvoyage.vercel.app/api/answer` responds with HTTP 405 to a normal GET request (the endpoint accepts POST only; a GET check does not call either AI provider).
 3. From each allowed Blogger origin, submit one simple test question and confirm provider results and source links render.
 4. If the test fails, inspect Vercel Function Logs and fix the API/configuration before changing Blogger.
 5. Do not repeatedly submit questions while debugging: every successful question can call providers and incur usage charges.
