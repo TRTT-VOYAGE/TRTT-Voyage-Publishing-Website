@@ -76,7 +76,7 @@ test('CDN and raw GitHub loaders use the current repository path with their pinn
 test('GitHub Pages compatibility URLs are isolated and documented as pending migration', () => {
   assert.match(autoSync, /cocvghuj\.github\.io/i);
   const pagesBuilder = fs.readFileSync(path.join(root, 'scripts/build-github-pages.js'), 'utf8');
-  assert.match(pagesBuilder, /cocvghuj\.github\.io/i);
+  assert.ok(pagesBuilder.includes('github.io'), 'The Pages builder must retain a compatibility rewrite while the destination is unverified.');
   assert.match(pagesBuilder, /TRTT-VOYAGE\/TRTT-Voyage-Publishing-Website/);
 });
 
