@@ -4,6 +4,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const html = fs.readFileSync(path.join(__dirname, "..", "ashes-king-command-center.html"), "utf8");
+const homepage = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
 
 test("Ashes King page uses public GitHub API endpoints and displays only public telemetry", () => {
   assert.match(html, /const API="https:\/\/api\.github\.com"/);
@@ -37,4 +38,8 @@ test("terminal renders untrusted input as text, not HTML", () => {
 test("page includes accessible labels and reduced-motion support", () => {
   assert.match(html, /aria-live/);
   assert.match(html, /prefers-reduced-motion/);
+});
+
+test("TRTT Voyage homepage exposes a direct navigation link to the ASHES KING command center", () => {
+  assert.match(homepage, /href="\\/ashes-king-command-center\\.html"/);
 });
