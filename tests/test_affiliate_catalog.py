@@ -54,6 +54,19 @@ class AffiliateCatalogTests(unittest.TestCase):
         self.assertEqual(len(self.services), len(travelpayouts) + len(direct) + len(amazon))
         self.assertEqual(len(self.services), 25)
 
+    def test_amazon_catalog_entry_uses_the_six_item_hub(self):
+        amazon = [service for service in self.services if service["network"] == "amazon-associates"]
+        self.assertEqual(len(amazon), 1)
+        self.assertEqual(amazon[0]["id"], "amazon-picks")
+        self.assertEqual(amazon[0]["url"], "https://www.trttvoyage.com/p/amazon-picks.html")
+        self.assertNotIn("4shg6Hn", amazon[0]["url"])
+
+    def test_public_catalog_mirrors_match_the_root_catalog(self):
+        expected = (ROOT / "affiliate-services.json").read_bytes()
+        for relative_path in ("public/affiliate-services.json", "next-app/public/affiliate-services.json"):
+            with self.subTest(path=relative_path):
+                self.assertEqual((ROOT / relative_path).read_bytes(), expected)
+
     def test_catalog_ids_and_urls_are_unique(self):
         ids = [service["id"] for service in self.services]
         urls = [service["url"] for service in self.services]
