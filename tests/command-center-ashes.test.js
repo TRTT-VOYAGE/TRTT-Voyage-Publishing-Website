@@ -41,5 +41,5 @@ test("page includes accessible labels and reduced-motion support", () => {
 });
 
 test("TRTT Voyage homepage exposes a direct navigation link to the ASHES KING command center", () => {
-  assert.match(homepage, /href="\\/ashes-king-command-center\\.html"/);
+  assert.ok(homepage.includes('href="/ashes-king-command-center.html"'));
 });
