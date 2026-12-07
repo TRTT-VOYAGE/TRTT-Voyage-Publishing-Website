@@ -20,7 +20,7 @@ A GitHub push updates repository files and can create a Vercel Preview, but Blog
 1. Open the FlightScout Pro Blogger dashboard.
 2. Go to **Layout** → **Add a Gadget** → **HTML/JavaScript**.
 3. Add this one line and save:
-   `<script src="https://cocvghuj-trtt-news-bot.vercel.app/flightscoutpro-menu.js" defer></script>`
+   `<script src="https://trttvoyage.vercel.app/flightscoutpro-menu.js" defer></script>`
 4. The loader fetches the menu configuration and CSS from the same Vercel project. No Blogger Theme XML replacement is required.
 
 ## Safety
