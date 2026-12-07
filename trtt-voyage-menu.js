@@ -10,7 +10,7 @@
 
   var MENU_TOOLS = Object.freeze([
     Object.freeze({id:"official-site",label:"TRTT Voyage",url:"https://trttvoyage.com/"}),
-    Object.freeze({id:"main-hub",label:"Travel Tools",url:"https://cocvghuj-trtt-news-bot.vercel.app/super-app?marker=787950"}),
+    Object.freeze({id:"main-hub",label:"Travel Tools",url:"https://trttvoyage.vercel.app/super-app?marker=787950"}),
     Object.freeze({id:"flights",label:"Flights",url:"https://aviasales.tpo.lv/Fb8U9yav?marker=787950"}),
     Object.freeze({id:"ghost-esim",label:"eSIM",url:"https://airalo.tpo.lv/ZZoQC7Mz?marker=787950"}),
     Object.freeze({id:"ride-stay",label:"Transfers",url:"https://gettransfer.tpo.lv/1u8zRU5s?marker=787950"}),
@@ -38,8 +38,8 @@
     protocol: "TRTT Voyage Partner Link Policy",
     version: "TRTT-Voyage-1",
     blog1: "trttvoyage.com",
-    showroom: "cocvghuj-trtt-news-bot.vercel.app",
-    allowedDomains: Object.freeze(["trttvoyage.com", "www.trttvoyage.com", "cocvghuj-trtt-news-bot.vercel.app"]),
+    showroom: "trttvoyage.vercel.app",
+    allowedDomains: Object.freeze(["trttvoyage.com", "www.trttvoyage.com", "trttvoyage.vercel.app"]),
     affiliate: Object.freeze({
       marker: Number(MARKER_NUMBER),
       aviasales: "https://aviasales.tpo.lv/Fb8U9yav?marker=787950",
@@ -51,7 +51,7 @@
     signature: Object.freeze({ name:'TRTT Voyage',g:'#E98BAF',k:'#D6A542',p:'#B77991' }),
     status: "CONFIGURED",
     validated: false,
-    answerApi: "https://cocvghuj-trtt-news-bot.vercel.app/api/answer"
+    answerApi: "https://trttvoyage.vercel.app/api/answer"
   });
   global.TRTT_787950_VAULT_FINAL = TRTT_787950_VAULT_FINAL;
   global.TRTT_787950_VAULT = TRTT_787950_VAULT_FINAL;
