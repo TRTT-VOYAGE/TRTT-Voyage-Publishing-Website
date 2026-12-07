@@ -1,0 +1,84 @@
+name: Security Policy Validation
+
+on:
+  pull_request:
+    paths:
+      - "LICENSE"
+      - "SECURITY.md"
+      - ".github/CODEOWNERS"
+      - ".github/dependabot.yml"
+      - ".github/workflows/security-policy-validation.yml"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-policy-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  policy-baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate required policy files and ownership
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s LICENSE
+          test -s SECURITY.md
+          test -s .github/CODEOWNERS
+          test -s .github/dependabot.yml
+          grep -Fxq '* @TRTT-VOYAGE' .github/CODEOWNERS
+
+      - name: Validate Dependabot schema and directory targets
+        run: |
+          ruby <<'RUBY'
+          require "yaml"
+          config = YAML.safe_load(File.read(".github/dependabot.yml"), aliases: false)
+          abort "Dependabot schema version must be 2" unless config.fetch("version") == 2
+          updates = config.fetch("updates")
+          abort "At least one update target is required" unless updates.is_a?(Array) && !updates.empty?
+          updates.each do |entry|
+            ecosystem = entry.fetch("package-ecosystem")
+            directory = entry.fetch("directory")
+            abort "Invalid ecosystem: #{ecosystem}" unless ecosystem.is_a?(String) && !ecosystem.empty?
+            abort "Invalid directory: #{directory}" unless directory.is_a?(String) && directory.start_with?("/")
+            local_dir = directory == "/" ? "." : directory.delete_prefix("/")
+            abort "Dependabot directory does not exist: #{directory}" unless File.directory?(local_dir)
+            schedule = entry.fetch("schedule")
+            abort "Every ecosystem must use weekly updates" unless schedule.fetch("interval") == "weekly"
+            limit = entry.fetch("open-pull-requests-limit")
+            abort "Open PR limit must be between 1 and 10" unless limit.is_a?(Integer) && limit.between?(1, 10)
+          end
+          puts "PASS: Dependabot YAML, update targets, directories and policies are valid."
+          RUBY
+
+      - name: Validate pull-request patch whitespace
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: git diff --check "$BASE_SHA" "$HEAD_SHA"
+
+      - name: Validate pushed patch whitespace
+        if: github.event_name == 'push'
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            git diff --check HEAD^ HEAD
+          else
+            git diff --check "$BEFORE_SHA" "$HEAD_SHA"
+          fi
