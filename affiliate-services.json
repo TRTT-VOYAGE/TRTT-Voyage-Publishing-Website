@@ -195,12 +195,12 @@
       "description": "Airalo website and eSIM information"
     },
     {
-      "id": "amazon-flight-gear",
-      "name": "Amazon Travel Essentials",
+      "id": "amazon-picks",
+      "name": "Amazon Picks — six approved items",
       "network": "amazon-associates",
-      "category": "Travel essentials",
-      "url": "https://amzn.to/4shg6Hn?marker=787950",
-      "description": "Travel accessories and flight essentials"
+      "category": "Amazon Associates",
+      "url": "https://www.trttvoyage.com/p/amazon-picks.html",
+      "description": "Hub for the six owner-approved Amazon product links"
     }
   ]
 }
