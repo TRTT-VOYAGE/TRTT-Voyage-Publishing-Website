@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DR-DK SOVEREIGN ERP & CRM | TRTT VOYAGE & ROKSANA BOUTIQUE</title>
+<style>
+  :root {
+    --bg-dark: #09090b;
+    --panel-bg: #121216;
+    --card-bg: #18181b;
+    --fire-orange: #ff5500;
+    --fire-gold: #ffaa00;
+    --cyan-glow: #00f0ff;
+    --emerald: #10b981;
+    --crimson: #ef4444;
+    --border-color: #27272a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  body {
+    background-color: var(--bg-dark);
+    color: #f4f4f5;
+    padding: 20px;
+    background-image: radial-gradient(circle at 50% 0%, rgba(255, 85, 0, 0.12), transparent 60%);
+  }
+  .erp-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: var(--panel-bg);
+    border: 1px solid var(--fire-orange);
+    border-radius: 10px;
+    box-shadow: 0 0 35px rgba(255, 85, 0, 0.15);
+    overflow: hidden;
+  }
+  .header {
+    background: linear-gradient(90deg, #18181b, #2a1205, #18181b);
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--fire-orange);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .header h1 { color: var(--fire-gold); font-size: 1.35rem; letter-spacing: 0.5px; }
+  .header p { color: var(--cyan-glow); font-size: 0.82rem; font-family: monospace; margin-top: 4px; }
+  .header-actions { display: flex; gap: 10px; }
+
+  /* KPI Summary Cards */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--border-color);
+  }
+  @media (max-width: 850px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 500px) { .kpi-grid { grid-template-columns: 1fr; } }
+
+  .kpi-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 15px;
+  }
+  .kpi-card span { font-size: 0.8rem; color: #a1a1aa; text-transform: uppercase; font-weight: bold; }
+  .kpi-card h2 { font-size: 1.6rem; margin-top: 6px; font-family: monospace; }
+  .rev { color: var(--emerald); }
+  .exp { color: var(--crimson); }
+  .net { color: var(--fire-gold); }
+  .crm-cnt { color: var(--cyan-glow); }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    background: #0d0d10;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 25px;
+    gap: 10px;
+    overflow-x: auto;
+  }
+  .tab-btn {
+    background: none;
+    border: none;
+    color: #a1a1aa;
+    padding: 14px 18px;
+    font-size: 0.92rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+  }
+  .tab-btn.active { color: var(--fire-gold); border-bottom-color: var(--fire-orange); }
+
+  .tab-content { display: none; padding: 25px; }
+  .tab-content.active { display: block; }
+
+  /* Forms & Tables */
+  .form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    background: var(--card-bg);
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+  }
+  input, select {
+    background: #09090b;
+    border: 1px solid #3f3f46;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    outline: none;
+  }
+  input:focus, select:focus { border-color: var(--fire-orange); }
+
+  .btn-primary {
+    background: linear-gradient(45deg, var(--fire-orange), #cc2200);
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-outline {
+    background: #18181b;
+    color: var(--cyan-glow);
+    border: 1px solid var(--cyan-glow);
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-outline:hover { background: var(--cyan-glow); color: #000; }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--border-color); }
+  th { background: #18181b; color: var(--fire-gold); font-size: 0.82rem; text-transform: uppercase; }
+  tr:hover { background: rgba(255, 255, 255, 0.02); }
+
+  .badge {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+  }
+  .b-paid { background: rgba(16, 185, 129, 0.2); color: var(--emerald); }
+  .b-pending { background: rgba(255, 170, 0, 0.2); color: var(--fire-gold); }
+  .b-exp { background: rgba(239, 68, 68, 0.2); color: var(--crimson); }
+
+  .btn-sm {
+    background: #27272a;
+    color: #fff;
+    border: 1px solid #52525b;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.78rem;
+  }
+  .btn-del { border-color: var(--crimson); color: var(--crimson); }
+
+  /* Invoice Modal */
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 999;
+  }
+  .modal-box {
+    background: #121216;
+    border: 1px solid var(--fire-gold);
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 550px;
+    width: 100%;
+  }
+  pre {
+    background: #050505;
+    padding: 15px;
+    border-radius: 6px;
+    color: #e4e4e7;
+    font-size: 0.82rem;
+    white-space: pre-wrap;
+    margin: 12px 0;
+    border: 1px solid #333;
+  }
+</style>
+</head>
+<body>
+
+<div class="erp-wrapper">
+  <!-- Header -->
+  <div class="header">
+    <div>
+      <h1>👑 DR-DK SOVEREIGN ERP & CRM ENGINE</h1>
+      <p>TRTT VOYAGE • ROKSANA BOUTIQUE • EU261 CLAIMS | TRUTH FIRST, ONLY PROOF!</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn-outline" onclick="exportAllCSV()">⬇️ EXPORT CSV BACKUP</button>
+    </div>
+  </div>
+
+  <!-- Live Financial & CRM KPIs -->
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <span>Total Revenue (Income)</span>
+      <h2 class="rev" id="kpi-rev">€0.00</h2>
+    </div>
+    <div class="kpi-card">
+      <span>Total Expenses</span>
+      <h2 class="exp" id="kpi-exp">€0.00</h2>
+    </div>
+    <div class="kpi-card">
+      <span>Net Sovereign Profit</span>
+      <h2 class="net" id="kpi-net">€0.00</h2>
+    </div>
+    <div class="kpi-card">
+      <span>Active CRM Customers</span>
+      <h2 class="crm-cnt" id="kpi-crm">0</h2>
+    </div>
+  </div>
+
+  <!-- Navigation Tabs -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('orders-tab', this)">📦 ERP ORDERS & INVOICES</button>
+    <button class="tab-btn" onclick="switchTab('crm-tab', this)">👥 CRM CUSTOMER DIRECTORY</button>
+    <button class="tab-btn" onclick="switchTab('ledger-tab', this)">💸 INCOME & EXPENSE LEDGER</button>
+  </div>
+
+  <!-- TAB 1: ERP ORDERS -->
+  <div id="orders-tab" class="tab-content active">
+    <div class="form-row">
+      <input type="text" id="ord-cust" placeholder="Customer Name">
+      <select id="ord-unit">
+        <option value="Roksana Boutique">Roksana Boutique</option>
+        <option value="TRTT Flights & Travel">TRTT Flights & Travel</option>
+        <option value="EU261 600€ Claim">EU261 600€ Claim</option>
+        <option value="5G eSIM Service">5G eSIM Service</option>
+      </select>
+      <input type="text" id="ord-item" placeholder="Product / Service Details">
+      <input type="number" id="ord-amount" placeholder="Amount (€ EUR)" step="0.01">
+      <select id="ord-status">
+        <option value="Paid">Paid (Completed)</option>
+        <option value="Pending">Pending Payment</option>
+      </select>
+      <button class="btn-primary" onclick="addOrder()">+ ADD ORDER</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Proof ID</th>
+            <th>Date</th>
+            <th>Customer</th>
+            <th>Business Unit</th>
+            <th>Item / Service</th>
+            <th>Amount (€)</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="orders-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TAB 2: CRM CUSTOMERS -->
+  <div id="crm-tab" class="tab-content">
+    <div class="form-row">
+      <input type="text" id="crm-name" placeholder="Client Full Name">
+      <input type="text" id="crm-contact" placeholder="WhatsApp / Telegram / Email">
+      <select id="crm-tag">
+        <option value="VIP Client">VIP Client</option>
+        <option value="Boutique Buyer">Boutique Buyer</option>
+        <option value="Flight Claim Lead">Flight Claim Lead</option>
+        <option value="eSIM Traveler">eSIM Traveler</option>
+      </select>
+      <input type="text" id="crm-notes" placeholder="Notes (e.g. Flight PNR / Size)">
+      <button class="btn-primary" onclick="addCustomer()">+ SAVE CLIENT</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Client Name</th>
+            <th>Contact Info</th>
+            <th>Category</th>
+            <th>Notes / Proof</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="crm-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TAB 3: INCOME & EXPENSE LEDGER -->
+  <div id="ledger-tab" class="tab-content">
+    <div class="form-row">
+      <select id="led-type">
+        <option value="Expense">Expense (- €)</option>
+        <option value="Income">Extra Income (+ €)</option>
+      </select>
+      <input type="text" id="led-desc" placeholder="Description (e.g. Domain, Stock, Ads)">
+      <input type="number" id="led-amount" placeholder="Amount (€ EUR)" step="0.01">
+      <button class="btn-primary" onclick="addLedger()">+ RECORD ENTRY</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Amount (€)</th>
+            <th>Action</th>
