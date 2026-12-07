@@ -6378,7 +6378,7 @@ $("#main-wrapper").each(function() {
 //]]>
 </script>
 <!-- TRTT VOYAGE FINAL MENU VALID (ALL MENUS + ALL TOOLS + VERCEL CONNECTED) -->
-<script src='https://cdn.jsdelivr.net/gh/Cocvghuj/Cocvghuj-trtt-news-bot@42713dd393b227f6027f2fae5ed7065d0e60f61e/trtt-final-menu-valid.js'></script>
+<script src='https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@42713dd393b227f6027f2fae5ed7065d0e60f61e/trtt-final-menu-valid.js'></script>
 <script src='https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT@main/shusil-support.js'></script>
 </body>
 </html>
