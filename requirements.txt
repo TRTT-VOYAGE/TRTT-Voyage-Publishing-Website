@@ -5,6 +5,6 @@
  google-api-python-client
  google-auth-oauthlib
  Markdown>=3.11.4,<4
- PyYAML>=6.0,<7
+ PyYAML>=6.0.4,<7
 feedparser
 beautifulsoup4
