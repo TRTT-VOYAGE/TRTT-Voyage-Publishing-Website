@@ -3,7 +3,7 @@
   "use strict";
 
   const BASE =
-    "https://raw.githubusercontent.com/Cocvghuj/Cocvghuj-trtt-news-bot/main/trtt-control/";
+    "https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/trtt-control/";
 
   function start() {
     if (!document.getElementById("trtt-control-css")) {
