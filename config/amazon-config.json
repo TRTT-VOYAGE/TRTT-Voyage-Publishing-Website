@@ -1,18 +1,49 @@
 {
-  "repo": "trtt-amazon-menu",
-  "type": "component-not-index",
-  "merge_target": "cocvghuj-trtt-news-bot.vercel.app",
-  "merge_method": "iframe-or-fetch - Main Vercel will load this component via <iframe> or fetch",
-  "marker": "787950",
-  "marker_hex": "373837393530",
-  "custom_percent": "30-40%",
-  "locked_percent": "60-70%",
+  "version": 1,
+  "title": "TRTT Voyage — Six Owner-Approved Amazon Picks",
+  "disclosure": "As an Amazon Associate, TRTT Voyage may earn from qualifying purchases. Product details, availability and prices are shown by Amazon and may change.",
   "products": [
-    {"emoji":"🎒","title":"Travel Backpack 40L","desc":"Cabin Size • Waterproof","link":"https://amzn.to/4shg6Hn?marker=787950&k=travel+backpack"},
-    {"emoji":"📷","title":"Travel Camera","desc":"4K • Lightweight","link":"https://amzn.to/4shg6Hn?marker=787950&k=camera+travel"},
-    {"emoji":"🔌","title":"Universal Adapter","desc":"EU • UK • US • Italy","link":"https://amzn.to/4shg6Hn?marker=787950&k=universal+travel+adapter"},
-    {"emoji":"🔋","title":"Power Bank 20000mAh","desc":"Ghost-SIM Ready","link":"https://amzn.to/4shg6Hn?marker=787950&k=power+bank+20000mah"},
-    {"emoji":"🧳","title":"Cabin Luggage","desc":"EC 261 Ready • 55cm","link":"https://amzn.to/4shg6Hn?marker=787950&k=cabin+luggage"},
-    {"emoji":"💤","title":"Travel Pillow","desc":"Cagliari → Bergamo Tested","link":"https://amzn.to/4shg6Hn?marker=787950&k=travel+pillow"}
+    {
+      "id": "amazon-pick-01",
+      "title": "Unknown books",
+      "link": "https://amzn.to/4f0psll",
+      "emoji": "📚",
+      "description": "Owner-supplied book selection"
+    },
+    {
+      "id": "amazon-pick-02",
+      "title": "Hot Wheels Sprint Circuit",
+      "link": "https://amzn.to/3XPGTiC",
+      "emoji": "🏎️",
+      "description": "Owner-supplied racing toy"
+    },
+    {
+      "id": "amazon-pick-03",
+      "title": "Jellycat Bagel Gift",
+      "link": "https://amzn.to/4AOBrei",
+      "emoji": "🎁",
+      "description": "Owner-supplied gift item"
+    },
+    {
+      "id": "amazon-pick-04",
+      "title": "Christmas Puzzle 100 Pieces",
+      "link": "https://amzn.to/48LAF5K",
+      "emoji": "🧩",
+      "description": "Owner-supplied 100-piece puzzle"
+    },
+    {
+      "id": "amazon-pick-05",
+      "title": "Exploding Kittens Drawing Game",
+      "link": "https://amzn.to/4tmjVeR",
+      "emoji": "🎲",
+      "description": "Owner-supplied drawing game"
+    },
+    {
+      "id": "amazon-pick-06",
+      "title": "Customers are the Answer to Everything",
+      "link": "https://amzn.to/4j6yfVj",
+      "emoji": "📖",
+      "description": "Owner-supplied book selection"
+    }
   ]
 }
