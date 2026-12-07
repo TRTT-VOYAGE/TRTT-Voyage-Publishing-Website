@@ -61,7 +61,7 @@ class DraftOnlyPolicyTests(unittest.TestCase):
         self.assertIn("RV_ALLOWED_HOSTS", vault)
         self.assertIn("rv-ai-question", vault)
         self.assertIn("rv-ai-ask", vault)
-        self.assertIn("https://cocvghuj-trtt-news-bot.vercel.app/api/answer", vault)
+        self.assertIn("https://trttvoyage.vercel.app/api/answer", vault)
         self.assertIn("trttnews24bd.blogspot.com", vault)
         self.assertIn("trttnews24bd.com", vault)
         self.assertIn("www.trttnews24bd.com", vault)
