@@ -164,7 +164,7 @@
     { name: "Go City", cat: "City Passes", domain: "gocity.com", icon: "🎫", url: "https://gocity.tpo.lv/QSQw8FwU?marker=787950", desc: "All-inclusive multi-attraction city passes saving up to 50% on sightseeing." },
     { name: "KKday", cat: "Experiences", domain: "kkday.com", icon: "🗺️", url: "https://kkday.tpo.lv/JaAfTgGF?marker=787950", desc: "Curated local experiences, island hopping, and authentic travel activities." },
     { name: "Radical Storage", cat: "Luggage", domain: "radicalstorage.com", icon: "🧳", url: "https://radicalstorage.tpo.lv/WkGqxIsD?marker=787950", desc: "Secure luggage storage near train stations, airports, and city hubs worldwide." },
-    { name: "Amazon Flight Gear", cat: "Travel Gear", domain: "amazon.com", icon: "🎒", url: "https://amzn.to/4shg6Hn?marker=787950", desc: "Curated flight backpacks, carry-on bags, power banks, and accessories." },
+    { name: "Amazon Picks", cat: "Amazon Picks", domain: "trttvoyage.com", icon: "🛍️", url: "https://www.trttvoyage.com/p/amazon-picks.html", desc: "Six owner-approved Amazon product links in one curated page." },
     { name: "SuperStore Portal", cat: "21-in-1 Hub", domain: "vercel.app", icon: "🚀", url: "https://trttvoyage.vercel.app/?marker=787950", desc: "Complete 21-in-1 travel dashboard uniting all verified tools under one roof." }
   ];
 
