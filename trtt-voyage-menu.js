@@ -46,7 +46,7 @@
       klook: "https://klook.tpo.lv/TWKnemhz?marker=787950",
       airalo: "https://airalo.tpo.lv/ZZoQC7Mz?marker=787950",
       gettransfer: "https://gettransfer.tpo.lv/1u8zRU5s?marker=787950",
-      amazon: "https://amzn.to/4shg6Hn?marker=787950"
+      amazon: "https://www.trttvoyage.com/p/amazon-picks.html"
     }),
     signature: Object.freeze({ name:'TRTT Voyage',g:'#E98BAF',k:'#D6A542',p:'#B77991' }),
     status: "CONFIGURED",

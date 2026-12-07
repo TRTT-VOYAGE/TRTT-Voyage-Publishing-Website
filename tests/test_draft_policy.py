@@ -42,8 +42,8 @@ class DraftOnlyPolicyTests(unittest.TestCase):
             "Sanluri", "Sardinia", "Cagliari", "Bergamo",
             "https://trttvoyage.vercel.app",
             "https://www.trttvoyage.com/p/amazon-picks.html",
-            "aviasales.tpo.lv/Fb8U9yav?marker=787950",
-            "klook.tpo.lv/TWKnemhz?marker=787950",
+            "aviasales.tpo.lv/LLbLTymw?marker=787950",
+            "klook.tpo.lv/ECszEI4n?marker=787950",
             "airalo.tpo.lv/ZZoQC7Mz?marker=787950",
             "gettransfer.tpo.lv/1u8zRU5s?marker=787950",
         ):

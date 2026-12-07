@@ -24,9 +24,9 @@ const partners:Partner[]=[
 {id:"kkday",name:"KKday",category:"Tours & tickets",description:"Discover local tours, experiences and activity bookings.",url:"https://kkday.tpo.lv/JaAfTgGF?marker=787950",icon:"🌄",tag:"Experiences"},
 {id:"intui",name:"Intui",category:"Airport transfers",description:"Find airport transfer services for holiday destinations.",url:"https://intui.tpo.lv/tiSkz4Yq?marker=787950",icon:"🚐",tag:"Transfers"},
 {id:"radical-storage",name:"Radical Storage",category:"Luggage storage",description:"Find luggage-storage locations while exploring a city.",url:"https://radicalstorage.tpo.lv/WkGqxIsD?marker=787950",icon:"🧳",tag:"Bag storage"},
-{id:"amazon",name:"Amazon Travel Essentials",category:"Travel essentials",description:"Browse the travel gear and accessories selected for the TRTT travel shop.",url:"https://amzn.to/4shg6Hn",icon:"🛍️",tag:"Amazon shop"}
+{id:"amazon-picks",name:"Amazon Picks",category:"Amazon Picks",description:"Open the six owner-approved Amazon products selected for the TRTT Voyage Picks page.",url:"https://www.trttvoyage.com/p/amazon-picks.html",icon:"🛍️",tag:"Six selected items"}
 ];
-const categories=["All services","Flights","Tours & tickets","eSIM & connectivity","Airport transfers","Car rental","Passenger rights","Luggage storage","Travel essentials"];
+const categories=["All services","Flights","Tours & tickets","eSIM & connectivity","Airport transfers","Car rental","Passenger rights","Luggage storage","Amazon Picks"];
 
 export default function PartnerMarketplace({initialCategory="All services"}:{initialCategory?:string}){
  const [category,setCategory]=useState(initialCategory);

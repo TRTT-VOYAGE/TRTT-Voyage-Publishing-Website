@@ -216,8 +216,18 @@
       else if (a.href.includes('amzn.to')) cat = 'gear';
 
       if (a.href.includes('amzn.to')) {
-        if (!a.href.includes('4shg6Hn')) {
-          a.href = 'https://amzn.to/4shg6Hn?marker=' + CONFIG.MARKER + '&subid=trtt_lock_' + userCountry;
+        const approvedAmazonLinks = [
+          'https://amzn.to/4f0psll',
+          'https://amzn.to/3XPGTiC',
+          'https://amzn.to/4AOBrei',
+          'https://amzn.to/48LAF5K',
+          'https://amzn.to/4tmjVeR',
+          'https://amzn.to/4j6yfVj'
+        ];
+        const currentAmazonUrl = new URL(a.href);
+        const approvedAmazonPaths = new Set(approvedAmazonLinks.map(url => new URL(url).pathname));
+        if (currentAmazonUrl.hostname !== 'amzn.to' || !approvedAmazonPaths.has(currentAmazonUrl.pathname)) {
+          a.href = 'https://www.trttvoyage.com/p/amazon-picks.html';
         }
       } else {
         a.href = getTrackedUrl(a.href, cat);
@@ -400,7 +410,7 @@
       <div style="border-top:1px solid #30363d; padding-top:14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; font-size:11px; color:#8b949e; font-family:'JetBrains Mono', monospace;">
         <span>🔒 Travelpayouts Marker 787950 Locked</span>
         <span>Kiwitaxi tIZcbMOB Fixed</span>
-        <span>Amazon 4shg6Hn Verified</span>
+        <span>Amazon six-item Picks hub</span>
         <span style="color:#00D26A;">Structured data enabled</span>
       </div>
     `;

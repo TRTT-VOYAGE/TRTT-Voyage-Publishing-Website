@@ -1,36 +1,82 @@
-<!-- TRTT 【entity-Amazon¦canonical_name=Amazon】 Menu - COMPONENT ONLY - Not Index - For Merge with Main Vercel - 787950 LOCKED -->
-<div id="trtt-【entity-amazon¦canonical_name=Amazon】-menu-slot" data-marker="787950">
-  <div style="max-width:900px; margin:0 auto; padding:20px; font-family:sans-serif; background:#fff; color:#111;">
-    <h2 style="text-align:center; font-size:24px; margin:0;">🎒 【entity-Amazon¦canonical_name=Amazon】 Gear - Travel Essentials</h2>
-    <p style="text-align:center; font-size:12px; color:#666;">Featured #21 • Click Card → Goes to 【entity-Amazon¦canonical_name=Amazon】 • As an 【entity-Amazon¦canonical_name=Amazon】 Associate, TRTT earns from qualifying purchases.</p>
-    <div id="amazonGrid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:16px;"></div>
-    <p style="text-align:center; font-family:monospace; font-size:11px; color:#999; margin-top:16px;">Amazon Menu Component — Merge Ready — 787950 LOCKED — Hex 373837393530</p>
-  </div>
+<!-- TRTT Voyage Amazon Picks — six owner-approved links; component only -->
+<div id="trtt-amazon-menu" data-component="amazon-picks">
+  <section class="trtt-amazon-menu" aria-labelledby="trtt-amazon-menu-title">
+    <h2 id="trtt-amazon-menu-title">TRTT Voyage — Six Selected Amazon Picks</h2>
+    <p class="trtt-amazon-disclosure" id="trtt-amazon-disclosure"></p>
+    <div id="trtt-amazon-grid" class="trtt-amazon-grid" aria-live="polite"></div>
+    <p id="trtt-amazon-status" role="status"></p>
+  </section>
 </div>
+<style>
+.trtt-amazon-menu{max-width:980px;margin:0 auto;padding:20px;font:16px/1.5 system-ui,sans-serif;color:#11152D}
+.trtt-amazon-menu h2{margin:0 0 12px}
+.trtt-amazon-disclosure{padding:12px;border-left:4px solid #D6A542;background:#fff8e8}
+.trtt-amazon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.trtt-amazon-card{display:block;padding:18px;border:1px solid #B77991;border-top:4px solid #E98BAF;border-radius:14px;background:#fff;color:#11152D;text-decoration:none}
+.trtt-amazon-card:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
+.trtt-amazon-card .emoji{font-size:30px}
+.trtt-amazon-card h3{margin:8px 0;font-size:17px}
+.trtt-amazon-card .cta{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:999px;background:#11152D;color:#fff;font-weight:700}
+</style>
 <script>
-(function(){
-  const MARKER="787950"; Object.freeze(MARKER);
-  const DEFAULT=[
-    {emoji:"🎒", title:"Travel Backpack 40L", desc:"Cabin Size • Waterproof", link:"https://amzn.to/4shg6Hn?marker=787950&k=travel+backpack"},
-    {emoji:"📷", title:"Travel Camera", desc:"4K • Lightweight", link:"https://amzn.to/4shg6Hn?marker=787950&k=camera+travel"},
-    {emoji:"🔌", title:"Universal Adapter", desc:"EU • UK • US • Italy", link:"https://amzn.to/4shg6Hn?marker=787950&k=universal+travel+adapter"},
-    {emoji:"🔋", title:"Power Bank 20000mAh", desc:"Ghost-SIM Ready", link:"https://amzn.to/4shg6Hn?marker=787950&k=power+bank+20000mah"},
-    {emoji:"🧳", title:"Cabin Luggage", desc:"EC 261 Ready • 55cm", link:"https://amzn.to/4shg6Hn?marker=787950&k=cabin+luggage"},
-    {emoji:"💤", title:"Travel Pillow", desc:"Cagliari → Bergamo Tested", link:"https://amzn.to/4shg6Hn?marker=787950&k=travel+pillow"}
-  ];
-  // Config থেকে Load - config/【entity-amazon¦canonical_name=Amazon】-config.json থেকে - না পেলে Default
-  fetch('config/amazon-config.json').then(r=>r.json()).then(cfg=>{
-    const products = cfg.products && cfg.products.length ? cfg.products : DEFAULT;
-    const grid=document.getElementById('amazonGrid');
-    if(!grid) return;
-    grid.innerHTML = products.map(p=>`
-      <a href="${p.link}" target="_blank" rel="noopener sponsored" style="display:block; border:1px solid #ddd; border-radius:14px; padding:16px; text-decoration:none; color:#111;">
-        <div style="font-size:36px; text-align:center;">${p.emoji}</div>
-        <h3 style="font-size:16px; text-align:center; margin:10px 0 4px;">${p.title}</h3>
-        <p style="font-size:12px; color:#666; text-align:center;">${p.desc}</p>
-        <p style="text-align:center;"><span style="display:inline-block; background:#111; color:#fff; padding:8px 16px; border-radius:50px; font-size:12px; font-weight:700; margin-top:10px;">View on Amazon →</span></p>
-      </a>`).join('');
-  }).catch(()=>{ /* Fallback to Default */ });
-  console.log("[TRTT] Amazon Menu Component Loaded - Merge Ready - 787950 LOCKED");
+(function () {
+  "use strict";
+  const root = document.getElementById("trtt-amazon-menu");
+  if (!root || root.dataset.initialized === "true") return;
+  root.dataset.initialized = "true";
+  const grid = root.querySelector("#trtt-amazon-grid");
+  const disclosure = root.querySelector("#trtt-amazon-disclosure");
+  const status = root.querySelector("#trtt-amazon-status");
+  const approved = new Map([
+    ["Unknown books", "https://amzn.to/4f0psll"],
+    ["Hot Wheels Sprint Circuit", "https://amzn.to/3XPGTiC"],
+    ["Jellycat Bagel Gift", "https://amzn.to/4AOBrei"],
+    ["Christmas Puzzle 100 Pieces", "https://amzn.to/48LAF5K"],
+    ["Exploding Kittens Drawing Game", "https://amzn.to/4tmjVeR"],
+    ["Customers are the Answer to Everything", "https://amzn.to/4j6yfVj"]
+  ]);
+  function render(config) {
+    if (!config || !Array.isArray(config.products) || config.products.length !== 6) {
+      throw new Error("Amazon Picks requires exactly six approved products.");
+    }
+    const seen = new Set();
+    const fragment = document.createDocumentFragment();
+    for (const product of config.products) {
+      const expectedUrl = approved.get(product.title);
+      if (!expectedUrl || product.link !== expectedUrl || seen.has(product.title)) {
+        throw new Error("Amazon product does not match the owner-approved six-item list.");
+      }
+      seen.add(product.title);
+      const card = document.createElement("a");
+      card.className = "trtt-amazon-card";
+      card.href = expectedUrl;
+      card.target = "_blank";
+      card.rel = "sponsored nofollow noopener noreferrer";
+      const emoji = document.createElement("span");
+      emoji.className = "emoji";
+      emoji.setAttribute("aria-hidden", "true");
+      emoji.textContent = product.emoji || "🛍️";
+      const title = document.createElement("h3");
+      title.textContent = product.title;
+      const description = document.createElement("p");
+      description.textContent = product.description || "";
+      const cta = document.createElement("span");
+      cta.className = "cta";
+      cta.textContent = "View on Amazon ↗";
+      card.append(emoji, title, description, cta);
+      fragment.append(card);
+    }
+    if (seen.size !== 6) throw new Error("The six approved Amazon products are incomplete.");
+    grid.replaceChildren(fragment);
+    disclosure.textContent = config.disclosure || "Some links are affiliate links; TRTT Voyage may earn from qualifying purchases.";
+    status.textContent = "Six approved links loaded.";
+  }
+  fetch("config/amazon-config.json", { cache: "no-store" })
+    .then((response) => {
+      if (!response.ok) throw new Error("Amazon Picks configuration unavailable.");
+      return response.json();
+    })
+    .then(render)
+    .catch((error) => { status.textContent = "Amazon Picks could not load: " + error.message; });
 })();
 </script>
