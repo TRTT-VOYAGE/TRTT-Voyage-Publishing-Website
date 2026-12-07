@@ -2,7 +2,7 @@
 
 ## Single automation home
 
-`Cocvghuj/Cocvghuj-trtt-news-bot` is the central home for shared TRTT publishing automation, Blogger/Telegram integrations, reusable validation, delivery records, and operating documentation. Other repositories remain source workspaces; their own Blogger/Telegram credentials are not required.
+`TRTT-VOYAGE/TRTT-Voyage-Publishing-Website` is the central home for shared TRTT publishing automation, Blogger/Telegram integrations, reusable validation, delivery records, and operating documentation. Other repositories remain source workspaces; their own Blogger/Telegram credentials are not required.
 
 ## Public source intake
 
