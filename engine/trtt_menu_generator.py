@@ -8,7 +8,7 @@ from datetime import datetime
 
 CONFIG = {
     "MARKER": "787950",
-    "【entity-AMAZON¦canonical_name=Amazon】": "https://amzn.to/4shg6Hn",
+    "【entity-AMAZON¦canonical_name=Amazon】": "https://www.trttvoyage.com/p/amazon-picks.html",
     "BLOG": "https://trttnews24bd.blogspot.com",
     "VERCEL": "https://cocvghuj-trtt-news-bot.vercel.app",
     "BLOG_NAME": "trttnews24bd",
@@ -139,4 +139,4 @@ if __name__ == "__main__":
     print("✅ Done - Blog = Python + 【entity-GitHub¦canonical_name=GitHub】 Style - 2 Menus Only:")
     for menu in MENU_PYTHONIC:
         print(f"  - {menu['name']}: {menu['url']}")
-    print(f"✅ Marker {CONFIG['MARKER']} Locked + Amazon 4shg6Hn - tIZcbMOB Fixed")
+    print(f"✅ Marker {CONFIG['MARKER']} Locked + Amazon Picks Hub - affiliate catalogue synchronized")
