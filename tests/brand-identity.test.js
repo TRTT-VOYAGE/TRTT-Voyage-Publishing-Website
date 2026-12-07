@@ -30,7 +30,16 @@ const runtimePaths = [
   'about.html',
   'contact.html',
   'latest_travel_news.html',
-  'blogger-vault-embed.html'
+  'blogger-vault-embed.html',
+  'next-app/public/trtt-blog-menu.js',
+  'next-app/public/blog-control.json',
+  'flightscoutpro-control.json',
+  'flightscoutpro-menu.js',
+  'trtt-future-blog.js',
+  'trtt-enhancements.js',
+  'trtt-final-menu-valid.js',
+  'engine/trtt_auto_builder.py',
+  'trtt_787950_master.py'
 ];
 const runtime = runtimePaths.map(file => [file, fs.readFileSync(path.join(root, file), 'utf8')]);
 
@@ -73,10 +82,12 @@ test('CDN and raw GitHub loaders use the current repository path with their pinn
   }
 });
 
-test('GitHub Pages compatibility URLs are isolated and documented as pending migration', () => {
-  assert.match(autoSync, /cocvghuj\.github\.io/i);
+test('unverified legacy Pages destinations are not exposed by active auto-sync', () => {
+  assert.doesNotMatch(autoSync, /cocvghuj\.github\.io/i);
+  assert.match(autoSync, /ROKSANA_FINAL: null/);
+  assert.match(autoSync, /Boutique catalogue link pending verification/);
   const pagesBuilder = fs.readFileSync(path.join(root, 'scripts/build-github-pages.js'), 'utf8');
-  assert.ok(pagesBuilder.includes('github.io'), 'The Pages builder must retain a compatibility rewrite while the destination is unverified.');
+  assert.ok(pagesBuilder.includes('cocvghuj\\.github\\.io'), 'The Pages builder must retain a compatibility rewrite while the destination is unverified.');
   assert.match(pagesBuilder, /TRTT-VOYAGE\/TRTT-Voyage-Publishing-Website/);
 });
 
