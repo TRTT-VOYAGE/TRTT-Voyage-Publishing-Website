@@ -40,7 +40,7 @@ class DraftOnlyPolicyTests(unittest.TestCase):
             "<img src=\"https://images.unsplash.com/",
             "787950 LOCKED", "EC 261/2004", "Ghost-SIM = eSIM",
             "Sanluri", "Sardinia", "Cagliari", "Bergamo",
-            "https://cocvghuj-trtt-news-bot.vercel.app",
+            "https://trttvoyage.vercel.app",
             "https://www.trttvoyage.com/p/amazon-picks.html",
             "aviasales.tpo.lv/Fb8U9yav?marker=787950",
             "klook.tpo.lv/TWKnemhz?marker=787950",
