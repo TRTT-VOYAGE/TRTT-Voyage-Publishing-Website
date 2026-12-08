@@ -47,8 +47,12 @@ with _catalog_path.open(encoding="utf-8") as _catalog_file:
     _affiliate_catalog = json.load(_catalog_file)
 
 def _affiliate_url(service):
-    # Owner-supplied short links are already affiliate-tracked; preserve them byte-for-byte.
-    return service["url"]
+    if service["network"] == "amazon-associates":
+        return AMAZON_LINK
+    parsed = urlparse(service["url"])
+    query = dict(parse_qsl(parsed.query, keep_blank_values=True))
+    query["marker"] = MARKER
+    return urlunparse(parsed._replace(query=urlencode(query)))
 
 AFFILIATE_SERVICES = [
     {
@@ -58,5 +62,5 @@ AFFILIATE_SERVICES = [
         "category": service["category"],
         "url": _affiliate_url(service),
     }
-    for service in _affiliate_catalog["services"] if service.get("active") is True
+    for service in _affiliate_catalog["services"]
 ]
