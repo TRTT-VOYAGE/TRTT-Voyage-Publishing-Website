@@ -26,6 +26,7 @@ function fakeFetch() {
 
 test("feed text sanitizer removes malformed script/style closers and does not decode markup", () => {
   assert.equal(cleanText("before<script>alert(1)</script >after"), "before after");
+  assert.equal(cleanText("before<script>alert(1)</script \t\n bar>after"), "before after");
   assert.equal(cleanText("before<style>body{display:none}</style >after"), "before after");
   assert.equal(cleanText("&lt;script&gt;alert(1)&lt;/script&gt; &amp; safe"), "script alert(1) /script safe");
 });
