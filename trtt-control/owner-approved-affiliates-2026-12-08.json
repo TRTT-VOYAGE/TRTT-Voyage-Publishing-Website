@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "marker": "787950",
+  "trs": "606759",
+  "updated_at": "2026-12-08",
+  "links": [
+    {
+      "id": "aviasales",
+      "name": "Aviasales",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://aviasales.tpo.lv/LLbLTymw",
+      "tracking_url": "https://tp.media/r?campaign_id=100&marker=787950&p=4114&trs=606759&u=https%3A%2F%2Faviasales.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "klook",
+      "name": "Klook",
+      "network": "Travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://klook.tpo.lv/ECszEI4n",
+      "tracking_url": "https://tp.media/r?campaign_id=137&marker=787950&p=4110&trs=606759&u=https%3A%2F%2Fklook.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "yesim",
+      "name": "Yesim",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://yesim.tpo.lv/oBpDlHIB",
+      "tracking_url": "https://tp.media/r?campaign_id=224&marker=787950&p=5998&trs=606759&u=https%3A%2F%2Fyesim.tech",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwitaxi",
+      "name": "Kiwitaxi",
+      "network": "Travelpayouts",
+      "category": "Airport transfers",
+      "url": "https://kiwitaxi.tpo.lv/BZ6Jk3DB",
+      "tracking_url": "https://tp.media/r?campaign_id=1&marker=787950&p=647&trs=606759&u=https%3A%2F%2Fkiwitaxi.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "localrent",
+      "name": "Localrent",
+      "network": "Travelpayouts",
+      "category": "Car rental",
+      "url": "https://localrent.tpo.lv/vkHYKTkb",
+      "tracking_url": "https://tp.media/r?campaign_id=87&marker=787950&p=2043&trs=606759&u=https%3A%2F%2Flocalrent.com%2Fen",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "travelpayouts",
+      "name": "Travelpayouts / Welcome Pickups",
+      "network": "Travelpayouts",
+      "category": "Travel booking network",
+      "url": "https://tpo.lv/Vdz9laoh",
+      "tracking_url": "https://tp.media/r?campaign_id=627&marker=787950&p=8919&trs=606759&u=https%3A%2F%2Fwelcomepickups.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "tiqets",
+      "name": "Tiqets",
+      "network": "Travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://tiqets.tpo.lv/t1qGiSU0",
+      "tracking_url": "https://tp.media/r?campaign_id=89&marker=787950&p=2074&trs=606759&u=https%3A%2F%2Ftiqets.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-uk",
+      "name": "Kiwi.com UK",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/yW5FfJE7",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-us",
+      "name": "Kiwi.com US",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/tQYiNXZp",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-fi",
+      "name": "Kiwi.com Finland",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/BQmK3jcN",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-it",
+      "name": "Kiwi.com Italy",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/4my2bxiv",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-da",
+      "name": "Kiwi.com Denmark",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/rdZnTwN4",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-de",
+      "name": "Kiwi.com Germany",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/YhQtD71z",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-last-minute",
+      "name": "Kiwi.com last-minute flights",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/hrOaeUes",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-country-to-country",
+      "name": "Kiwi.com country-to-country",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/Cx2zJyqH",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-fr",
+      "name": "Kiwi.com France",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/obZFXBy7",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-es",
+      "name": "Kiwi.com Spain",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/rGJhTpBJ",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-br",
+      "name": "Kiwi.com Brazil",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/Y67XEqFv",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-pl",
+      "name": "Kiwi.com Poland",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/LJURWLT6",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-nl",
+      "name": "Kiwi.com Netherlands",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/w7aSNoKS",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-in",
+      "name": "Kiwi.com India",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/gv6j6hpL",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kiwi-cz",
+      "name": "Kiwi.com Czechia",
+      "network": "Travelpayouts",
+      "category": "Flights",
+      "url": "https://kiwi.tpo.lv/vZq26l6w",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "gigsky",
+      "name": "GigSky",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://gigsky.tpo.lv/xitXQvMD",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "gigsky-ios",
+      "name": "GigSky iOS app",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://gigsky.tpo.lv/B7Wlk42g",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "gigsky-android",
+      "name": "GigSky Android app",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://gigsky.tpo.lv/pvROCyVi",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://airalo.tpo.lv/NGwEnm7U",
+      "tracking_url": "https://tp.media/r?campaign_id=541&marker=787950&p=8310&trs=606759&u=https%3A%2F%2Fairalo.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "gettransfer",
+      "name": "GetTransfer",
+      "network": "Travelpayouts",
+      "category": "Airport transfers",
+      "url": "https://gettransfer.tpo.lv/L0tsOXxz",
+      "tracking_url": "https://tp.media/r?campaign_id=147&marker=787950&p=4439&trs=606759&u=https%3A%2F%2Fgettransfer.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "drimsim",
+      "name": "Drimsim",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://drimsim.tpo.lv/OX2h8EvR",
+      "tracking_url": "https://tp.media/r?campaign_id=102&marker=787950&p=2762&trs=606759&u=https%3A%2F%2Fw1.drimsim.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "getrentacar",
+      "name": "GetRentacar",
+      "network": "Travelpayouts",
+      "category": "Car rental",
+      "url": "https://getrentacar.tpo.lv/lW5xQSsa",
+      "tracking_url": "https://tp.media/r?campaign_id=222&marker=787950&p=5996&trs=606759&u=https%3A%2F%2Fgetrentacar.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "airhelp-plus",
+      "name": "AirHelp+ subscription",
+      "network": "Travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://airhelp.tpo.lv/oDsTSipD",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "airhelp-missed-connection",
+      "name": "AirHelp missed connection cover",
+      "network": "Travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://airhelp.tpo.lv/lwrc2rhc",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "airhelp-us",
+      "name": "AirHelp+ US",
+      "network": "Travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://airhelp.tpo.lv/0leqr0LK",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "gocity",
+      "name": "Go City",
+      "network": "Travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://gocity.tpo.lv/ie9SfSi1",
+      "tracking_url": "https://tp.media/r?campaign_id=62&marker=787950&p=1942&trs=606759&u=https%3A%2F%2Fgocity.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "economybookings",
+      "name": "EconomyBookings",
+      "network": "Travelpayouts",
+      "category": "Car rental",
+      "url": "https://economybookings.tpo.lv/GR0RF3Na",
+      "tracking_url": "https://tp.media/r?campaign_id=10&marker=787950&p=2018&trs=606759&u=https%3A%2F%2Fwww.economybookings.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "bikesbooking",
+      "name": "BikesBooking",
+      "network": "Travelpayouts",
+      "category": "Vehicle rental",
+      "url": "https://bikesbooking.tpo.lv/4yuKSJBK",
+      "tracking_url": "https://tp.media/r?campaign_id=57&marker=787950&p=1767&trs=606759&u=https%3A%2F%2Fbikesbooking.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "qeeq",
+      "name": "QEEQ",
+      "network": "Travelpayouts",
+      "category": "Car rental",
+      "url": "https://qeeq.tpo.lv/w2Kz1rY2",
+      "tracking_url": "https://tp.media/r?campaign_id=172&marker=787950&p=4845&trs=606759&u=https%3A%2F%2Fqeeq.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "wegotrip",
+      "name": "WeGoTrip",
+      "network": "Travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://wegotrip.tpo.lv/RTqzrqnC",
+      "tracking_url": "https://tp.media/r?campaign_id=150&marker=787950&p=4487&trs=606759&u=https%3A%2F%2Fwegotrip.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "autoeurope",
+      "name": "Auto Europe",
+      "network": "Travelpayouts",
+      "category": "Car rental",
+      "url": "https://autoeurope.tpo.lv/69QiMTCS",
+      "tracking_url": "https://tp.media/r?campaign_id=143&marker=787950&p=4354&trs=606759&u=https%3A%2F%2Fautoeurope.eu",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "radicalstorage",
+      "name": "Radical Storage",
+      "network": "Travelpayouts",
+      "category": "Luggage storage",
+      "url": "https://radicalstorage.tpo.lv/20ZD2gCy",
+      "tracking_url": "https://tp.media/r?campaign_id=209&marker=787950&p=5867&trs=606759&u=https%3A%2F%2Fradicalstorage.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "intui",
+      "name": "Intui",
+      "network": "Travelpayouts",
+      "category": "Airport transfers",
+      "url": "https://intui.tpo.lv/hIWNopsW",
+      "tracking_url": "https://tp.media/r?campaign_id=22&marker=787950&p=657&trs=606759&u=https%3A%2F%2Fintui.travel",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "compensair",
+      "name": "Compensair",
+      "network": "Travelpayouts",
+      "category": "Passenger rights",
+      "url": "https://compensair.tpo.lv/V5XYe3D8",
+      "tracking_url": "https://tp.media/r?campaign_id=86&marker=787950&p=4129&trs=606759&u=https%3A%2F%2Fcompensair.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "network": "Travelpayouts",
+      "category": "eSIM & connectivity",
+      "url": "https://saily.tpo.lv/iVdEFv3R",
+      "tracking_url": "https://tp.media/r?campaign_id=629&marker=787950&p=8979&trs=606759&u=https%3A%2F%2Fsaily.com",
+      "marker": "787950",
+      "trs": "606759"
+    },
+    {
+      "id": "kkday",
+      "name": "KKday",
+      "network": "Travelpayouts",
+      "category": "Tours & tickets",
+      "url": "https://kkday.tpo.lv/uWaD3sgW",
+      "tracking_url": "https://tp.media/r?campaign_id=633&marker=787950&p=9074&trs=606759&u=https%3A%2F%2Fkkday.com",
+      "marker": "787950",
+      "trs": "606759"
+    }
+  ],
+  "amazon": [
+    {
+      "id": "amazon-unknown-books",
+      "name": "Unknown books",
+      "url": "https://amzn.to/4f0psll",
+      "network": "Amazon Associates"
+    },
+    {
+      "id": "amazon-hot-wheels",
+      "name": "Hot Wheels Sprint Circuit",
+      "url": "https://amzn.to/3XPGTiC",
+      "network": "Amazon Associates"
+    },
+    {
+      "id": "amazon-jellycat",
+      "name": "Jellycat Bagel Gift",
+      "url": "https://amzn.to/4AOBrei",
+      "network": "Amazon Associates"
+    },
+    {
+      "id": "amazon-christmas-puzzle",
+      "name": "Christmas Puzzle 100 Pieces",
+      "url": "https://amzn.to/48LAF5K",
+      "network": "Amazon Associates"
+    },
+    {
+      "id": "amazon-exploding-kittens",
+      "name": "Exploding Kittens Drawing Game",
+      "url": "https://amzn.to/4tmjVeR",
+      "network": "Amazon Associates"
+    },
+    {
+      "id": "amazon-customers-answer",
+      "name": "Customers are the Answer to Everything",
+      "url": "https://amzn.to/4j6yfVj",
+      "network": "Amazon Associates"
+    }
+  ]
+}
