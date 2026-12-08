@@ -1,9 +1,6 @@
 {
-  "version": 3,
+  "version": 2,
   "marker": "787950",
-  "trs": "606759",
-  "updated_at": "2026-12-08",
-  "source": "Owner-supplied affiliate destinations",
   "services": [
     {
       "id": "aviasales",
@@ -11,9 +8,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://aviasales.tpo.lv/Fb8U9yav?marker=787950",
-      "description": "Flight search and route comparison",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Flight search and route comparison"
     },
     {
       "id": "klook",
@@ -21,9 +16,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://klook.tpo.lv/TWKnemhz?marker=787950",
-      "description": "Tours, local activities and transit experiences",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Tours, local activities and transit experiences"
     },
     {
       "id": "airalo",
@@ -31,9 +24,7 @@
       "network": "travelpayouts",
       "category": "eSIM & connectivity",
       "url": "https://airalo.tpo.lv/ZZoQC7Mz?marker=787950",
-      "description": "International eSIM plans",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "International eSIM plans"
     },
     {
       "id": "gettransfer",
@@ -41,9 +32,7 @@
       "network": "travelpayouts",
       "category": "Airport transfers",
       "url": "https://gettransfer.tpo.lv/1u8zRU5s?marker=787950",
-      "description": "Private rides and transfer options",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Private rides and transfer options"
     },
     {
       "id": "drimsim",
@@ -51,9 +40,7 @@
       "network": "travelpayouts",
       "category": "eSIM & connectivity",
       "url": "https://drimsim.tpo.lv/Ly7ywlY8?marker=787950",
-      "description": "International SIM connectivity",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "International SIM connectivity"
     },
     {
       "id": "getrentacar",
@@ -61,9 +48,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://getrentacar.tpo.lv/VZe2HcGc?marker=787950",
-      "description": "Car-rental marketplace",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Car-rental marketplace"
     },
     {
       "id": "airhelp",
@@ -71,9 +56,7 @@
       "network": "travelpayouts",
       "category": "Passenger rights",
       "url": "https://airhelp.tpo.lv/3ItXS0E4?marker=787950",
-      "description": "Flight disruption and compensation support",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Flight disruption and compensation support"
     },
     {
       "id": "gocity",
@@ -81,9 +64,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://gocity.tpo.lv/QSQw8FwU?marker=787950",
-      "description": "City passes and attractions",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "City passes and attractions"
     },
     {
       "id": "economybookings",
@@ -91,9 +72,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://economybookings.tpo.lv/pyHqRiOo?marker=787950",
-      "description": "Worldwide car-rental options",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Worldwide car-rental options"
     },
     {
       "id": "qeeq",
@@ -101,9 +80,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://qeeq.tpo.lv/HKhCeDhY?marker=787950",
-      "description": "Car-rental booking options",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Car-rental booking options"
     },
     {
       "id": "tiqets",
@@ -111,9 +88,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://tiqets.tpo.lv/bnx8pnF6?marker=787950",
-      "description": "Museum and attraction tickets",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Museum and attraction tickets"
     },
     {
       "id": "airport-pickups",
@@ -121,9 +96,7 @@
       "network": "travelpayouts",
       "category": "Airport transfers",
       "url": "https://tpo.lv/h3LrTZcS?marker=787950",
-      "description": "Airport and hotel pickup services",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Airport and hotel pickup services"
     },
     {
       "id": "localrent",
@@ -131,9 +104,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://localrent.tpo.lv/4jd1lRQG?marker=787950",
-      "description": "Local car-rental providers",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Local car-rental providers"
     },
     {
       "id": "kiwitaxi",
@@ -141,9 +112,7 @@
       "network": "travelpayouts",
       "category": "Airport transfers",
       "url": "https://kiwitaxi.tpo.lv/tlZcbMOB?marker=787950",
-      "description": "Airport transfers and pre-booked rides",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Airport transfers and pre-booked rides"
     },
     {
       "id": "yesim",
@@ -151,9 +120,7 @@
       "network": "travelpayouts",
       "category": "eSIM & connectivity",
       "url": "https://yesim.tpo.lv/krzFKLpg?marker=787950",
-      "description": "Travel eSIM data plans",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Travel eSIM data plans"
     },
     {
       "id": "compensair",
@@ -161,9 +128,7 @@
       "network": "travelpayouts",
       "category": "Passenger rights",
       "url": "https://compensair.tpo.lv/YgVXgRnB?marker=787950",
-      "description": "Flight compensation claim support",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Flight compensation claim support"
     },
     {
       "id": "saily",
@@ -171,9 +136,7 @@
       "network": "travelpayouts",
       "category": "eSIM & connectivity",
       "url": "https://saily.tpo.lv/ssekmS4X?marker=787950",
-      "description": "Digital SIM plans for travel",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Digital SIM plans for travel"
     },
     {
       "id": "kkday",
@@ -181,9 +144,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://kkday.tpo.lv/JaAfTgGF?marker=787950",
-      "description": "Tours and travel experiences",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Tours and travel experiences"
     },
     {
       "id": "intui",
@@ -191,9 +152,7 @@
       "network": "travelpayouts",
       "category": "Airport transfers",
       "url": "https://intui.tpo.lv/tiSkz4Yq?marker=787950",
-      "description": "Airport transfer services",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Airport transfer services"
     },
     {
       "id": "radical-storage",
@@ -201,9 +160,7 @@
       "network": "travelpayouts",
       "category": "Luggage storage",
       "url": "https://radicalstorage.tpo.lv/WkGqxIsD?marker=787950",
-      "description": "City luggage-storage locations",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "City luggage-storage locations"
     },
     {
       "id": "travelpayouts-core",
@@ -211,9 +168,7 @@
       "network": "direct",
       "category": "Travel booking network",
       "url": "https://tpo.lv/?marker=787950",
-      "description": "Travelpayouts partner network landing page",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Travelpayouts partner network landing page"
     },
     {
       "id": "booking-hotels",
@@ -221,9 +176,7 @@
       "network": "direct",
       "category": "Hotels",
       "url": "https://www.booking.com/?aid=787950&marker=787950",
-      "description": "Hotel search and accommodation options",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Hotel search and accommodation options"
     },
     {
       "id": "aviasales-hotels",
@@ -231,9 +184,7 @@
       "network": "direct",
       "category": "Hotels",
       "url": "https://www.aviasales.com/hotels/?marker=787950",
-      "description": "Hotel search through Aviasales",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Hotel search through Aviasales"
     },
     {
       "id": "airalo-hotels",
@@ -241,9 +192,7 @@
       "network": "direct",
       "category": "eSIM & connectivity",
       "url": "https://www.airalo.com/?marker=787950",
-      "description": "Airalo website and eSIM information",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Airalo website and eSIM information"
     },
     {
       "id": "amazon-picks",
@@ -251,9 +200,7 @@
       "network": "amazon-associates",
       "category": "Amazon Associates",
       "url": "https://www.trttvoyage.com/p/amazon-picks.html",
-      "description": "Hub for the six owner-approved Amazon product links",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Hub for the six owner-approved Amazon product links"
     },
     {
       "id": "aviasales-nov30",
@@ -261,9 +208,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://aviasales.tpo.lv/LLbLTymw?marker=787950",
-      "description": "Flight search and route comparison",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Flight search and route comparison"
     },
     {
       "id": "klook-nov30",
@@ -271,9 +216,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://klook.tpo.lv/ECszEI4n?marker=787950",
-      "description": "Tours and local activities",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Tours and local activities"
     },
     {
       "id": "yesim-nov30",
@@ -281,9 +224,7 @@
       "network": "travelpayouts",
       "category": "eSIM & connectivity",
       "url": "https://yesim.tpo.lv/oBpDlHIB?marker=787950",
-      "description": "Travel eSIM plans",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Travel eSIM plans"
     },
     {
       "id": "kiwitaxi-nov30",
@@ -291,9 +232,7 @@
       "network": "travelpayouts",
       "category": "Airport transfers",
       "url": "https://kiwitaxi.tpo.lv/BZ6Jk3DB?marker=787950",
-      "description": "Airport transfer and ride booking",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Airport transfer and ride booking"
     },
     {
       "id": "localrent-nov30",
@@ -301,9 +240,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://localrent.tpo.lv/vkHYKTkb?marker=787950",
-      "description": "Local car-rental providers",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Local car-rental providers"
     },
     {
       "id": "travelpayouts-landing-nov30",
@@ -311,9 +248,7 @@
       "network": "travelpayouts",
       "category": "Travel booking network",
       "url": "https://tpo.lv/Vdz9laoh?marker=787950",
-      "description": "Travelpayouts partner landing page",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Travelpayouts partner landing page"
     },
     {
       "id": "tiqets-nov30",
@@ -321,9 +256,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://tiqets.tpo.lv/t1qGiSU0?marker=787950",
-      "description": "Museum and attraction tickets",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Museum and attraction tickets"
     },
     {
       "id": "airhelp-plus-nov30",
@@ -331,9 +264,7 @@
       "network": "travelpayouts",
       "category": "Passenger rights",
       "url": "https://airhelp.tpo.lv/oDsTSipD?marker=787950",
-      "description": "AirHelp+ subscription offer",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "AirHelp+ subscription offer"
     },
     {
       "id": "airhelp-missed-connection-nov30",
@@ -341,9 +272,7 @@
       "network": "travelpayouts",
       "category": "Passenger rights",
       "url": "https://airhelp.tpo.lv/lwrc2rhc?marker=787950",
-      "description": "Missed-connection insurance offer",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Missed-connection insurance offer"
     },
     {
       "id": "airhelp-us-nov30",
@@ -351,9 +280,7 @@
       "network": "travelpayouts",
       "category": "Passenger rights",
       "url": "https://airhelp.tpo.lv/0leqr0LK?marker=787950",
-      "description": "AirHelp+ US offer",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "AirHelp+ US offer"
     },
     {
       "id": "gocity-nov30",
@@ -361,9 +288,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://gocity.tpo.lv/ie9SfSi1?marker=787950",
-      "description": "City passes and attractions",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "City passes and attractions"
     },
     {
       "id": "economybookings-nov30",
@@ -371,9 +296,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://economybookings.tpo.lv/GR0RF3Na?marker=787950",
-      "description": "Car-rental booking",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Car-rental booking"
     },
     {
       "id": "bikesbooking-nov30",
@@ -381,9 +304,7 @@
       "network": "travelpayouts",
       "category": "Vehicle rental",
       "url": "https://bikesbooking.tpo.lv/4yuKSJBK?marker=787950",
-      "description": "Bike and motorbike rentals",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Bike and motorbike rentals"
     },
     {
       "id": "qeeq-nov30",
@@ -391,9 +312,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://qeeq.tpo.lv/w2Kz1rY2?marker=787950",
-      "description": "Car-rental booking",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Car-rental booking"
     },
     {
       "id": "wegotrip-nov30",
@@ -401,9 +320,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://wegotrip.tpo.lv/RTqzrqnC?marker=787950",
-      "description": "Audio tours and travel experiences",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Audio tours and travel experiences"
     },
     {
       "id": "auto-europe-nov30",
@@ -411,9 +328,7 @@
       "network": "travelpayouts",
       "category": "Car rental",
       "url": "https://autoeurope.tpo.lv/69QiMTCS?marker=787950",
-      "description": "Car-rental comparison and booking",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Car-rental comparison and booking"
     },
     {
       "id": "radical-storage-nov30",
@@ -421,9 +336,7 @@
       "network": "travelpayouts",
       "category": "Luggage storage",
       "url": "https://radicalstorage.tpo.lv/20ZD2gCy?marker=787950",
-      "description": "Luggage storage locations",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Luggage storage locations"
     },
     {
       "id": "intui-nov30",
@@ -431,9 +344,7 @@
       "network": "travelpayouts",
       "category": "Airport transfers",
       "url": "https://intui.tpo.lv/hIWNopsW?marker=787950",
-      "description": "Airport transfer services",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Airport transfer services"
     },
     {
       "id": "compensair-nov30",
@@ -441,9 +352,7 @@
       "network": "travelpayouts",
       "category": "Passenger rights",
       "url": "https://compensair.tpo.lv/V5XYe3D8?marker=787950",
-      "description": "Flight compensation claims",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Flight compensation claims"
     },
     {
       "id": "saily-nov30",
@@ -451,9 +360,7 @@
       "network": "travelpayouts",
       "category": "eSIM & connectivity",
       "url": "https://saily.tpo.lv/iVdEFv3R?marker=787950",
-      "description": "Travel eSIM plans",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Travel eSIM plans"
     },
     {
       "id": "kkday-nov30",
@@ -461,9 +368,7 @@
       "network": "travelpayouts",
       "category": "Tours & tickets",
       "url": "https://kkday.tpo.lv/uWaD3sgW?marker=787950",
-      "description": "Tours and travel experiences",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Tours and travel experiences"
     },
     {
       "id": "kiwi-uk-nov30",
@@ -471,9 +376,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/yW5FfJE7?marker=787950",
-      "description": "Kiwi.com flight link for united kingdom",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for united kingdom"
     },
     {
       "id": "kiwi-us-nov30",
@@ -481,9 +384,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/tQYiNXZp?marker=787950",
-      "description": "Kiwi.com flight link for united states",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for united states"
     },
     {
       "id": "kiwi-fi-nov30",
@@ -491,9 +392,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/BQmK3jcN?marker=787950",
-      "description": "Kiwi.com flight link for finland",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for finland"
     },
     {
       "id": "kiwi-it-nov30",
@@ -501,9 +400,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/4my2bxiv?marker=787950",
-      "description": "Kiwi.com flight link for italy",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for italy"
     },
     {
       "id": "kiwi-da-nov30",
@@ -511,9 +408,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/rdZnTwN4?marker=787950",
-      "description": "Kiwi.com flight link for denmark",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for denmark"
     },
     {
       "id": "kiwi-de-nov30",
@@ -521,9 +416,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/YhQtD71z?marker=787950",
-      "description": "Kiwi.com flight link for germany",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for germany"
     },
     {
       "id": "kiwi-last-minute-nov30",
@@ -531,9 +424,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/hrOaeUes?marker=787950",
-      "description": "Kiwi.com flight link for last-minute flights",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for last-minute flights"
     },
     {
       "id": "kiwi-country-to-country-nov30",
@@ -541,9 +432,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/Cx2zJyqH?marker=787950",
-      "description": "Kiwi.com flight link for country-to-country flights",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for country-to-country flights"
     },
     {
       "id": "kiwi-fr-nov30",
@@ -551,9 +440,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/obZFXBy7?marker=787950",
-      "description": "Kiwi.com flight link for france",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for france"
     },
     {
       "id": "kiwi-es-nov30",
@@ -561,9 +448,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/rGJhTpBJ?marker=787950",
-      "description": "Kiwi.com flight link for spain",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for spain"
     },
     {
       "id": "kiwi-br-nov30",
@@ -571,9 +456,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/Y67XEqFv?marker=787950",
-      "description": "Kiwi.com flight link for brazil",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for brazil"
     },
     {
       "id": "kiwi-pl-nov30",
@@ -581,9 +464,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/LJURWLT6?marker=787950",
-      "description": "Kiwi.com flight link for poland",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for poland"
     },
     {
       "id": "kiwi-nl-nov30",
@@ -591,9 +472,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/w7aSNoKS?marker=787950",
-      "description": "Kiwi.com flight link for netherlands",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for netherlands"
     },
     {
       "id": "kiwi-in-nov30",
@@ -601,9 +480,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/gv6j6hpL?marker=787950",
-      "description": "Kiwi.com flight link for india",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
+      "description": "Kiwi.com flight link for india"
     },
     {
       "id": "kiwi-cz-nov30",
@@ -611,558 +488,7 @@
       "network": "travelpayouts",
       "category": "Flights",
       "url": "https://kiwi.tpo.lv/vZq26l6w?marker=787950",
-      "description": "Kiwi.com flight link for czechia",
-      "active": false,
-      "retired_reason": "Replaced by the owner-approved December 8, 2026 affiliate catalog."
-    },
-    {
-      "id": "owner-aviasales",
-      "name": "Aviasales",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://aviasales.tpo.lv/LLbLTymw",
-      "tracking_url": "https://tp.media/r?campaign_id=100&marker=787950&p=4114&trs=606759&u=https%3A%2F%2Faviasales.com",
-      "description": "Flight search and route comparison",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-klook",
-      "name": "Klook",
-      "network": "travelpayouts",
-      "category": "Tours & tickets",
-      "url": "https://klook.tpo.lv/ECszEI4n",
-      "tracking_url": "https://tp.media/r?campaign_id=137&marker=787950&p=4110&trs=606759&u=https%3A%2F%2Fklook.com",
-      "description": "Tours, local activities and transit experiences",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-yesim",
-      "name": "Yesim",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://yesim.tpo.lv/oBpDlHIB",
-      "tracking_url": "https://tp.media/r?campaign_id=224&marker=787950&p=5998&trs=606759&u=https%3A%2F%2Fyesim.tech",
-      "description": "Travel eSIM plans",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwitaxi",
-      "name": "Kiwitaxi",
-      "network": "travelpayouts",
-      "category": "Airport transfers",
-      "url": "https://kiwitaxi.tpo.lv/BZ6Jk3DB",
-      "tracking_url": "https://tp.media/r?campaign_id=1&marker=787950&p=647&trs=606759&u=https%3A%2F%2Fkiwitaxi.com",
-      "description": "Airport transfers and pre-booked rides",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-localrent",
-      "name": "Localrent",
-      "network": "travelpayouts",
-      "category": "Car rental",
-      "url": "https://localrent.tpo.lv/vkHYKTkb",
-      "tracking_url": "https://tp.media/r?campaign_id=87&marker=787950&p=2043&trs=606759&u=https%3A%2F%2Flocalrent.com%2Fen",
-      "description": "Local car-rental providers",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-travelpayouts",
-      "name": "Travelpayouts Partner Network",
-      "network": "travelpayouts",
-      "category": "Travel booking network",
-      "url": "https://tpo.lv/Vdz9laoh",
-      "tracking_url": "https://tp.media/r?campaign_id=627&marker=787950&p=8919&trs=606759&u=https%3A%2F%2Fwelcomepickups.com",
-      "description": "Owner-supplied partner landing destination",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-tiqets",
-      "name": "Tiqets",
-      "network": "travelpayouts",
-      "category": "Tours & tickets",
-      "url": "https://tiqets.tpo.lv/t1qGiSU0",
-      "tracking_url": "https://tp.media/r?campaign_id=89&marker=787950&p=2074&trs=606759&u=https%3A%2F%2Ftiqets.com",
-      "description": "Museum and attraction tickets",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-uk",
-      "name": "Kiwi.com — United Kingdom",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/yW5FfJE7",
-      "description": "UK flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-us",
-      "name": "Kiwi.com — United States",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/tQYiNXZp",
-      "description": "US flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-fi",
-      "name": "Kiwi.com — Finland",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/BQmK3jcN",
-      "description": "Finland flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-it",
-      "name": "Kiwi.com — Italy",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/4my2bxiv",
-      "description": "Italy flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-da",
-      "name": "Kiwi.com — Denmark",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/rdZnTwN4",
-      "description": "Denmark flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-de",
-      "name": "Kiwi.com — Germany",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/YhQtD71z",
-      "description": "Germany flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-last-minute",
-      "name": "Kiwi.com — Last-minute flights",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/hrOaeUes",
-      "description": "Last-minute flight search",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-country-route",
-      "name": "Kiwi.com — Country-to-country flights",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/Cx2zJyqH",
-      "description": "International country-to-country flight search",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-fr",
-      "name": "Kiwi.com — France",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/obZFXBy7",
-      "description": "France flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-es",
-      "name": "Kiwi.com — Spain",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/rGJhTpBJ",
-      "description": "Spain flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-br",
-      "name": "Kiwi.com — Brazil",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/Y67XEqFv",
-      "description": "Brazil flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-pl",
-      "name": "Kiwi.com — Poland",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/LJURWLT6",
-      "description": "Poland flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-nl",
-      "name": "Kiwi.com — Netherlands",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/w7aSNoKS",
-      "description": "Netherlands flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-in",
-      "name": "Kiwi.com — India",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/gv6j6hpL",
-      "description": "India flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kiwi-cz",
-      "name": "Kiwi.com — Czechia",
-      "network": "travelpayouts",
-      "category": "Flights",
-      "url": "https://kiwi.tpo.lv/vZq26l6w",
-      "description": "Czechia flight search landing page",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-gigsky",
-      "name": "GigSky",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://gigsky.tpo.lv/xitXQvMD",
-      "description": "GigSky travel connectivity",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-gigsky-ios",
-      "name": "GigSky iOS app",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://gigsky.tpo.lv/B7Wlk42g",
-      "description": "GigSky iOS app",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-gigsky-android",
-      "name": "GigSky Android app",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://gigsky.tpo.lv/pvROCyVi",
-      "description": "GigSky Android app",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-airalo",
-      "name": "Airalo",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://airalo.tpo.lv/NGwEnm7U",
-      "tracking_url": "https://tp.media/r?campaign_id=541&marker=787950&p=8310&trs=606759&u=https%3A%2F%2Fairalo.com",
-      "description": "International eSIM plans",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-gettransfer",
-      "name": "GetTransfer",
-      "network": "travelpayouts",
-      "category": "Airport transfers",
-      "url": "https://gettransfer.tpo.lv/L0tsOXxz",
-      "tracking_url": "https://tp.media/r?campaign_id=147&marker=787950&p=4439&trs=606759&u=https%3A%2F%2Fgettransfer.com",
-      "description": "Private rides and airport transfers",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-drimsim",
-      "name": "Drimsim",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://drimsim.tpo.lv/OX2h8EvR",
-      "tracking_url": "https://tp.media/r?campaign_id=102&marker=787950&p=2762&trs=606759&u=https%3A%2F%2Fw1.drimsim.com",
-      "description": "International SIM connectivity",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-getrentacar",
-      "name": "GetRentacar",
-      "network": "travelpayouts",
-      "category": "Car rental",
-      "url": "https://getrentacar.tpo.lv/lW5xQSsa",
-      "tracking_url": "https://tp.media/r?campaign_id=222&marker=787950&p=5996&trs=606759&u=https%3A%2F%2Fgetrentacar.com",
-      "description": "Car-rental marketplace",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-airhelp-plus",
-      "name": "AirHelp+ subscription",
-      "network": "travelpayouts",
-      "category": "Passenger rights",
-      "url": "https://airhelp.tpo.lv/oDsTSipD",
-      "description": "AirHelp+ subscription offer",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-airhelp-missed",
-      "name": "AirHelp missed connection insurance",
-      "network": "travelpayouts",
-      "category": "Passenger rights",
-      "url": "https://airhelp.tpo.lv/lwrc2rhc",
-      "description": "Missed-connection insurance offer",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-airhelp-us",
-      "name": "AirHelp+ US",
-      "network": "travelpayouts",
-      "category": "Passenger rights",
-      "url": "https://airhelp.tpo.lv/0leqr0LK",
-      "description": "AirHelp+ US offer",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-gocity",
-      "name": "Go City",
-      "network": "travelpayouts",
-      "category": "Tours & tickets",
-      "url": "https://gocity.tpo.lv/ie9SfSi1",
-      "tracking_url": "https://tp.media/r?campaign_id=62&marker=787950&p=1942&trs=606759&u=https%3A%2F%2Fgocity.com",
-      "description": "City passes and attractions",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-economybookings",
-      "name": "EconomyBookings",
-      "network": "travelpayouts",
-      "category": "Car rental",
-      "url": "https://economybookings.tpo.lv/GR0RF3Na",
-      "tracking_url": "https://tp.media/r?campaign_id=10&marker=787950&p=2018&trs=606759&u=https%3A%2F%2Fwww.economybookings.com",
-      "description": "Car-rental booking",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-bikesbooking",
-      "name": "BikesBooking",
-      "network": "travelpayouts",
-      "category": "Vehicle rental",
-      "url": "https://bikesbooking.tpo.lv/4yuKSJBK",
-      "tracking_url": "https://tp.media/r?campaign_id=57&marker=787950&p=1767&trs=606759&u=https%3A%2F%2Fbikesbooking.com",
-      "description": "Bike and motorbike rentals",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-qeeq",
-      "name": "QEEQ",
-      "network": "travelpayouts",
-      "category": "Car rental",
-      "url": "https://qeeq.tpo.lv/w2Kz1rY2",
-      "tracking_url": "https://tp.media/r?campaign_id=172&marker=787950&p=4845&trs=606759&u=https%3A%2F%2Fqeeq.com",
-      "description": "Car-rental booking options",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-wegotrip",
-      "name": "WeGoTrip",
-      "network": "travelpayouts",
-      "category": "Tours & tickets",
-      "url": "https://wegotrip.tpo.lv/RTqzrqnC",
-      "tracking_url": "https://tp.media/r?campaign_id=150&marker=787950&p=4487&trs=606759&u=https%3A%2F%2Fwegotrip.com",
-      "description": "Audio tours and travel experiences",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-autoeurope",
-      "name": "Auto Europe",
-      "network": "travelpayouts",
-      "category": "Car rental",
-      "url": "https://autoeurope.tpo.lv/69QiMTCS",
-      "tracking_url": "https://tp.media/r?campaign_id=143&marker=787950&p=4354&trs=606759&u=https%3A%2F%2Fautoeurope.eu",
-      "description": "Car-rental comparison and booking",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-radicalstorage",
-      "name": "Radical Storage",
-      "network": "travelpayouts",
-      "category": "Luggage storage",
-      "url": "https://radicalstorage.tpo.lv/20ZD2gCy",
-      "tracking_url": "https://tp.media/r?campaign_id=209&marker=787950&p=5867&trs=606759&u=https%3A%2F%2Fradicalstorage.com",
-      "description": "City luggage-storage locations",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-intui",
-      "name": "Intui",
-      "network": "travelpayouts",
-      "category": "Airport transfers",
-      "url": "https://intui.tpo.lv/hIWNopsW",
-      "tracking_url": "https://tp.media/r?campaign_id=22&marker=787950&p=657&trs=606759&u=https%3A%2F%2Fintui.travel",
-      "description": "Airport transfer services",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-compensair",
-      "name": "Compensair",
-      "network": "travelpayouts",
-      "category": "Passenger rights",
-      "url": "https://compensair.tpo.lv/V5XYe3D8",
-      "tracking_url": "https://tp.media/r?campaign_id=86&marker=787950&p=4129&trs=606759&u=https%3A%2F%2Fcompensair.com",
-      "description": "Flight compensation claim support",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-saily",
-      "name": "Saily",
-      "network": "travelpayouts",
-      "category": "eSIM & connectivity",
-      "url": "https://saily.tpo.lv/iVdEFv3R",
-      "tracking_url": "https://tp.media/r?campaign_id=629&marker=787950&p=8979&trs=606759&u=https%3A%2F%2Fsaily.com",
-      "description": "Digital SIM plans",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "owner-kkday",
-      "name": "KKday",
-      "network": "travelpayouts",
-      "category": "Tours & tickets",
-      "url": "https://kkday.tpo.lv/uWaD3sgW",
-      "tracking_url": "https://tp.media/r?campaign_id=633&marker=787950&p=9074&trs=606759&u=https%3A%2F%2Fkkday.com",
-      "description": "Tours and travel experiences",
-      "active": true,
-      "marker": "787950",
-      "trs": "606759"
-    },
-    {
-      "id": "amazon-unknown-books",
-      "name": "Unknown books",
-      "network": "amazon-associates",
-      "category": "Amazon Picks",
-      "url": "https://amzn.to/4f0psll",
-      "description": "Owner-approved Amazon product link",
-      "active": true
-    },
-    {
-      "id": "amazon-hot-wheels-sprint-circuit",
-      "name": "Hot Wheels Sprint Circuit",
-      "network": "amazon-associates",
-      "category": "Amazon Picks",
-      "url": "https://amzn.to/3XPGTiC",
-      "description": "Owner-approved Amazon product link",
-      "active": true
-    },
-    {
-      "id": "amazon-jellycat-bagel-gift",
-      "name": "Jellycat Bagel Gift",
-      "network": "amazon-associates",
-      "category": "Amazon Picks",
-      "url": "https://amzn.to/4AOBrei",
-      "description": "Owner-approved Amazon product link",
-      "active": true
-    },
-    {
-      "id": "amazon-christmas-puzzle-100",
-      "name": "Christmas Puzzle 100 Pieces",
-      "network": "amazon-associates",
-      "category": "Amazon Picks",
-      "url": "https://amzn.to/48LAF5K",
-      "description": "Owner-approved Amazon product link",
-      "active": true
-    },
-    {
-      "id": "amazon-exploding-kittens-drawing-game",
-      "name": "Exploding Kittens Drawing Game",
-      "network": "amazon-associates",
-      "category": "Amazon Picks",
-      "url": "https://amzn.to/4tmjVeR",
-      "description": "Owner-approved Amazon product link",
-      "active": true
-    },
-    {
-      "id": "amazon-customers-answer-everything",
-      "name": "Customers are the Answer to Everything",
-      "network": "amazon-associates",
-      "category": "Amazon Picks",
-      "url": "https://amzn.to/4j6yfVj",
-      "description": "Owner-approved Amazon product link",
-      "active": true
+      "description": "Kiwi.com flight link for czechia"
     }
   ]
 }
