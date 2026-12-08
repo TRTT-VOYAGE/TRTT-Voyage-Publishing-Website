@@ -1,0 +1,52 @@
+name: Telegram — Set PRAN Mini App Menu Button
+on:
+  workflow_dispatch:
+    inputs:
+      button_text:
+        description: Telegram bot menu button label
+        required: true
+        default: PRAN Invoice
+        type: string
+permissions:
+  contents: read
+jobs:
+  configure-menu:
+    if: github.actor == 'TRTT-VOYAGE'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate required configuration
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MINI_APP_URL: ${{ vars.PRAN_MINI_APP_URL }}
+          BUTTON_TEXT: ${{ inputs.button_text }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$BOT_TOKEN" || -z "$MINI_APP_URL" ]]; then
+            echo "BLOCKED: configure TELEGRAM_BOT_TOKEN and PRAN_MINI_APP_URL first."
+            exit 1
+          fi
+          python - <<'PY'
+          import os
+          from urllib.parse import urlparse
+          url = urlparse(os.environ["MINI_APP_URL"])
+          if url.scheme != "https" or not url.netloc:
+              raise SystemExit("BLOCKED: PRAN_MINI_APP_URL must be an absolute HTTPS URL.")
+          label = os.environ["BUTTON_TEXT"].strip()
+          if not label or len(label) > 64:
+              raise SystemExit("BLOCKED: button_text must contain 1-64 characters.")
+          PY
+          echo "::add-mask::$BOT_TOKEN"
+      - name: Set Telegram bot menu button
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MINI_APP_URL: ${{ vars.PRAN_MINI_APP_URL }}
+          BUTTON_TEXT: ${{ inputs.button_text }}
+        run: |
+          set -euo pipefail
+          PAYLOAD="$(python - <<'PY'
+          import json, os
+          print(json.dumps({"menu_button":{"type":"web_app","text":os.environ["BUTTON_TEXT"].strip(),"web_app":{"url":os.environ["MINI_APP_URL"]}}}))
+          PY
+          )"
+          RESPONSE="$(curl --fail --silent --show-error -H "Content-Type: application/json" -X POST "https://api.telegram.org/bot${BOT_TOKEN}/setChatMenuButton" --data "$PAYLOAD")"
+          python -c 'import json,sys; x=json.load(sys.stdin); assert x.get("ok") is True, "Telegram rejected menu button"; print("PASS: Telegram accepted the PRAN Mini App menu-button configuration.")' <<<"$RESPONSE"
