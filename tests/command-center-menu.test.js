@@ -27,6 +27,10 @@ test("Scenario status labels use ON only for running or success and OFF for bloc
   assert.match(html, /BLOCKED: "OFF · BLOCKED"/);
 });
 
+test("Scenario panel does not leak a literal newline escape into rendered HTML", () => {
+  assert.ok(!html.includes("\\n<div class=\"grid\">"));
+});
+
 test("Owner token is password-only and never stored in browser persistence", () => {
   assert.match(html, /id="scenario-token"[^>]*type="password"/);
   assert.doesNotMatch(html, /localStorage\.(setItem|getItem).*scenario-token/);
