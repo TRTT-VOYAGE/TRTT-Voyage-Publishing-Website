@@ -70,6 +70,18 @@ test("PRAN requires a customer and at least one invoice line", async () => {
   assert.equal(result.steps.find((x) => x.id === "vat").status, "BLOCKED");
 });
 
+test("PRAN blocks missing VAT, quantity or unit price instead of silently treating them as zero", async () => {
+  const missingVat = await runScenario("pran", { customerName: "Test", items: [{ description: "Service", quantity: 1, unitPrice: 10 }] });
+  assert.equal(missingVat.steps.find((x) => x.id === "bill").status, "BLOCKED");
+  const missingQty = await runScenario("pran", { customerName: "Test", taxPercent: 10, items: [{ description: "Service", unitPrice: 10 }] });
+  assert.equal(missingQty.steps.find((x) => x.id === "bill").status, "BLOCKED");
+});
+
+test("TRTT route rejects impossible calendar dates", async () => {
+  const result = await runScenario("voyage", { origin: "Cagliari", destination: "Rome", departureDate: "2026-02-31" });
+  assert.equal(result.steps.find((x) => x.id === "route").status, "BLOCKED");
+});
+
 test("TRTT route validates route details but gates deployment and bulk WhatsApp", async () => {
   const result = await runScenario("voyage", {
     origin: "Cagliari",
