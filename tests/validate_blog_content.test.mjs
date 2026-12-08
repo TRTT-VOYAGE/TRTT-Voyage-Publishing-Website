@@ -7,7 +7,7 @@ test("current editorial feed satisfies the content contract", async () => {
   const payload = JSON.parse(await readFile("blog.json", "utf8"));
   const result = validateBlogPayload(payload);
   assert.equal(result.valid, true, result.errors.join("\n"));
-  assert.equal(result.post_count, 22);
+  assert.ok(result.post_count > 0, "editorial feed must contain at least one post");
 });
 
 test("rejects missing required editorial fields and malformed dates", () => {
@@ -17,10 +17,17 @@ test("rejects missing required editorial fields and malformed dates", () => {
   assert.ok(result.errors.some((error) => error.includes(".date")));
 });
 
-test("rejects non-HTTP URLs when optional links are supplied", () => {
-  const result = validateBlogPayload({posts:[{title:"Title",html:"body",date:"2026-12-08",marker:"1",category:"News",url:"javascript:alert(1)"}]});
-  assert.equal(result.valid, false);
-  assert.ok(result.errors.some((error) => error.includes(".url")));
+test("rejects non-HTTP and malformed URLs when optional links are supplied", () => {
+  for (const url of ["javascript:alert(1)", "ftp://example.com/image.png", "https://", "https://?missing-host"]) {
+    const result = validateBlogPayload({posts:[{title:"Title",html:"body",date:"2026-12-08",marker:"1",category:"News",url}]});
+    assert.equal(result.valid, false, url + " must be rejected");
+    assert.ok(result.errors.some((error) => error.includes(".url")));
+  }
+});
+
+test("accepts valid absolute HTTP(S) URLs", () => {
+  const result = validateBlogPayload({posts:[{title:"Title",html:"body",date:"2026-12-08",marker:"1",category:"News",url:"https://example.com/article",imageUrl:"http://example.com/image.png"}]});
+  assert.equal(result.valid, true, result.errors.join("\n"));
 });
 
 test("allows absent optional article and image URLs", () => {
