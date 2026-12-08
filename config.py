@@ -48,7 +48,7 @@ with _catalog_path.open(encoding="utf-8") as _catalog_file:
 
 def _affiliate_url(service):
     if service["network"] == "amazon-associates":
-        return AMAZON_LINK
+        return service["url"]
     parsed = urlparse(service["url"])
     query = dict(parse_qsl(parsed.query, keep_blank_values=True))
     query["marker"] = MARKER
@@ -62,5 +62,5 @@ AFFILIATE_SERVICES = [
         "category": service["category"],
         "url": _affiliate_url(service),
     }
-    for service in _affiliate_catalog["services"]
+    for service in _affiliate_catalog["services"] if service.get("active") is True
 ]
