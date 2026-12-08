@@ -24,6 +24,7 @@ const DIRECTORY_RULES = [
   ['news/images', /\.(?:svg|png|jpe?g|webp|gif|ico)$/i],
   ['destinations', /\.html$/i],
   ['tools', /\.html$/i],
+  ['pran-invoice', /^(?:index\.html|app\.js|invoice-core\.js)$/i],
   ['trtt-shop', /\.html$/i],
   ['blog', /^(?!index\.html$).+\.html$/i]
 ];
