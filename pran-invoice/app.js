@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 const $=(id)=>document.getElementById(id),items=$("items"),currency=$("currency");
-const tg=window.Telegram&&window.Telegram.WebApp;if(tg){tg.ready();tg.expand();}
+const tg=window.Telegram&&window.Telegram.WebApp;if(tg){tg.ready();tg.expand();}\nconst serverlessStatus=$("serverless-status");\nif(serverlessStatus){\n if(tg&&tg.Serverless&&typeof tg.Serverless.call==="function"){\n  tg.Serverless.call("health",{},(error,result)=>{\n   if(error){serverlessStatus.textContent="Telegram Serverless unavailable: "+(error.message||"connection failed");return;}\n   serverlessStatus.textContent=result&&result.ok?"Connected to Telegram Serverless · authenticated Mini App session":"Serverless health check returned an unexpected response.";\n  });\n }else{serverlessStatus.textContent="Browser preview mode · open this page from the Telegram bot menu to connect Serverless.";}\n}
 const today=new Date();
 $("invoice-date").value=[today.getFullYear(),String(today.getMonth()+1).padStart(2,"0"),String(today.getDate()).padStart(2,"0")].join("-");
 $("invoice-number").value="PRAN-"+today.getFullYear()+String(today.getMonth()+1).padStart(2,"0")+String(today.getDate()).padStart(2,"0")+"-001";
