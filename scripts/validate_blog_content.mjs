@@ -1,7 +1,14 @@
 import {readFile} from "node:fs/promises";
 
-const HTTP_PREFIXES = ["http://", "https://"];
-const isHttpUrl = (value) => typeof value === "string" && HTTP_PREFIXES.some((prefix) => value.startsWith(prefix));
+const isHttpUrl = (value) => {
+  if (typeof value !== "string") return false;
+  try {
+    const parsed = new URL(value);
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") && parsed.hostname.length > 0;
+  } catch {
+    return false;
+  }
+};
 
 export function validateBlogPayload(payload) {
   const errors = [];
