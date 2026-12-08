@@ -13,7 +13,7 @@
 ## Evidence contract
 The dashboard reflects the repository state observed on 2026-12-08:
 - Publishing Website PR #212 is OPEN, not merged.
-- PR checks passed on head `9814ee35d0dbf5dbcb739576993ccc582c8251ba`.
+- PR #212 checks must be verified against its current head SHA in GitHub Actions; this document does not pin a stale commit hash.
 - Production deployment was not performed.
 - WhatsApp Business sender integration and recipient consent are not verified; messaging is blocked.
 - Google Sheets live write is not verified.
