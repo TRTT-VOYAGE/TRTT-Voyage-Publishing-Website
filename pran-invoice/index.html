@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11152d"><meta name="description" content="PRAN Edition invoice builder for TRTT Voyage.">
+<title>PRAN Invoice · TRTT Voyage</title>
+<style>
+:root{color-scheme:dark;--bg:#11152d;--panel:#1b2141;--line:#343b63;--gold:#d6a542;--pink:#e98baf;--muted:#aeb8d4;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#11152d,#20284a);color:var(--white);font:15px/1.5 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:22px 16px 48px}.brand{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:12px}
+h1{margin:6px 0 4px;font-size:clamp(26px,5vw,38px)}.sub{color:var(--muted);margin:0 0 22px}
+section{background:rgba(27,33,65,.96);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:17px;margin:0 0 14px;color:var(--pink)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}input,select{width:100%;min-width:0;background:#10152e;border:1px solid #465078;border-radius:9px;padding:11px;color:#fff;font:inherit}
+.items-head,.item{display:grid;grid-template-columns:minmax(0,1fr) 76px 105px 100px 36px;gap:8px;align-items:center}
+.items-head{color:var(--muted);font-size:11px;padding:0 2px 7px}.item{margin:8px 0}.item input{padding:9px 7px}
+button{border:0;border-radius:10px;padding:11px 15px;font:700 14px system-ui;cursor:pointer}
+.primary{background:var(--gold);color:#17192c}.secondary{background:#30395f;color:#fff;border:1px solid #505b86}.remove{background:#492d49;color:#ffd9e7;padding:8px}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.totals{max-width:340px;margin:12px 0 0 auto}.total-line{display:flex;justify-content:space-between;padding:6px 0;color:var(--muted)}.grand{border-top:1px solid var(--line);margin-top:5px;padding-top:12px;color:#fff;font-size:20px;font-weight:800}
+.note{font-size:12px;color:var(--muted);margin:14px 0 0}.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:22px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.items-head,.item{grid-template-columns:minmax(0,1fr) 55px 80px 78px 32px;gap:5px}.items-head{font-size:9px}.item input{font-size:12px;padding:9px 4px}main{padding:16px 10px 36px}section{padding:14px}}
+@media print{body{background:#fff;color:#111}.brand,h1,.sub,h2,.note,.footer{color:#111}main{max-width:none;padding:0}section{background:#fff;color:#111;border:1px solid #bbb;break-inside:avoid}input,select{background:#fff;color:#111;border:0;border-bottom:1px solid #ddd;padding:3px}.actions,.remove,.items-head .hide-print{display:none!important}.total-line{color:#333}.grand{color:#111;border-color:#aaa}}
+</style>
+<script src="https://telegram.org/js/telegram-web-app.js"></script><script defer src="./invoice-core.js"></script><script defer src="./app.js"></script>
+</head><body><main>
+<div class="brand">TRTT VOYAGE · DIAMOND EDITION</div><h1>PRAN Invoice</h1><p class="sub">Create a clean invoice inside Telegram or in your browser.</p>
+<section><h2>Invoice details</h2><div class="grid">
+<div><label for="issuer">From / Business</label><input id="issuer" maxlength="100" placeholder="Business or issuer name"></div>
+<div><label for="customer">Bill to</label><input id="customer" maxlength="100" placeholder="Customer name"></div>
+<div><label for="invoice-number">Invoice number</label><input id="invoice-number" maxlength="40"></div>
+<div><label for="invoice-date">Invoice date</label><input id="invoice-date" type="date"></div>
+<div><label for="currency">Currency</label><select id="currency"><option>EUR</option><option>USD</option><option>GBP</option><option>BDT</option></select></div>
+<div><label for="tax-rate">Tax / VAT (%)</label><input id="tax-rate" type="number" min="0" max="100" step="0.01" value="0"></div>
+</div></section>
+<section><h2>Items and services</h2><div class="items-head"><span>Description</span><span>Qty</span><span>Rate</span><span>Amount</span><span></span></div>
+<div id="items"></div><div class="actions"><button class="secondary" id="add-item" type="button">+ Add item</button></div>
+<div class="totals" aria-live="polite"><div class="total-line"><span>Subtotal</span><strong id="subtotal">€0.00</strong></div><div class="total-line"><span>Tax / VAT</span><strong id="tax-total">€0.00</strong></div><div class="total-line grand"><span>Total</span><strong id="grand-total">€0.00</strong></div></div>
+<div class="actions"><button class="primary" id="print-invoice" type="button">Print / Save PDF</button><button class="secondary" id="reset-invoice" type="button">Clear form</button></div>
+<p class="note">This tool creates a local invoice draft only. It does not collect payments, store customer records, send invoices, or determine legal tax compliance. Review all details and local requirements before issuing.</p>
+</section><div class="footer">DR-DK SOVEREIGN AI OS · TRTT Voyage · PRAN Edition</div>
+</main></body></html>
