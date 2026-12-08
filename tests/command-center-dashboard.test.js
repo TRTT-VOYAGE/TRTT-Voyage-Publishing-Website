@@ -4,11 +4,16 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 
 const html = fs.readFileSync("os-ai-command-center.html", "utf8");
+const pagesBuild = fs.readFileSync("scripts/build-github-pages.js", "utf8");
 
 test("OS-AI dashboard has GitHub-style top navigation and responsive menu", () => {
   for (const label of ["Repo", "PR", "Issues", "News", "Blog"]) assert.ok(html.includes(">" + label + "</a>"));
   assert.match(html, /aria-controls="primary-nav"/);
   assert.match(html, /nav\.classList\.toggle\("open",open\)/);
+});
+
+test("dashboard is included in the explicit public Pages allowlist", () => {
+  assert.match(pagesBuild, /\x27os-ai-command-center\\.html\x27/);
 });
 
 test("workflow canvas contains four connected, evidence-labelled nodes", () => {
