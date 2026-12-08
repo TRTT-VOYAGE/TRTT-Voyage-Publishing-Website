@@ -32,6 +32,39 @@ h2{font-size:.98rem;color:var(--fire);margin:0 0 13px;padding-bottom:9px;border-
 .command{display:flex;gap:8px;margin-top:10px}.command input{min-width:0;flex:1;background:#09090b;border:1px solid var(--fire);border-radius:7px;padding:10px;color:white;font:inherit}
 footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid var(--line);color:var(--ash);font-size:.78rem}footer b{color:var(--fire)}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.feed{height:240px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+
+/* Make.com-style governed scenario panel: monochrome, compact and keyboard accessible. */
+.scenario-panel{grid-column:1/-1;background:#fff;color:#111;border:1px solid #d0d7de;border-radius:10px;padding:18px;font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.scenario-panel h2{color:#111;border-color:#d0d7de;font:700 1rem/1.4 system-ui;margin:0 0 7px}
+.scenario-intro{margin:0 0 14px;color:#57606a;font-size:.84rem}
+.scenario-auth{display:flex;gap:8px;align-items:center;margin:0 0 14px;flex-wrap:wrap}
+.scenario-auth label{font-weight:650;font-size:.8rem}
+.scenario-auth input,.scenario-inputs input{min-width:0;border:1px solid #d0d7de;border-radius:6px;padding:8px 10px;background:#fff;color:#111;font:inherit}
+.scenario-auth input{flex:1;min-width:210px}
+.scenario-auth small{width:100%;color:#57606a;font-size:.75rem}
+.scenario-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.scenario-card{border:1px solid #d0d7de;border-radius:8px;background:#fff;overflow:hidden}
+.scenario-run{width:100%;display:flex;align-items:center;gap:9px;text-align:left;border:0;border-radius:0;background:#fff;color:#111;padding:12px 13px;font:650 .9rem/1.3 system-ui;cursor:pointer}
+.scenario-run:hover{background:#f6f8fa}
+.scenario-run:focus-visible{outline:2px solid #0969da;outline-offset:-3px}
+.scenario-run:disabled{opacity:.7;cursor:wait}
+.scenario-lamp{width:9px;height:9px;border-radius:50%;background:#cf222e;box-shadow:0 0 0 3px #cf222e18;flex:none}
+.scenario-lamp.running,.scenario-lamp.success{background:#1a7f37;box-shadow:0 0 0 3px #1a7f3722}
+.scenario-lamp.partial{background:#bf8700;box-shadow:0 0 0 3px #bf870022}
+.scenario-name{flex:1}
+.scenario-state{font-size:.7rem;letter-spacing:.04em;color:#57606a;font-weight:750}
+.scenario-steps{padding:0 13px 12px;color:#57606a;font-size:.73rem;line-height:1.55}
+.scenario-steps strong{color:#24292f;font-weight:650}
+.scenario-inputs{display:flex;gap:7px;flex-wrap:wrap;padding:0 13px 12px}
+.scenario-inputs input{width:calc(50% - 4px);font-size:.76rem}
+.scenario-inputs input.wide{width:100%}
+.scenario-results{padding:10px 13px;border-top:1px solid #d8dee4;background:#f6f8fa;color:#24292f;font-size:.76rem}
+.scenario-results:empty{display:none}
+.scenario-step{display:flex;gap:7px;align-items:flex-start;padding:3px 0}
+.scenario-step b{min-width:58px;font-size:.68rem}
+.scenario-step .pass{color:#1a7f37}.scenario-step .blocked{color:#9a6700}.scenario-step .fail{color:#cf222e}
+.scenario-output{margin:7px 0 0;color:#57606a;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px){.scenario-list{grid-template-columns:1fr}.scenario-inputs input{width:100%}.scenario-auth input{width:100%}}
 </style>
 </head>
 <body>
@@ -44,7 +77,51 @@ footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid va
  <div><strong>⚔️ ASHES &amp; ECHOES — ORIGINAL WAR-DRUM ENGINE</strong><small id="audio-status">Standby · Sound begins only after your click</small></div>
  <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><div class="visualizer" id="visualizer" aria-hidden="true"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div><button class="primary" id="drum-btn" type="button">▶ IGNITE WAR DRUMS</button></div>
 </section>
-<div class="grid">
+
+<section class="scenario-panel" id="scenario-control" aria-labelledby="scenario-heading">
+ <h2 id="scenario-heading">⚡ DR-DK OS-AI · SCENARIO CONTROL</h2>
+ <p class="scenario-intro">Menu click runs the selected backend scenario. Status changes only after the server confirms each step. Green = running/success · Red = off/blocked.</p>
+ <div class="scenario-auth">
+  <label for="scenario-token">Owner access</label>
+  <input id="scenario-token" type="password" autocomplete="off" placeholder="COMMAND_CENTER_ACCESS_TOKEN · not saved">
+  <small>Enter the deployment's Command Center access token here. It stays in this page session and is never written to local storage.</small>
+ </div>
+ <div class="scenario-list">
+  <article class="scenario-card" data-scenario="news">
+   <button class="scenario-run" type="button" data-run="news"><i class="scenario-lamp off" aria-hidden="true"></i><span class="scenario-name">সংবাদ ⚡ Scenario</span><span class="scenario-state">OFF</span></button>
+   <div class="scenario-steps"><strong>Fetch News</strong> → Publish Blog → WhatsApp → Sheet</div>
+   <div class="scenario-results" aria-live="polite"></div>
+  </article>
+  <article class="scenario-card" data-scenario="pran">
+   <button class="scenario-run" type="button" data-run="pran"><i class="scenario-lamp off" aria-hidden="true"></i><span class="scenario-name">PRAN Edition ⚡ Scenario</span><span class="scenario-state">OFF</span></button>
+   <div class="scenario-inputs">
+    <input class="wide" data-field="customerName" placeholder="Customer / Client name" aria-label="Invoice customer name">
+    <input data-field="description" placeholder="Item / Service" aria-label="Invoice item description">
+    <input type="number" min="0" step="0.01" data-field="quantity" placeholder="Qty" aria-label="Invoice quantity">
+    <input type="number" min="0" step="0.01" data-field="unitPrice" placeholder="Rate (€)" aria-label="Invoice unit price">
+    <input type="number" min="0" max="100" step="0.01" data-field="taxPercent" placeholder="VAT %" aria-label="VAT percent">
+   </div>
+   <div class="scenario-steps"><strong>Bill</strong> → VAT → WhatsApp Bill</div>
+   <div class="scenario-results" aria-live="polite"></div>
+  </article>
+  <article class="scenario-card" data-scenario="voyage">
+   <button class="scenario-run" type="button" data-run="voyage"><i class="scenario-lamp off" aria-hidden="true"></i><span class="scenario-name">TRTT Voyage ⚡ Scenario</span><span class="scenario-state">OFF</span></button>
+   <div class="scenario-inputs">
+    <input data-field="origin" placeholder="From / Origin" aria-label="Route origin">
+    <input data-field="destination" placeholder="To / Destination" aria-label="Route destination">
+    <input class="wide" type="date" data-field="departureDate" aria-label="Departure date">
+   </div>
+   <div class="scenario-steps"><strong>New Route</strong> → Deploy Vercel → WhatsApp 1,200 Users</div>
+   <div class="scenario-results" aria-live="polite"></div>
+  </article>
+  <article class="scenario-card" data-scenario="blog">
+   <button class="scenario-run" type="button" data-run="blog"><i class="scenario-lamp off" aria-hidden="true"></i><span class="scenario-name">Blog ⚡ Scenario</span><span class="scenario-state">OFF</span></button>
+   <div class="scenario-steps"><strong>Fetch Posts</strong> → Validate Source → Prepare Draft → Publish Blog</div>
+   <div class="scenario-results" aria-live="polite"></div>
+  </article>
+ </div>
+</section>
+\n<div class="grid">
  <section class="card">
   <h2>📊 PUBLIC GITHUB TELEMETRY</h2>
   <div class="stat"><span>Account</span><span class="value">TRTT-VOYAGE</span></div>
@@ -75,6 +152,77 @@ footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid va
  const terminal = $("terminal");
  function log(tag,message){const p=document.createElement("p");const t=document.createElement("span");t.className="tag";t.textContent="["+tag+"] ";p.append(t,document.createTextNode(String(message)));terminal.append(p);terminal.scrollTop=terminal.scrollHeight;}
  const API="https://api.github.com";
+ // Scenario buttons invoke the authenticated server-side runner; no fake local success states.
+ const scenarioCards = Array.from(document.querySelectorAll("[data-scenario]"));
+ function setScenarioState(card, state) {
+  const button = card.querySelector(".scenario-run");
+  const lamp = button.querySelector(".scenario-lamp");
+  button.querySelector(".scenario-state").textContent = state;
+  lamp.className = "scenario-lamp " + String(state).toLowerCase();
+ }
+ function renderScenarioResult(card, result) {
+  const target = card.querySelector(".scenario-results");
+  target.replaceChildren();
+  (result.steps || []).forEach(item => {
+   const row = document.createElement("div"); row.className = "scenario-step";
+   const status = document.createElement("b"); status.className = String(item.status || "").toLowerCase(); status.textContent = item.status;
+   const detail = document.createElement("span"); detail.textContent = item.label + " — " + item.detail;
+   row.append(status, detail); target.append(row);
+  });
+  const output = document.createElement("p"); output.className = "scenario-output";
+  if (result.output && result.output.invoice) {
+   const invoice = result.output.invoice;
+   output.textContent = "Invoice: " + invoice.currency + " " + invoice.total.toFixed(2) + " · VAT " + invoice.tax.toFixed(2);
+  } else if (result.output && result.output.routeDraft) {
+   const route = result.output.routeDraft;
+   output.textContent = "Route draft: " + route.origin + " → " + route.destination + " · " + route.departureDate;
+  } else if (result.output && result.output.draftPreview) {
+   output.textContent = "Draft preview: " + result.output.draftPreview.title + " · " + result.output.draftPreview.sourceUrl;
+  } else if (result.output && Array.isArray(result.output.posts)) {
+   output.textContent = "Feed items fetched: " + result.output.posts.length;
+  }
+  if (output.textContent) target.append(output);
+ }
+ function scenarioInput(card, id) {
+  const value = field => card.querySelector('[data-field="' + field + '"]')?.value?.trim() || "";
+  if (id === "pran") {
+   const quantity = value("quantity"), unitPrice = value("unitPrice"), taxPercent = value("taxPercent");
+   return { customerName: value("customerName"), currency: "EUR", taxPercent: taxPercent === "" ? "" : Number(taxPercent),
+    items: value("description") || quantity !== "" || unitPrice !== "" ? [{ description: value("description"), quantity: quantity === "" ? NaN : Number(quantity), unitPrice: unitPrice === "" ? NaN : Number(unitPrice) }] : [] };
+  }
+  if (id === "voyage") return { origin: value("origin"), destination: value("destination"), departureDate: value("departureDate") };
+  return {};
+ }
+ async function runScenarioFromMenu(id) {
+  const card = document.querySelector('[data-scenario="' + id + '"]');
+  const button = card && card.querySelector(".scenario-run");
+  if (!card || !button || button.disabled) return;
+  const token = $("scenario-token").value.trim();
+  if (!token) {
+   setScenarioState(card, "BLOCKED");
+   card.querySelector(".scenario-results").textContent = "BLOCKED — Owner access token is required. Add COMMAND_CENTER_ACCESS_TOKEN in this page; never paste it into chat.";
+   return;
+  }
+  button.disabled = true; setScenarioState(card, "RUNNING");
+  card.querySelector(".scenario-results").textContent = "Scenario execution started…";
+  try {
+   const response = await fetch("/api/command-center/scenarios", {
+    method: "POST", headers: { "Content-Type": "application/json", "Authorization": "Bearer " + token },
+    body: JSON.stringify({ scenarioId: id, input: scenarioInput(card, id) }), cache: "no-store"
+   });
+   const result = await response.json();
+   if (!response.ok) throw new Error(result.error || "Scenario endpoint returned HTTP " + response.status);
+   renderScenarioResult(card, result);
+   setScenarioState(card, result.status === "SUCCESS" ? "SUCCESS" : result.status === "FAILED" ? "FAILED" : "PARTIAL");
+   log("SCENARIO", id + " completed with " + result.status + "; " + (result.steps || []).filter(x => x.status === "PASS").length + " step(s) passed.");
+  } catch (error) {
+   setScenarioState(card, "BLOCKED");
+   card.querySelector(".scenario-results").textContent = "BLOCKED — " + error.message;
+   log("SCENARIO", id + " blocked: " + error.message);
+  } finally { button.disabled = false; }
+ }
+ document.querySelectorAll("[data-run]").forEach(button => button.addEventListener("click", () => runScenarioFromMenu(button.dataset.run)));
+
  async function sync(){
   $("sync-btn").disabled=true;$("system-status").textContent="● SYNCING PUBLIC DATA";
   try{
