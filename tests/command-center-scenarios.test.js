@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { runScenario, safeArticleUrl, normalizeEntry } = require("../lib/command-center/scenarios");
+const { runScenario, safeArticleUrl, normalizeEntry, cleanText } = require("../lib/command-center/scenarios");
 
 function feedResponse(source, entries = []) {
   return {
@@ -23,6 +23,12 @@ function fakeFetch() {
   ];
   return async () => responses.shift();
 }
+
+test("feed text sanitizer removes malformed script/style closers and does not decode markup", () => {
+  assert.equal(cleanText("before<script>alert(1)</script >after"), "before after");
+  assert.equal(cleanText("before<style>body{display:none}</style >after"), "before after");
+  assert.equal(cleanText("&lt;script&gt;alert(1)&lt;/script&gt; &amp; safe"), "safe");
+});
 
 test("Blogger feed parser accepts only approved HTTPS Blogger/TRTT article URLs", () => {
   assert.equal(safeArticleUrl({ link: [{ rel: "alternate", href: "https://evil.example/post" }] }), "");
