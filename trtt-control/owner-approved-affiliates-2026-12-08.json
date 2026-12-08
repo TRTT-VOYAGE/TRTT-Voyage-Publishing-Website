@@ -55,10 +55,10 @@
       "trs": "606759"
     },
     {
-      "id": "travelpayouts",
-      "name": "Travelpayouts / Welcome Pickups",
+      "id": "welcome-pickups",
+      "name": "Welcome Pickups",
       "network": "Travelpayouts",
-      "category": "Travel booking network",
+      "category": "Airport transfers",
       "url": "https://tpo.lv/Vdz9laoh",
       "tracking_url": "https://tp.media/r?campaign_id=627&marker=787950&p=8919&trs=606759&u=https%3A%2F%2Fwelcomepickups.com",
       "marker": "787950",
