@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "static": {
+    "source": "pran-invoice",
+    "headers": [
+      {
+        "path": "/*",
+        "set": {
+          "Referrer-Policy": "no-referrer",
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    ]
+  },
+  "schedules": {
+    "drdk-os-news": {
+      "task": "publishNews",
+      "cron": "*/15 * * * *",
+      "enabled": false,
+      "input": {
+        "channelId": ""
+      }
+    }
+  }
+}
