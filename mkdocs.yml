@@ -1,6 +1,6 @@
-site_name: "TRTT-VOYAGE-ALL-LIVE Documentation"
+site_name: "TRTT Voyage Publishing Website Documentation"
 site_description: "Repository-specific handbook and verified operating guidance."
-repo_url: "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE"
+repo_url: "https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website"
 edit_uri: "edit/main/docs/handbook/"
 docs_dir: docs/handbook
 site_dir: site
