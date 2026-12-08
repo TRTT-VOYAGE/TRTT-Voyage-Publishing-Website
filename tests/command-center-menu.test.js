@@ -28,6 +28,6 @@ test("Scenario status labels use ON only for running or success and OFF for bloc
 });
 
 test("Owner token is password-only and never stored in browser persistence", () => {
-  assert.match(html, /type="password"[^>]*id="scenario-token"/);
+  assert.match(html, /id="scenario-token"[^>]*type="password"/);
   assert.doesNotMatch(html, /localStorage\.(setItem|getItem).*scenario-token/);
 });
