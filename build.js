@@ -19,7 +19,7 @@ for(const file of listHtml(dist)){
   let page=fs.readFileSync(file,'utf8');
   if(!page.includes('trtt-owned-navigation.js')){
     const close=page.toLowerCase().lastIndexOf('</body>');
-    page=close>=0?page.slice(0,close)+networkScriptTag+'\\n'+page.slice(close):page+'\\n'+networkScriptTag;
+    page=close>=0?page.slice(0,close)+networkScriptTag+'\n'+page.slice(close):page+'\n'+networkScriptTag;
     fs.writeFileSync(file,page,'utf8');
   }
 }
