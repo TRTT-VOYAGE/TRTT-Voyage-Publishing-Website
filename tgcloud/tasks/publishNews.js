@@ -7,15 +7,12 @@ const FEEDS = [
 
 function plainText(value) {
   return String(value || '')
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<script\\b[^>]*>[\\s\\S]*?<\\/script\\s*>/gi, ' ')
+    .replace(/<style\\b[^>]*>[\\s\\S]*?<\\/style\\s*>/gi, ' ')
     .replace(/<[^>]*>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;/gi, "'")
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
+    // Keep entity-encoded markup encoded; never turn feed text back into HTML.
+    .replace(/&(?:nbsp|amp|quot|#39|lt|gt);/gi, ' ')
+    .replace(/&#(?:x[0-9a-f]+|[0-9]+);/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
