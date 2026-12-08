@@ -10,7 +10,7 @@ FEEDS = [
     ("TRTT Voyage", "https://trttvoyage.blogspot.com/feeds/posts/default?alt=rss&max-results=100"),
     ("TRTT News 24 BD", "https://trttnews24bd.blogspot.com/feeds/posts/default?alt=rss&max-results=100"),
 ]
-STATE_PATH = Path(".telegram-state/sent-posts.json")
+STATE_PATH = Path(os.environ.get("TELEGRAM_STATE_PATH", ".telegram-state/sent-posts.json"))
 
 class TextExtractor(HTMLParser):
     def __init__(self):
