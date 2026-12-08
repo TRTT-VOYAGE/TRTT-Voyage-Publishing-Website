@@ -68,6 +68,7 @@ test("PRAN requires a customer and at least one invoice line", async () => {
   const result = await runScenario("pran", {});
   assert.equal(result.steps.find((x) => x.id === "bill").status, "BLOCKED");
   assert.equal(result.steps.find((x) => x.id === "vat").status, "BLOCKED");
+  assert.equal(result.status, "BLOCKED");
 });
 
 test("PRAN blocks missing VAT, quantity or unit price instead of silently treating them as zero", async () => {
