@@ -13,7 +13,7 @@ test("OS-AI dashboard has GitHub-style top navigation and responsive menu", () =
 });
 
 test("dashboard is included in the explicit public Pages allowlist", () => {
-  assert.match(pagesBuild, /\x27os-ai-command-center\\.html\x27/);
+  assert.ok(pagesBuild.includes("'os-ai-command-center.html'"));
 });
 
 test("workflow canvas contains four connected, evidence-labelled nodes", () => {
