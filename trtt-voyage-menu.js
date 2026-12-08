@@ -44,10 +44,12 @@
     allowedDomains: Object.freeze(["trttvoyage.com", "www.trttvoyage.com", "trttvoyage.vercel.app"]),
     affiliate: Object.freeze({
       marker: Number(MARKER_NUMBER),
-      aviasales: "https://aviasales.tpo.lv/Fb8U9yav?marker=787950",
-      klook: "https://klook.tpo.lv/TWKnemhz?marker=787950",
-      airalo: "https://airalo.tpo.lv/ZZoQC7Mz?marker=787950",
-      gettransfer: "https://gettransfer.tpo.lv/1u8zRU5s?marker=787950",
+      aviasales: "https://aviasales.tpo.lv/LLbLTymw",
+      klook: "https://klook.tpo.lv/ECszEI4n",
+      airalo: "https://airalo.tpo.lv/NGwEnm7U",
+      yesim: "https://yesim.tpo.lv/oBpDlHIB",
+      gettransfer: "https://gettransfer.tpo.lv/L0tsOXxz",
+      kiwitaxi: "https://kiwitaxi.tpo.lv/BZ6Jk3DB",
       amazon: "https://www.trttvoyage.com/p/amazon-picks.html"
     }),
     signature: Object.freeze({ name:'TRTT Voyage',g:'#E98BAF',k:'#D6A542',p:'#B77991' }),
