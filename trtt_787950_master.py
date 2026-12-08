@@ -24,12 +24,12 @@ LIVE_APP = "https://trttvoyage.vercel.app"
 AFFILIATES = {service["id"]: service["url"] for service in AFFILIATE_SERVICES}
 # Prefer the newest owner-supplied partner campaigns while retaining legacy campaign IDs.
 for _preferred_id, _campaign_id in {
-    "aviasales": "owner-aviasales",
-    "klook": "owner-klook",
-    "yesim": "owner-yesim",
-    "kiwitaxi": "owner-kiwitaxi",
-    "localrent": "owner-localrent",
-    "tiqets": "owner-tiqets",
+    "aviasales": "aviasales-nov30",
+    "klook": "klook-nov30",
+    "yesim": "yesim-nov30",
+    "kiwitaxi": "kiwitaxi-nov30",
+    "localrent": "localrent-nov30",
+    "tiqets": "tiqets-nov30",
 }.items():
     AFFILIATES[_preferred_id] = AFFILIATES[_campaign_id]
 
@@ -128,19 +128,22 @@ def _plain_word_count(content: str) -> int:
 
 
 def _affiliate_list() -> str:
-    """List owner-approved Amazon product links and current travel partners."""
-    items = list(AMAZON_ITEMS) + [
-        ("Aviasales flight comparison", AFFILIATES["owner-aviasales"]),
-        ("Klook activities and experiences", AFFILIATES["owner-klook"]),
-        ("Airalo travel eSIM options", AFFILIATES["owner-airalo"]),
-        ("Yesim travel eSIM options", AFFILIATES["owner-yesim"]),
-        ("GetTransfer airport transfers", AFFILIATES["owner-gettransfer"]),
-        ("Kiwitaxi airport transfers", AFFILIATES["owner-kiwitaxi"]),
-        ("Localrent car rentals", AFFILIATES["owner-localrent"]),
-        ("Tiqets attraction tickets", AFFILIATES["owner-tiqets"]),
+    """List the Amazon Picks hub, configured general CTA, and travel partners."""
+    items = [
+        ("TRTT Voyage Amazon Picks — six approved items", AMAZON_LINK),
+        ("Aviasales flight comparison", AFFILIATES["aviasales"]),
+        ("Klook activities and experiences", AFFILIATES["klook"]),
+        ("Airalo travel eSIM options", AFFILIATES["airalo"]),
+        ("GetTransfer airport transfers", AFFILIATES["gettransfer"]),
+        ("Yesim travel eSIM options", AFFILIATES["yesim-nov30"]),
+        ("Kiwitaxi airport transfers", AFFILIATES["kiwitaxi-nov30"]),
+        ("Localrent car rentals", AFFILIATES["localrent-nov30"]),
+        ("Tiqets attraction tickets", AFFILIATES["tiqets-nov30"]),
     ]
     return "<ul>" + "".join(
-        f'<li><a href="{html.escape(url, quote=True)}" rel="sponsored nofollow noopener" target="_blank">{html.escape(label)}</a></li>'
+        (f'<li><a href="{html.escape(url, quote=True)}" rel="noopener">{label}</a></li>'
+         if "amazon-picks.html" in url else
+         f'<li><a href="{html.escape(url, quote=True)}" rel="sponsored nofollow noopener" target="_blank">{label}</a></li>')
         for label, url in items
     ) + "</ul>"
 
