@@ -12,8 +12,9 @@ test("OS-AI dashboard has GitHub-style top navigation and responsive menu", () =
   assert.match(html, /nav\.classList\.toggle\("open",open\)/);
 });
 
-test("dashboard is included in the explicit public Pages allowlist", () => {
+test("dashboard and static PRAN app are included in the explicit public Pages allowlist", () => {
   assert.ok(pagesBuild.includes("'os-ai-command-center.html'"));
+  assert.ok(pagesBuild.includes("['pran-invoice'"));
 });
 
 test("workflow canvas contains four connected, evidence-labelled nodes", () => {
