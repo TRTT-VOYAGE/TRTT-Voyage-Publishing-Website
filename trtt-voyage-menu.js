@@ -10,11 +10,13 @@
 
   var MENU_TOOLS = Object.freeze([
     Object.freeze({id:"official-site",label:"TRTT Voyage",url:"https://trttvoyage.com/"}),
-    Object.freeze({id:"main-hub",label:"Travel Tools",url:"https://trttvoyage.vercel.app/super-app?marker=787950"}),
-    Object.freeze({id:"flights",label:"Flights",url:"https://aviasales.tpo.lv/Fb8U9yav?marker=787950"}),
-    Object.freeze({id:"ghost-esim",label:"eSIM",url:"https://airalo.tpo.lv/ZZoQC7Mz?marker=787950"}),
-    Object.freeze({id:"ride-stay",label:"Transfers",url:"https://gettransfer.tpo.lv/1u8zRU5s?marker=787950"}),
-    Object.freeze({id:"experiences",label:"Activities",url:"https://klook.tpo.lv/TWKnemhz?marker=787950"})
+    Object.freeze({id:"main-hub",label:"Travel Tools",url:"https://trttvoyage.vercel.app/super-app"}),
+    Object.freeze({id:"flights",label:"Flights",url:"https://aviasales.tpo.lv/LLbLTymw"}),
+    Object.freeze({id:"ghost-esim",label:"eSIM",url:"https://airalo.tpo.lv/NGwEnm7U"}),
+    Object.freeze({id:"ride-stay",label:"Transfers",url:"https://gettransfer.tpo.lv/L0tsOXxz"}),
+    Object.freeze({id:"experiences",label:"Activities",url:"https://klook.tpo.lv/ECszEI4n"}),
+    Object.freeze({id:"amazon-picks",label:"Amazon Picks",url:"https://www.trttvoyage.com/p/amazon-picks.html"}),
+    Object.freeze({id:"airport-taxi",label:"Airport Taxi",url:"https://kiwitaxi.tpo.lv/BZ6Jk3DB"})
   ]);
   var MARKER_LOCK = Object.freeze({value:"787950",hex:"373837393530"});
   function mountBottomMenu(){
