@@ -24,12 +24,12 @@ LIVE_APP = "https://trttvoyage.vercel.app"
 AFFILIATES = {service["id"]: service["url"] for service in AFFILIATE_SERVICES}
 # Prefer the newest owner-supplied partner campaigns while retaining legacy campaign IDs.
 for _preferred_id, _campaign_id in {
-    "aviasales": "aviasales-nov30",
-    "klook": "klook-nov30",
-    "yesim": "yesim-nov30",
-    "kiwitaxi": "kiwitaxi-nov30",
-    "localrent": "localrent-nov30",
-    "tiqets": "tiqets-nov30",
+    "aviasales": "owner-aviasales",
+    "klook": "owner-klook",
+    "yesim": "owner-yesim",
+    "kiwitaxi": "owner-kiwitaxi",
+    "localrent": "owner-localrent",
+    "tiqets": "owner-tiqets",
 }.items():
     AFFILIATES[_preferred_id] = AFFILIATES[_campaign_id]
 
