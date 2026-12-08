@@ -128,22 +128,19 @@ def _plain_word_count(content: str) -> int:
 
 
 def _affiliate_list() -> str:
-    """List the Amazon Picks hub, configured general CTA, and travel partners."""
-    items = [
-        ("TRTT Voyage Amazon Picks — six approved items", AMAZON_LINK),
-        ("Aviasales flight comparison", AFFILIATES["aviasales"]),
-        ("Klook activities and experiences", AFFILIATES["klook"]),
-        ("Airalo travel eSIM options", AFFILIATES["airalo"]),
-        ("GetTransfer airport transfers", AFFILIATES["gettransfer"]),
-        ("Yesim travel eSIM options", AFFILIATES["yesim-nov30"]),
-        ("Kiwitaxi airport transfers", AFFILIATES["kiwitaxi-nov30"]),
-        ("Localrent car rentals", AFFILIATES["localrent-nov30"]),
-        ("Tiqets attraction tickets", AFFILIATES["tiqets-nov30"]),
+    """List owner-approved Amazon product links and current travel partners."""
+    items = list(AMAZON_ITEMS) + [
+        ("Aviasales flight comparison", AFFILIATES["owner-aviasales"]),
+        ("Klook activities and experiences", AFFILIATES["owner-klook"]),
+        ("Airalo travel eSIM options", AFFILIATES["owner-airalo"]),
+        ("Yesim travel eSIM options", AFFILIATES["owner-yesim"]),
+        ("GetTransfer airport transfers", AFFILIATES["owner-gettransfer"]),
+        ("Kiwitaxi airport transfers", AFFILIATES["owner-kiwitaxi"]),
+        ("Localrent car rentals", AFFILIATES["owner-localrent"]),
+        ("Tiqets attraction tickets", AFFILIATES["owner-tiqets"]),
     ]
     return "<ul>" + "".join(
-        (f'<li><a href="{html.escape(url, quote=True)}" rel="noopener">{label}</a></li>'
-         if "amazon-picks.html" in url else
-         f'<li><a href="{html.escape(url, quote=True)}" rel="sponsored nofollow noopener" target="_blank">{label}</a></li>')
+        f'<li><a href="{html.escape(url, quote=True)}" rel="sponsored nofollow noopener" target="_blank">{html.escape(label)}</a></li>'
         for label, url in items
     ) + "</ul>"
 
