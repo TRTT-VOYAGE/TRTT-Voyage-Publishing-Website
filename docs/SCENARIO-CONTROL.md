@@ -24,6 +24,7 @@ The ASHES KING Command Center exposes four menu actions backed by the authentica
 - `RUNNING`: an authenticated backend execution request is in progress.
 - `SUCCESS`: every step completed.
 - `PARTIAL`: at least one step passed and at least one step is explicitly blocked.
+- `BLOCKED`: every step is gated and no step passed.
 - `FAILED`: a required execution step failed.
 
 Green lamps are used only for RUNNING and SUCCESS. A blocked downstream step must never be shown as successful.
