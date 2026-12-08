@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<meta name="description" content="TRTT Voyage OS-AI — workflow canvas, verified release news, and a clean editorial reader.">
+<title>TRTT Voyage · OS-AI Command Center</title>
+<style>
+:root{color-scheme:light;--ink:#111827;--muted:#667085;--line:#d0d7de;--paper:#fff;--soft:#f6f8fa;--black:#09090b;--gold:#f2c94c;--green:#1f883d;--green-dark:#1a7f37;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit}.topbar{background:var(--black);color:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:20}
+.topbar-inner{max-width:var(--max);min-height:68px;margin:auto;padding:0 20px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:850;letter-spacing:.02em;white-space:nowrap}
+.brand-mark{width:34px;height:34px;border:1px solid #6b7280;border-radius:9px;display:grid;place-items:center;color:var(--gold);font-size:17px}
+.brand small{display:block;color:#a1a1aa;font-size:9px;letter-spacing:.16em;font-weight:650}
+.nav{display:flex;align-items:center;gap:5px;margin-left:auto}
+.nav a{padding:10px 12px;border-radius:7px;color:#d4d4d8;text-decoration:none;font-size:13px;font-weight:700}
+.nav a:hover,.nav a[aria-current=page]{background:#27272a;color:#fff}
+.nav a[aria-current=page]{box-shadow:inset 0 -2px var(--gold)}
+.menu-toggle{display:none;margin-left:auto;border:1px solid #52525b;border-radius:7px;background:#18181b;color:white;padding:8px 12px;font:inherit}
+.wrap{max-width:var(--max);margin:auto;padding:28px 20px 70px}
+.hero{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:12px 0 22px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;color:#57606a}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.13;letter-spacing:-.04em;margin:8px 0}
+.hero p{margin:0;color:var(--muted);max-width:680px}
+.hero-meta{border:1px solid var(--line);border-radius:8px;padding:8px 11px;color:#57606a;font-size:12px;white-space:nowrap}
+.section{margin-top:32px;scroll-margin-top:88px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:14px}
+.section-head h2{font-size:21px;letter-spacing:-.025em;margin:0}
+.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.kicker{font-size:10px;letter-spacing:.12em;font-weight:850;color:#57606a}
+.workflow-shell{border:1px solid var(--line);border-radius:12px;background:#fff;padding:18px}
+.workflow-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.workflow-top strong{font-size:14px}
+.workflow-top span{font-size:11px;color:var(--muted)}
+.canvas-scroll{overflow-x:auto;padding:6px 0 12px}
+.workflow-svg{display:block;width:100%;min-width:780px;height:auto}
+.workflow-svg .connector{stroke:#8c959f;stroke-width:2.5;fill:none}
+.workflow-svg .node{fill:#fff;stroke:#8c959f;stroke-width:1.5}
+.workflow-svg .node-title{font:700 15px system-ui;fill:#24292f}
+.workflow-svg .node-step{font:11px system-ui;fill:#57606a}
+.workflow-svg .node-state{font:700 10px system-ui;fill:#57606a;letter-spacing:.04em}
+.workflow-svg .node-num{font:700 11px system-ui;fill:#57606a}
+.canvas-legend{display:flex;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px;color:#57606a;font-size:11px}
+.legend-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8c959f;margin-right:6px}
+.workflow-note{font-size:12px;color:#57606a;margin:12px 0 0}
+.news-list{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.news-row{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:14px;align-items:center;padding:15px 17px;border-bottom:1px solid var(--line);text-decoration:none;background:#fff}
+.news-row:last-child{border-bottom:0}.news-row:hover{background:#f6f8fa}
+.news-id{font-size:12px;font-weight:800;color:#57606a;font-variant-numeric:tabular-nums}
+.news-title{font-size:14px;font-weight:750;color:#24292f}
+.news-meta{font-size:11px;color:#57606a;margin-top:3px}
+.state{display:inline-flex;align-items:center;justify-content:center;border:1px solid #d0d7de;border-radius:99px;padding:4px 9px;background:#f6f8fa;color:#57606a;font-size:10px;font-weight:800;white-space:nowrap}
+.state.open{background:#fff8c5;border-color:#d4a72c;color:#7d4e00}
+.state.blocked{background:#fff1f0;border-color:#ff8182;color:#a40e26}
+.news-arrow{color:#57606a;font-size:16px}
+.article{max-width:850px;margin:auto;border:1px solid var(--line);border-radius:12px;padding:clamp(20px,4vw,42px);background:#fff}
+.article .article-label{font-size:11px;color:#57606a;font-weight:800;letter-spacing:.12em}
+.article h2{font-size:clamp(25px,4vw,34px);line-height:1.2;letter-spacing:-.035em;margin:10px 0 8px}
+.article .lead{font-size:18px;line-height:1.7;color:#3d444d}
+.article h3{font-size:20px;margin:26px 0 8px}
+.article p,.article li{font-size:16px;line-height:1.85;color:#24292f}
+.article ul{padding-left:22px}
+.article-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:800;border:1px solid transparent}
+.btn-green{background:var(--green);border-color:#1a7f37;color:#fff}
+.btn-green:hover{background:var(--green-dark)}
+.btn-outline{border-color:var(--line);background:#fff;color:#24292f}
+.btn-outline:hover{background:#f6f8fa}
+.footer{margin-top:38px;border-top:1px solid var(--line);padding:20px 0;color:#57606a;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.footer a{color:#24292f}
+@media(max-width:700px){.topbar-inner{min-height:60px;flex-wrap:wrap;padding:10px 16px}.menu-toggle{display:block}.nav{display:none;order:3;flex-basis:100%;margin:0;flex-wrap:wrap;padding:4px 0 8px}.nav.open{display:flex}.nav a{padding:9px 10px}.hero{align-items:flex-start;flex-direction:column}.hero-meta{white-space:normal}.section-head{align-items:flex-start;flex-direction:column}.news-row{grid-template-columns:56px minmax(0,1fr);gap:9px}.news-row .state{grid-column:2;justify-self:start}.article .lead{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="#home" aria-label="TRTT Voyage OS-AI home"><span class="brand-mark">T</span><span>TRTT VOYAGE<small>DIAMOND KING · OS-AI</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
+  <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+   <a href="https://github.com/TRTT-VOYAGE" target="_blank" rel="noopener noreferrer">Repo</a>
+   <a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pulls" target="_blank" rel="noopener noreferrer">PR</a>
+   <a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+   <a href="#news" aria-current="page">News</a>
+   <a href="#blog">Blog</a>
+   <a href="/pran-invoice/">PRAN</a>
+  </nav>
+ </div>
+</header>
+<main class="wrap" id="home">
+ <section class="hero">
+  <div><div class="eyebrow">TRTT VOYAGE · DR-DK SOVEREIGN AI OS</div><h1>One workspace. Clear proof.</h1><p>A clean command view for workflows, release updates and practical guides. Every status reflects available evidence—not a visual promise.</p></div>
+  <div class="hero-meta">OWNER REVIEW · HUMAN APPROVAL REQUIRED</div>
+ </section>
+
+ <section class="section" id="workflow">
+  <div class="section-head"><div><div class="kicker">AUTOMATION MAP</div><h2>Workflow Canvas</h2><p>PR merge → deploy → message → record</p></div><span class="state">STATIC VIEW · NO ANIMATION</span></div>
+  <div class="workflow-shell">
+   <div class="workflow-top"><strong>Release &amp; notification pipeline</strong><span>Evidence state · 08 Dec 2026</span></div>
+   <div class="canvas-scroll" role="region" aria-label="Scrollable workflow canvas" tabindex="0">
+    <svg class="workflow-svg" viewBox="0 0 1000 210" role="img" aria-labelledby="flow-title flow-desc">
+     <title id="flow-title">Four-step OS-AI workflow</title><desc id="flow-desc">Pull request merge, Vercel deployment, WhatsApp notification, and Google Sheets record. Current steps are waiting or blocked and are not represented as completed.</desc>
+     <path class="connector" d="M225 91 H275 M475 91 H525 M725 91 H775"/>
+     <path class="connector" d="M265 84 L275 91 L265 98 M515 84 L525 91 L515 98 M765 84 L775 91 L765 98"/>
+     <rect class="node" x="20" y="34" width="205" height="116" rx="14"/><text class="node-num" x="38" y="57">01 · TRIGGER</text><text class="node-title" x="38" y="83">PR Merge হইলো</text><text class="node-step" x="38" y="105">GitHub pull request</text><text class="node-state" x="38" y="129">WAITING · PR #212 OPEN</text>
+     <rect class="node" x="275" y="34" width="200" height="116" rx="14"/><text class="node-num" x="293" y="57">02 · RELEASE</text><text class="node-title" x="293" y="83">Vercel Deploy</text><text class="node-step" x="293" y="105">Owner-approved deploy</text><text class="node-state" x="293" y="129">NOT DEPLOYED</text>
+     <rect class="node" x="525" y="34" width="200" height="116" rx="14"/><text class="node-num" x="543" y="57">03 · NOTIFY</text><text class="node-title" x="543" y="83">WhatsApp Message</text><text class="node-step" x="543" y="105">Verified sender + consent</text><text class="node-state" x="543" y="129">BLOCKED · NOT CONFIGURED</text>
+     <rect class="node" x="775" y="34" width="205" height="116" rx="14"/><text class="node-num" x="793" y="57">04 · RECORD</text><text class="node-title" x="793" y="83">Google Sheet</text><text class="node-step" x="793" y="105">Append execution receipt</text><text class="node-state" x="793" y="129">NOT VERIFIED LIVE</text>
+    </svg>
+   </div>
+   <div class="canvas-legend"><span><i class="legend-dot"></i>Waiting / not verified</span><span><i class="legend-dot"></i>Blocked until approved integration</span><span>Connectors show intended order, not a claim of completed execution.</span></div>
+   <p class="workflow-note">Current evidence: PR #212 is open and its latest CI checks passed. No production deployment or WhatsApp send is claimed. Google Sheets delivery still needs a live execution check.</p>
+  </div>
+ </section>
+
+ <section class="section" id="news">
+  <div class="section-head"><div><div class="kicker">RELEASE LOG</div><h2>সংবাদ · Project updates</h2><p>GitHub-style list: ID, change, and verified release state.</p></div><a class="btn btn-outline" href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pulls" target="_blank" rel="noopener noreferrer">All pull requests ↗</a></div>
+  <div class="news-list">
+   <a class="news-row" href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/212" target="_blank" rel="noopener noreferrer"><span class="news-id">সংবাদ #১</span><span><span class="news-title">PRAN Edition — invoice builder ও Telegram Serverless setup</span><span class="news-meta">PR #212 · CI checks passed · Owner review pending</span></span><span class="state open">OPEN · NOT LIVE</span></a>
+   <a class="news-row" href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/212" target="_blank" rel="noopener noreferrer"><span class="news-id">সংবাদ #২</span><span><span class="news-title">TRTT Voyage — route workflow validation ও scenario control</span><span class="news-meta">PR #212 · Source validation added · Production deploy not run</span></span><span class="state blocked">NOT DEPLOYED</span></a>
+  </div>
+ </section>
+
+ <section class="section" id="blog">
+  <div class="section-head"><div><div class="kicker">EDITORIAL READER</div><h2>Blog · README-style reading</h2><p>White page, generous spacing, readable type and clear actions.</p></div></div>
+  <article class="article">
+   <div class="article-label">TRTT VOYAGE · PRODUCT UPDATE · 08 DEC 2026</div>
+   <h2>এক জায়গায় invoice, route workflow আর release status</h2>
+   <p class="lead">TRTT Voyage-এর নতুন Command Center layout-এ workflow-এর প্রতিটি ধাপ আলাদা করে দেখা যাবে। কোন কাজ হয়েছে, কোনটা অপেক্ষায়, আর কোন integration এখনো প্রস্তুত নয়—সবকিছু evidence অনুযায়ী দেখানো হবে।</p>
+   <h3>PRAN Edition</h3>
+   <p>PRAN invoice builder-এ customer, item, quantity, rate এবং VAT দিয়ে invoice draft তৈরি করা যায়। এটি এখনো local invoice draft tool; WhatsApp delivery, payment collection বা fiscal invoice issue করে না।</p>
+   <h3>Workflow status</h3>
+   <ul><li>PR merge: PR #212 owner review-এর অপেক্ষায়।</li><li>Vercel deploy: production deployment করা হয়নি।</li><li>WhatsApp: verified Business sender ও recipient consent প্রয়োজন।</li><li>Google Sheet: live receipt write এখনো যাচাই করা হয়নি।</li></ul>
+   <div class="article-actions"><a class="btn btn-green" href="/pran-invoice/">বিল বানাও ↗</a><a class="btn btn-green" href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/212" target="_blank" rel="noopener noreferrer">আরো পড়ো ↗</a><a class="btn btn-outline" href="/blog/">সব Blog ↗</a></div>
+  </article>
+ </section>
+ <footer class="footer"><span>© 2026 TRTT Voyage · DR-DK Sovereign AI OS</span><span><a href="https://github.com/TRTT-VOYAGE">GitHub</a> · Truth first · Owner approval before production actions</span></footer>
+</main>
+<script>
+(function(){
+ const toggle=document.getElementById("menu-toggle");
+ const nav=document.getElementById("primary-nav");
+ if(toggle&&nav){
+  toggle.addEventListener("click",function(){
+   const open=toggle.getAttribute("aria-expanded")!=="true";
+   toggle.setAttribute("aria-expanded",String(open));
+   nav.classList.toggle("open",open);
+  });
+  nav.addEventListener("click",function(event){
+   if(event.target.closest("a[href^='#']")){
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded","false");
+   }
+  });
+  document.addEventListener("keydown",function(event){
+   if(event.key==="Escape"){nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");}
+  });
+ }
+})();
+</script>
+</body>
+</html>

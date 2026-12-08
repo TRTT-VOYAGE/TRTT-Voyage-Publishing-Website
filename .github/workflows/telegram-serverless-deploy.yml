@@ -1,0 +1,42 @@
+name: Telegram Serverless — Deploy PRAN Edition
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_deploy:
+        description: Confirm deployment to the linked Telegram bot's Serverless project
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: telegram-serverless-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.actor == 'TRTT-VOYAGE' && inputs.confirm_deploy == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout reviewed source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify Serverless CLI credential is configured
+        env:
+          TGCLOUD_TOKEN: ${{ secrets.TGCLOUD_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$TGCLOUD_TOKEN" ]]; then
+            echo "BLOCKED: add the Telegram Serverless CLI Access token as Actions secret TGCLOUD_TOKEN."
+            exit 1
+          fi
+          echo "Telegram Serverless CLI credential is present (value not displayed)."
+      - name: Inspect planned cloud changes
+        env:
+          TGCLOUD_TOKEN: ${{ secrets.TGCLOUD_TOKEN }}
+        run: npx --yes --package=@tgcloud/cli@0.3.0 tgcloud status
+      - name: Deploy reviewed modules and PRAN static app
+        env:
+          TGCLOUD_TOKEN: ${{ secrets.TGCLOUD_TOKEN }}
+        run: npx --yes --package=@tgcloud/cli@0.3.0 tgcloud push

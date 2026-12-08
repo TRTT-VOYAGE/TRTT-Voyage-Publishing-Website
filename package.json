@@ -7,6 +7,8 @@
     "test:command-center": "node --test tests/command-center*.test.js",
     "test:legacy": "node --check trtt-blog-menu.js && node tests/test-trtt-blog-menu.js && node scripts/validate-answer-engine.js && node scripts/validate-control-assets.js",
     "test:identity": "node --test tests/brand-identity.test.js",
-    "test": "npm run test:command-center && npm run test:legacy && npm run test:identity"
+    "test": "npm run test:command-center && npm run test:legacy && npm run test:identity && npm run test:pran-invoice && npm run test:telegram-serverless",
+    "test:pran-invoice": "node --test tests/pran-invoice.test.js",
+    "test:telegram-serverless": "node --test tests/telegram-serverless.test.js"
   }
 }
