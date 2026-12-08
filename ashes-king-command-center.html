@@ -157,7 +157,8 @@ footer{text-align:center;padding:15px;background:#09090b;border-top:1px solid va
  function setScenarioState(card, state) {
   const button = card.querySelector(".scenario-run");
   const lamp = button.querySelector(".scenario-lamp");
-  button.querySelector(".scenario-state").textContent = state;
+  const labels = { RUNNING: "ON · RUNNING", SUCCESS: "ON · SUCCESS", PARTIAL: "OFF · PARTIAL", FAILED: "OFF · FAILED", BLOCKED: "OFF · BLOCKED", OFF: "OFF" };
+  button.querySelector(".scenario-state").textContent = labels[state] || "OFF";
   lamp.className = "scenario-lamp " + String(state).toLowerCase();
  }
  function renderScenarioResult(card, result) {
