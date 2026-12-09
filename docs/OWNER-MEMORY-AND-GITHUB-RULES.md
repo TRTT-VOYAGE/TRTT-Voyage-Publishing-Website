@@ -1,11 +1,11 @@
 # Owner Memory & GitHub Operating Rules
 
-**Owner:** Abu Taher · TRTT Voyage  
-**Canonical constitution:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Canonical orchestration:** [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)  
+**Owner:** Abu Taher · TRTT Voyage
+**Canonical constitution:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Canonical orchestration:** [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
 **Owner-facing memory hub:** [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
 
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 > **WE ARE NOT A USER. WE ARE THE OS!**
 
 This is a repository-scoped memory snapshot, not an independent authority or automatic synchronization claim. TheRules remains the canonical constitution.
