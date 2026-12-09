@@ -60,3 +60,12 @@ Do not run `main.py`, `scripts/next_gen_engine.py`, publishing scripts or Blogge
 ## 6. Evidence standard
 
 A source change proves only that source changed. A passing test proves only the behavior covered by that test. A workflow run, preview, or documentation statement does not by itself prove a live Blogger publication, Vercel deployment, external API integration or production runtime.
+
+
+## 7. Current Owner Memory and Governance
+Read `docs/OWNER-MEMORY-AND-GITHUB-RULES.md` before substantive work.
+- Abu Taher is the human Owner; AI is a worker and prepares PRs. Owner reviews and merges.
+- Current trigger freeze: T-0 through T-99 only; this supersedes older conflicting historical target references.
+- Never live-publish to Blogger, deliver to Telegram, deploy to Vercel/Cloudflare, change DNS or alter production routing without separate explicit Owner approval.
+- Keep private vault and connected-account data excluded from public docs/logs.
+- Free/no-cost by default. Report PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED accurately.
