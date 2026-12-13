@@ -16,3 +16,27 @@
 **Not tested:** The added standalone `node trtt-control/test-owner-approved-affiliates.js` was not directly invoked by the observed CI jobs. Live affiliate redirects, marker attribution/commission tracking, production Blogger publication and runtime behavior are NOT TESTED.
 
 **Safety:** No publishing, deployment, booking, payment, secret access or production configuration changes were performed. Link destinations are owner-supplied and have not been independently validated by a live redirect test.
+
+
+## Follow-up — live Blogger loader refresh, 2026-12-13
+
+The Owner re-supplied the current Travelpayouts and Amazon destinations on 2026-12-13. The existing 2026-12-08 registry already contained the same 43 Travelpayouts links and six Amazon product links; a dated 2026-12-13 registry snapshot is now added at `trtt-control/owner-approved-affiliates-2026-12-13.json`.
+
+### Root cause found in source
+PR #213 was already merged at `c4a55d9310b7b14b645e9577d76e95e027358a67`, and its updated V106 app contained the refreshed links. However, the Blogger loader still referenced a different, older pinned commit. That meant the live Blogger page could continue downloading stale JavaScript even though the updated app was already merged. This is the source-level cause identified; actual browser delivery and affiliate redirects remain NOT TESTED.
+
+### Changes in this follow-up PR
+- Update `trtt-control/trtt-loader.js` to load current `@main/trtt-control/` assets and use cache key `106-affiliate-refresh-20261213`.
+- Update both V106 and legacy in-folder app link references for AirHelp+, Welcome Pickups, Localrent, Yesim and DrimSim.
+- Add the missing owner-supplied Travelpayouts destinations so the V106 Thinking Room catalog exposes all 43 partner destinations.
+- Preserve all six exact Amazon short links.
+- Add a test requiring all 43 Travelpayouts URLs and six Amazon URLs to be present in V106, tracking metadata to retain marker `787950` and TRS `606759`, and old known short codes to be absent.
+- All changes remain inside `trtt-control/`, honoring the repository worker rule.
+
+### Verification status
+- PASS — GitHub read-back: registry has 43 Travelpayouts destinations and 6 Amazon product links.
+- PASS — source-level consistency: every registry URL is present in V106; all supplied tracking URLs retain marker `787950` and TRS `606759`; no known stale codes remain in V106.
+- PASS — loader source now targets `@main` and has a fresh cache version.
+- NOT TESTED — executing `node trtt-control/test-owner-approved-affiliates.js` in CI; PR checks must provide this evidence.
+- NOT TESTED — live Blogger browser rendering, CDN cache propagation, click-through redirects, locale routing, Amazon destination pages, Travelpayouts attribution and commissions.
+- No production Blogger theme, published post, external deployment or payment settings were changed.
