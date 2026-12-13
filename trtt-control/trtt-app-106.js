@@ -21,24 +21,49 @@
 
   var SERVICES_21 = [
     { name: "Aviasales", cat: "Flights", domain: "aviasales.com", icon: "✈️", url: "https://aviasales.tpo.lv/LLbLTymw?marker=787950", desc: "Compare low fares across 1,000+ airlines & global travel sites." },
-    { name: "AirHelp", cat: "600€ Claim", domain: "airhelp.com", icon: "⚖️", url: "https://airhelp.tpo.lv/3ItXS0E4?marker=787950", desc: "Claim up to €600 compensation for delayed, cancelled or overbooked flights." },
+    { name: "AirHelp", cat: "600€ Claim", domain: "airhelp.com", icon: "⚖️", url: "https://airhelp.tpo.lv/oDsTSipD", desc: "Claim up to €600 compensation for delayed, cancelled or overbooked flights." },
     { name: "Compensair", cat: "EU Claim", domain: "compensair.com", icon: "🛡️", url: "https://compensair.tpo.lv/V5XYe3D8?marker=787950", desc: "No-win-no-fee European passenger rights compensation enforcement." },
     { name: "Kiwitaxi", cat: "Taxi/Transfer", domain: "kiwitaxi.com", icon: "🚕", url: "https://kiwitaxi.tpo.lv/BZ6Jk3DB?marker=787950", desc: "Fixed-rate airport transfers & door-to-door chauffeured rides worldwide." },
     { name: "GetTransfer", cat: "Chauffeured", domain: "gettransfer.com", icon: "🚘", url: "https://gettransfer.tpo.lv/L0tsOXxz?marker=787950", desc: "Worldwide transfer bookings with driver bidding for lowest prices." },
     { name: "Intui.travel", cat: "Airport Ride", domain: "intui.travel", icon: "🚐", url: "https://intui.tpo.lv/hIWNopsW?marker=787950", desc: "Global airport shuttle, minivan, and VIP private car transfers." },
-    { name: "Welcome Pickups", cat: "Pickups", domain: "welcomepickups.com", icon: "📍", url: "https://tpo.lv/h3LrTZcS?marker=787950", desc: "English-speaking drivers, curated local tips, and personalized meet & greet." },
-    { name: "Localrent", cat: "Car Rental", domain: "localrent.com", icon: "🚗", url: "https://localrent.tpo.lv/4jd1IRQG?marker=787950", desc: "Best local car hire in Europe & Mediterranean with low deposits." },
+    { name: "Welcome Pickups", cat: "Pickups", domain: "welcomepickups.com", icon: "📍", url: "https://tpo.lv/Vdz9laoh", desc: "English-speaking drivers, curated local tips, and personalized meet & greet." },
+    { name: "Localrent", cat: "Car Rental", domain: "localrent.com", icon: "🚗", url: "https://localrent.tpo.lv/vkHYKTkb", desc: "Best local car hire in Europe & Mediterranean with low deposits." },
     { name: "EconomyBookings", cat: "Car Rental", domain: "economybookings.com", icon: "🚙", url: "https://economybookings.tpo.lv/GR0RF3Na?marker=787950", desc: "Worldwide car rental comparison with transparent pricing and top brands." },
     { name: "QEEQ", cat: "Deals & Cars", domain: "qeeq.com", icon: "🏎️", url: "https://qeeq.tpo.lv/w2Kz1rY2?marker=787950", desc: "Car rentals featuring price-drop refund protection and VIP discounts." },
     { name: "Airalo", cat: "Global eSIM", domain: "airalo.com", icon: "📶", url: "https://airalo.tpo.lv/NGwEnm7U?marker=787950", desc: "Digital 5G travel eSIMs for 200+ countries with instant QR activation." },
-    { name: "Yesim", cat: "Travel eSIM", domain: "yesim.app", icon: "📲", url: "https://yesim.tpo.lv/krzFKLpg?marker=787950", desc: "High-speed and unlimited data eSIM plans for Europe and overseas trips." },
-    { name: "Drimsim", cat: "Universal SIM", domain: "drimsim.com", icon: "🌐", url: "https://drimsim.tpo.lv/Ly7ywlY8?marker=787950", desc: "Universal physical SIM & eSIM connecting you seamlessly across borders." },
+    { name: "Yesim", cat: "Travel eSIM", domain: "yesim.app", icon: "📲", url: "https://yesim.tpo.lv/oBpDlHIB", desc: "High-speed and unlimited data eSIM plans for Europe and overseas trips." },
+    { name: "Drimsim", cat: "Universal SIM", domain: "drimsim.com", icon: "🌐", url: "https://drimsim.tpo.lv/OX2h8EvR", desc: "Universal physical SIM & eSIM connecting you seamlessly across borders." },
     { name: "Saily", cat: "Nord eSIM", domain: "saily.com", icon: "🛡️", url: "https://saily.tpo.lv/iVdEFv3R?marker=787950", desc: "Secure international travel eSIM powered by the creators of NordVPN." },
     { name: "Tiqets", cat: "Tickets", domain: "tiqets.com", icon: "🎟️", url: "https://tiqets.tpo.lv/t1qGiSU0?marker=787950", desc: "Instant mobile admission to famous museums, castles, and historic venues." },
     { name: "Klook", cat: "Tours & Transit", domain: "klook.com", icon: "🎢", url: "https://klook.tpo.lv/ECszEI4n?marker=787950", desc: "Theme park passes, bullet trains, day tours, and outdoor adventures." },
     { name: "Go City", cat: "City Passes", domain: "gocity.com", icon: "🎫", url: "https://gocity.tpo.lv/ie9SfSi1?marker=787950", desc: "All-inclusive multi-attraction city passes saving up to 50% on sightseeing." },
     { name: "KKday", cat: "Experiences", domain: "kkday.com", icon: "🗺️", url: "https://kkday.tpo.lv/uWaD3sgW?marker=787950", desc: "Curated local experiences, island hopping, and authentic travel activities." },
     { name: "Radical Storage", cat: "Luggage", domain: "radicalstorage.com", icon: "🧳", url: "https://radicalstorage.tpo.lv/20ZD2gCy?marker=787950", desc: "Secure luggage storage near train stations, airports, and city hubs worldwide." },
+    { name: "Kiwi.com UK", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/yW5FfJE7", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com US", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/tQYiNXZp", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Finland", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/BQmK3jcN", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Italy", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/4my2bxiv", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Denmark", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/rdZnTwN4", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Germany", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/YhQtD71z", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com last-minute flights", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/hrOaeUes", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com country-to-country", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/Cx2zJyqH", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com France", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/obZFXBy7", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Spain", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/rGJhTpBJ", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Brazil", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/Y67XEqFv", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Poland", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/LJURWLT6", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Netherlands", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/w7aSNoKS", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com India", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/gv6j6hpL", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Kiwi.com Czechia", cat: "Flights", domain: "kiwi.tpo.lv", icon: "✈️", url: "https://kiwi.tpo.lv/vZq26l6w", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "GigSky", cat: "eSIM & connectivity", domain: "gigsky.tpo.lv", icon: "📶", url: "https://gigsky.tpo.lv/xitXQvMD", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "GigSky iOS app", cat: "eSIM & connectivity", domain: "gigsky.tpo.lv", icon: "📶", url: "https://gigsky.tpo.lv/B7Wlk42g", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "GigSky Android app", cat: "eSIM & connectivity", domain: "gigsky.tpo.lv", icon: "📶", url: "https://gigsky.tpo.lv/pvROCyVi", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "GetRentacar", cat: "Car rental", domain: "getrentacar.tpo.lv", icon: "🚗", url: "https://getrentacar.tpo.lv/lW5xQSsa", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "AirHelp missed connection cover", cat: "Passenger rights", domain: "airhelp.tpo.lv", icon: "⚖️", url: "https://airhelp.tpo.lv/lwrc2rhc", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "AirHelp+ US", cat: "Passenger rights", domain: "airhelp.tpo.lv", icon: "⚖️", url: "https://airhelp.tpo.lv/0leqr0LK", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "BikesBooking", cat: "Vehicle rental", domain: "bikesbooking.tpo.lv", icon: "🏍️", url: "https://bikesbooking.tpo.lv/4yuKSJBK", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "WeGoTrip", cat: "Tours & tickets", domain: "wegotrip.tpo.lv", icon: "🎟️", url: "https://wegotrip.tpo.lv/RTqzrqnC", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+    { name: "Auto Europe", cat: "Car rental", domain: "autoeurope.tpo.lv", icon: "🚗", url: "https://autoeurope.tpo.lv/69QiMTCS", desc: "Owner-supplied current partner destination; confirm locale, availability and terms with the provider." },
+
     { name: "Unknown books", cat: "Amazon Picks", domain: "amzn.to", icon: "📚", url: "https://amzn.to/4f0psll", desc: "Owner-approved Amazon pick." },
     { name: "Hot Wheels Sprint Circuit", cat: "Amazon Picks", domain: "amzn.to", icon: "🏎️", url: "https://amzn.to/3XPGTiC", desc: "Owner-approved Amazon pick." },
     { name: "Jellycat Bagel Gift", cat: "Amazon Picks", domain: "amzn.to", icon: "🎁", url: "https://amzn.to/4AOBrei", desc: "Owner-approved Amazon pick." },
@@ -155,7 +180,7 @@
         "• Localrent & EconomyBookings: Reliable car hire with comprehensive insurance options.";
       matched = [SERVICES_21[3], SERVICES_21[6], SERVICES_21[7]];
     } else {
-      ans = "Team MAGIC AI provides real-time travel intelligence and direct access to 21 verified global travel partners.\n\n" +
+      ans = "Team MAGIC AI provides travel information and access to 43 owner-supplied Travelpayouts destinations plus six Amazon picks.\n\n" +
         "• Flight Booking: Compare low fares across global routes with Aviasales.\n" +
         "• Flight Delay Rights: Claim €250–€600 compensation with AirHelp & Compensair.\n" +
         "• Global Connectivity: Instant 5G travel data with Airalo, Yesim, and Saily eSIM.\n" +

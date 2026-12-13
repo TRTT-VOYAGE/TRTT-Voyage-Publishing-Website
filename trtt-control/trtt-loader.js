@@ -1,8 +1,8 @@
 (function () {
   "use strict";
 
-  var BASE = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@ab12821c5b78c4e044a3bfb35d664c26f0b603a8/trtt-control/";
-  var VERSION = "106-universe-room-pinned-20261112";
+  var BASE = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@main/trtt-control/";
+  var VERSION = "106-affiliate-refresh-20261213";
 
   function loadCss() {
     if (document.getElementById("trtt-control-css")) return;
