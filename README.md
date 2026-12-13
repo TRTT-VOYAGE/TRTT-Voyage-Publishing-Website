@@ -1,5 +1,32 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown — shared brand identity and six-hub operating network" width="100%" />
+
+<h2>TRTT VOYAGE · COSMIC GITOPS CROWN</h2>
+<p><strong>ONE BRAND · SIX OPERATIONAL HUBS · TRUTH BEFORE HYPE</strong></p>
+
+</div>
+
+
+
+## Six Operational Hubs — TRTT Voyage Network
+
+This repository is part of the TRTT Voyage Cosmic GitOps Crown. The six hubs share one brand and governance system while keeping separate technical responsibilities.
+
+| Hub | Canonical repository | Responsibility |
+|---|---|---|
+| Factory | [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Factory |
+| CRM Product | [TRTT CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM Product |
+| Publishing | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing |
+| Presentation | [TRTT Voyage Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Presentation |
+| Discovery | [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Discovery |
+| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Governance |
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+[Master Cosmic GitOps Crown artwork](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png)
+
+<div align="center">
+
 <img src="assets/brand/trtt-voyage-content.svg" alt="TRTT Voyage website and headless content pipeline identity" width="100%" />
 
 <h1>🦅🔥 TRTT VOYAGE 🔥🦅</h1>
