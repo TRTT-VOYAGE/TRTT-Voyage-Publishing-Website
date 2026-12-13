@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var BASE = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@c4a55d9310b7b14b645e9577d76e95e027358a67/trtt-control/";
+  var BASE = "https://cdn.jsdelivr.net/gh/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website@main/trtt-control/";
   var VERSION = "106-affiliate-refresh-20261213";
 
   function loadCss() {
