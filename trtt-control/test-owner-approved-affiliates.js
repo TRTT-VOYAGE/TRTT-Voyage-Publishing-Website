@@ -11,11 +11,37 @@ assert.equal(registry.links.length, 43);
 assert.equal(registry.amazon.length, 6);
 assert.equal(new Set(registry.links.map((item) => item.url)).size, registry.links.length);
 assert.equal(new Set(registry.amazon.map((item) => item.url)).size, registry.amazon.length);
+
 for (const item of [...registry.links, ...registry.amazon]) {
-  assert.equal(new URL(item.url).protocol, "https:");
+  assert.equal(new URL(item.url).protocol, "https:", item.id);
 }
-for (const item of registry.amazon) assert.ok(app106.includes(item.url), item.id);
-for (const stale of ["4shg6Hn", "Fb8U9yav", "TWKnemhz", "ZZoQC7Mz", "tIZcbMOB", "1u8zRU5s", "3ItXS0E4", "h3LrTZcS", "4jd1IRQG", "krzFKLpg", "Ly7ywlY8", "Ly7ywIY8"]) {
+for (const item of registry.links) {
+  assert.equal(item.marker, "787950", item.id);
+  assert.equal(item.trs, "606759", item.id);
+  if (item.tracking_url) {
+    const tracking = new URL(item.tracking_url);
+    assert.equal(tracking.hostname, "tp.media", item.id);
+    assert.equal(tracking.searchParams.get("marker"), "787950", item.id);
+    assert.equal(tracking.searchParams.get("trs"), "606759", item.id);
+  }
+}
+
+const app106 = fs.readFileSync(path.join(__dirname, "trtt-app-106.js"), "utf8");
+const loader = fs.readFileSync(path.join(__dirname, "trtt-loader.js"), "utf8");
+for (const item of registry.links) {
+  assert.ok(app106.includes(item.url), "runtime partner link missing: " + item.id);
+}
+for (const item of registry.amazon) {
+  assert.ok(app106.includes(item.url), "runtime Amazon link missing: " + item.id);
+}
+assert.ok(loader.includes("@main/trtt-control/"), "Blogger loader must load current main-branch assets");
+assert.ok(loader.includes("106-affiliate-refresh-20261213"), "Blogger loader cache version must be refreshed");
+
+for (const stale of [
+  "4shg6Hn", "Fb8U9yav", "TWKnemhz", "ZZoQC7Mz", "tIZcbMOB", "1u8zRU5s",
+  "3ItXS0E4", "h3LrTZcS", "4jd1IRQG", "krzFKLpg", "Ly7ywlY8", "Ly7ywIY8"
+]) {
   assert.ok(!app106.includes(stale), "stale link remains: " + stale);
 }
-console.log("PASS: 43 Travelpayouts destinations, 6 Amazon picks, tracking metadata, complete runtime catalogue, live loader and stale-link checks");
+
+console.log("PASS: 43 Travelpayouts destinations, 6 Amazon picks, tracking metadata, runtime catalogue, live loader and stale-link checks");
