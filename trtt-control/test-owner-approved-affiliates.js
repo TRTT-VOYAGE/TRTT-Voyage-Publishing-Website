@@ -25,8 +25,16 @@ for (const item of registry.links) {
   }
 }
 const app106 = fs.readFileSync(path.join(__dirname, "trtt-app-106.js"), "utf8");
+const loader = fs.readFileSync(path.join(__dirname, "trtt-loader.js"), "utf8");
+assert.ok(loader.includes("@" + "c4a55d9310b7b14b645e9577d76e95e027358a67/trtt-control/"), "Blogger loader must pin the merged affiliate-refresh commit");
+assert.ok(loader.includes("106-affiliate-refresh-20261213"), "Blogger loader cache version must be refreshed");
+for (const item of registry.links) {
+  if (["aviasales", "klook", "yesim", "kiwitaxi", "localrent", "welcome-pickups", "tiqets", "airalo", "gettransfer", "drimsim", "getrentacar", "gocity", "economybookings", "bikesbooking", "qeeq", "wegotrip", "autoeurope", "radicalstorage", "intui", "compensair", "saily", "kkday"].includes(item.id)) {
+    assert.ok(app106.includes(item.url), "runtime partner link missing: " + item.id);
+  }
+}
 for (const item of registry.amazon) assert.ok(app106.includes(item.url), item.id);
 for (const stale of ["4shg6Hn", "Fb8U9yav", "TWKnemhz", "ZZoQC7Mz", "tIZcbMOB", "1u8zRU5s"]) {
   assert.ok(!app106.includes(stale), "stale link remains: " + stale);
 }
-console.log("PASS: 43 Travelpayouts links, 6 Amazon picks, tracking metadata and stale-link checks");
+console.log("PASS: 43 Travelpayouts links, 6 Amazon picks, tracking metadata, runtime destinations, pinned live loader and stale-link checks");
