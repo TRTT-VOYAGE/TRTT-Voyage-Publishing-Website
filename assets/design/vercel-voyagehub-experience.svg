@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">TRTT VoyageHub — Vercel App Experience Design Preview</title>
+  <desc id="desc">A responsive desktop and mobile concept for the separate TRTT VoyageHub travel app. The preview includes route planning, flight tools, passenger rights, connectivity and local guides. No live search, booking or deployment is connected.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E1C"/>
+      <stop offset="1" stop-color="#11152D"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18213D"/>
+      <stop offset="1" stop-color="#11182F"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202A4B"/>
+      <stop offset=".58" stop-color="#151D38"/>
+      <stop offset="1" stop-color="#11152D"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E98BAF"/>
+      <stop offset="1" stop-color="#B77991"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#87CEEB"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D6A542"/>
+      <stop offset="1" stop-color="#FFD700"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7180AD" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans{font-family:Inter,"DM Sans",Arial,sans-serif}
+      .display{font-family:"Space Grotesk",Inter,Arial,sans-serif}
+      .muted{fill:#AAB4D1}
+      .white{fill:#F7F8FF}
+      .smallcaps{font-size:10px;font-weight:800;letter-spacing:2px}
+      .nav{font-size:12px;font-weight:700;fill:#C8D1E9}
+      .cardtitle{font-size:15px;font-weight:800;fill:#F7F8FF}
+      .cardcopy{font-size:10px;fill:#AAB4D1}
+      @media (prefers-reduced-motion: reduce){.orbiting{display:none!important}.pulsing{opacity:1!important}}
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#canvas)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <circle cx="1500" cy="40" r="220" fill="#7851A9" opacity=".08"/>
+  <circle cx="55" cy="900" r="260" fill="#67E8F9" opacity=".035"/>
+
+  <!-- Canvas title -->
+  <g class="sans">
+    <text x="54" y="42" fill="#E98BAF" class="smallcaps">TRTT VOYAGE · PRODUCT DESIGN</text>
+    <text x="54" y="68" fill="#F7F8FF" font-size="21" font-weight="800">VoyageHub App Experience</text>
+    <rect x="1280" y="28" width="266" height="34" rx="17" fill="#1B2444" stroke="#D6A542" stroke-opacity=".65"/>
+    <circle cx="1300" cy="45" r="4" fill="#D6A542"/>
+    <text x="1314" y="49" fill="#F7F8FF" font-size="10" font-weight="800" letter-spacing="1.2">OWNER REVIEW · DESIGN PREVIEW</text>
+  </g>
+
+  <!-- Desktop frame -->
+  <g filter="url(#shadow)">
+    <rect x="48" y="96" width="1056" height="842" rx="24" fill="#0B1022" stroke="#3B456B" stroke-width="1.5"/>
+    <rect x="49" y="97" width="1054" height="840" rx="23" fill="url(#panel)"/>
+  </g>
+  <g class="sans">
+    <!-- Desktop top bar -->
+    <rect x="49" y="97" width="1054" height="76" rx="23" fill="#11152D"/>
+    <path d="M49 150V173H1103V150" fill="#11152D"/>
+    <g transform="translate(82 118)">
+      <circle cx="20" cy="20" r="18" fill="#1B2444" stroke="#D6A542" stroke-width="1.2"/>
+      <path d="M20 5L31 20L20 35L9 20Z" fill="none" stroke="#E98BAF" stroke-width="2"/>
+      <path d="M20 11L26 20L20 29L14 20Z" fill="#FFD700"/>
+      <ellipse cx="20" cy="20" rx="27" ry="9" fill="none" stroke="#67E8F9" stroke-width="1.2" stroke-opacity=".8" transform="rotate(-24 20 20)"/>
+      <ellipse class="orbiting" cx="20" cy="20" rx="27" ry="9" fill="none" stroke="#B77991" stroke-width="1" stroke-opacity=".75" transform="rotate(58 20 20)">
+        <animateTransform attributeName="transform" type="rotate" from="0 20 20" to="360 20 20" dur="16s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle class="pulsing" cx="43" cy="8" r="3" fill="#67E8F9" filter="url(#glow)"><animate attributeName="opacity" values=".45;1;.45" dur="2.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <text x="132" y="137" fill="#F7F8FF" font-size="17" font-weight="900" letter-spacing="1.5">TRTT <tspan fill="#E98BAF">VOYAGE</tspan></text>
+    <text x="132" y="153" fill="#AAB4D1" font-size="8" font-weight="700" letter-spacing="2">VOYAGEHUB APP</text>
+    <text x="440" y="141" class="nav">Explore</text>
+    <text x="510" y="141" class="nav">Flight tools</text>
+    <text x="610" y="141" class="nav">Passenger rights</text>
+    <text x="742" y="141" class="nav">Connectivity</text>
+    <rect x="892" y="119" width="170" height="34" rx="17" fill="#1B2444" stroke="#67E8F9" stroke-opacity=".65"/>
+    <text x="977" y="140" fill="#67E8F9" font-size="10" font-weight="800" text-anchor="middle">MAIN SITE · BLOG / DOCS / PROOF ↗</text>
+
+    <!-- Desktop hero -->
+    <rect x="72" y="190" width="1008" height="345" rx="20" fill="url(#hero)" stroke="#303A60"/>
+    <circle cx="1020" cy="230" r="180" fill="#7851A9" opacity=".10"/>
+    <circle cx="970" cy="430" r="140" fill="#67E8F9" opacity=".045"/>
+    <text x="108" y="238" fill="#D6A542" class="smallcaps">SARDINIA-FIRST · TRAVEL COMPANION</text>
+    <text x="108" y="298" class="display white" font-size="44" font-weight="800" letter-spacing="-1.5">Travel with <tspan fill="#E98BAF">clarity.</tspan></text>
+    <text x="108" y="350" class="display white" font-size="44" font-weight="800" letter-spacing="-1.5">Move with confidence.</text>
+    <text x="110" y="383" class="sans muted" font-size="13">Thoughtful tools for routes, passenger rights and better journeys.</text>
+    <text x="110" y="405" class="sans muted" font-size="13">One calm place to plan — with clear limits and no hidden promises.</text>
+
+    <!-- Orbital travel motif -->
+    <g transform="translate(895 340)">
+      <circle r="112" fill="#151E3A" stroke="#303A60"/>
+      <circle r="84" fill="none" stroke="#67E8F9" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <ellipse rx="108" ry="42" fill="none" stroke="#B77991" stroke-width="1.4" stroke-opacity=".75" transform="rotate(-28)"/>
+      <ellipse rx="108" ry="42" fill="none" stroke="#D6A542" stroke-width="1.2" stroke-opacity=".65" transform="rotate(48)"/>
+      <path d="M-50 12C-22 -35 20 -45 57 -13" fill="none" stroke="#67E8F9" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M48 -18L62 -13L53 -2" fill="none" stroke="#67E8F9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -43L12 -7L2 -11L-8 -3Z" fill="#F7F8FF" opacity=".95"/>
+      <path d="M-1 -8L-11 20L0 13L10 20L3 -8Z" fill="#E98BAF"/>
+      <circle cx="76" cy="-72" r="5" fill="#FFD700" filter="url(#glow)"/>
+      <circle cx="-85" cy="50" r="4" fill="#67E8F9"/>
+      <path d="M0 -14L10 0L0 14L-10 0Z" fill="#D6A542" opacity=".9"/>
+    </g>
+
+    <!-- Search panel -->
+    <rect x="100" y="445" width="952" height="72" rx="13" fill="#FFFFFF" filter="url(#shadow)"/>
+    <g fill="#11152D" class="sans">
+      <text x="124" y="467" fill="#B77991" font-size="8" font-weight="900" letter-spacing="1.5">FROM</text>
+      <text x="124" y="491" font-size="13" font-weight="800">Cagliari (CAG)</text>
+      <path d="M315 457V504" stroke="#DCE1EE"/>
+      <text x="340" y="467" fill="#B77991" font-size="8" font-weight="900" letter-spacing="1.5">TO</text>
+      <text x="340" y="491" fill="#66708A" font-size="13">Choose destination</text>
+      <path d="M540 457V504" stroke="#DCE1EE"/>
+      <text x="565" y="467" fill="#B77991" font-size="8" font-weight="900" letter-spacing="1.5">DEPARTURE</text>
+      <text x="565" y="491" fill="#66708A" font-size="13">Choose date</text>
+    </g>
+    <rect x="830" y="458" width="200" height="47" rx="9" fill="url(#rose)"/>
+    <text x="930" y="486" fill="#11152D" font-size="12" font-weight="900" text-anchor="middle" class="sans">EXPLORE ROUTES ↗</text>
+
+    <!-- Desktop quick tools -->
+    <text x="82" y="580" fill="#D6A542" class="smallcaps">YOUR TRAVEL TOOLKIT</text>
+    <text x="82" y="610" fill="#F7F8FF" class="display" font-size="23" font-weight="800">Useful tools. Clear next steps.</text>
+    <g>
+      <rect x="80" y="630" width="235" height="132" rx="14" fill="#18213D" stroke="#303A60"/>
+      <circle cx="111" cy="664" r="17" fill="#67E8F9" fill-opacity=".12" stroke="#67E8F9" stroke-opacity=".5"/>
+      <path d="M101 666L121 660L116 669L110 670L107 677Z" fill="#67E8F9"/>
+      <text x="101" y="708" class="cardtitle">Flight finder</text>
+      <text x="101" y="728" class="cardcopy">Compare route options</text>
+      <text x="101" y="744" fill="#67E8F9" font-size="9" font-weight="800">PREVIEW ACTION ↗</text>
+
+      <rect x="330" y="630" width="235" height="132" rx="14" fill="#18213D" stroke="#303A60"/>
+      <circle cx="361" cy="664" r="17" fill="#D6A542" fill-opacity=".12" stroke="#D6A542" stroke-opacity=".6"/>
+      <path d="M361 650L372 655V665C372 673 367 679 361 682C355 679 350 673 350 665V655Z" fill="none" stroke="#D6A542" stroke-width="2"/>
+      <path d="M355 665L359 669L367 660" fill="none" stroke="#D6A542" stroke-width="2" stroke-linecap="round"/>
+      <text x="351" y="708" class="cardtitle">Passenger rights</text>
+      <text x="351" y="728" class="cardcopy">Understand your options</text>
+      <text x="351" y="744" fill="#D6A542" font-size="9" font-weight="800">PREVIEW ACTION ↗</text>
+
+      <rect x="580" y="630" width="235" height="132" rx="14" fill="#18213D" stroke="#303A60"/>
+      <circle cx="611" cy="664" r="17" fill="#E98BAF" fill-opacity=".12" stroke="#E98BAF" stroke-opacity=".6"/>
+      <path d="M602 658C607 652 615 652 620 658M602 670C607 676 615 676 620 670M606 655L606 673M616 655L616 673" fill="none" stroke="#E98BAF" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="601" y="708" class="cardtitle">Connectivity</text>
+      <text x="601" y="728" class="cardcopy">Stay connected on the move</text>
+      <text x="601" y="744" fill="#E98BAF" font-size="9" font-weight="800">PREVIEW ACTION ↗</text>
+
+      <rect x="830" y="630" width="235" height="132" rx="14" fill="#18213D" stroke="#303A60"/>
+      <circle cx="861" cy="664" r="17" fill="#7851A9" fill-opacity=".18" stroke="#B9A1E0" stroke-opacity=".7"/>
+      <path d="M850 670L861 652L872 670L861 676Z" fill="none" stroke="#C9B6E9" stroke-width="1.8"/>
+      <circle cx="861" cy="664" r="3" fill="#FFD700"/>
+      <text x="851" y="708" class="cardtitle">Local guides</text>
+      <text x="851" y="728" class="cardcopy">Discover places and routes</text>
+      <text x="851" y="744" fill="#C9B6E9" font-size="9" font-weight="800">PREVIEW ACTION ↗</text>
+    </g>
+
+    <!-- Desktop footer / boundary -->
+    <path d="M80 795H1070" stroke="#303A60"/>
+    <text x="82" y="822" fill="#F7F8FF" font-size="11" font-weight="800" letter-spacing="1.1">TRTT VOYAGEHUB · VERCEL APP</text>
+    <text x="82" y="844" fill="#AAB4D1" font-size="10">Separate app surface — not the Blogger theme or the main Blog + Docs + Proof website.</text>
+    <text x="82" y="883" fill="#67E8F9" font-size="10" font-weight="800">MAIN WEBSITE</text>
+    <text x="185" y="883" fill="#F7F8FF" font-size="10">BLOG · DOCS · PROOF</text>
+    <text x="1066" y="883" fill="#D6A542" font-size="9" text-anchor="end" font-weight="800">DESIGN PREVIEW · NOT DEPLOYED</text>
+  </g>
+
+  <!-- Mobile frame -->
+  <g filter="url(#shadow)">
+    <rect x="1140" y="96" width="410" height="842" rx="34" fill="#090D1B" stroke="#6B7598" stroke-width="2"/>
+    <rect x="1151" y="107" width="388" height="820" rx="26" fill="#11152D"/>
+  </g>
+  <g class="sans">
+    <rect x="1151" y="107" width="388" height="72" rx="26" fill="#11152D"/>
+    <path d="M1151 155V179H1539V155" fill="#11152D"/>
+    <g transform="translate(1175 124)">
+      <circle cx="15" cy="15" r="14" fill="#1B2444" stroke="#D6A542"/>
+      <path d="M15 4L24 15L15 26L6 15Z" fill="none" stroke="#E98BAF" stroke-width="1.7"/>
+      <path d="M15 9L20 15L15 21L10 15Z" fill="#FFD700"/>
+      <ellipse cx="15" cy="15" rx="22" ry="7" fill="none" stroke="#67E8F9" stroke-width="1" transform="rotate(-25 15 15)"/>
+      <circle cx="34" cy="6" r="2.5" fill="#67E8F9" filter="url(#glow)"/>
+    </g>
+    <text x="1215" y="142" fill="#F7F8FF" font-size="13" font-weight="900">TRTT <tspan fill="#E98BAF">VOYAGE</tspan></text>
+    <text x="1215" y="156" fill="#AAB4D1" font-size="7" font-weight="700" letter-spacing="1.4">VOYAGEHUB APP</text>
+    <rect x="1480" y="126" width="40" height="36" rx="9" fill="#1B2444" stroke="#303A60"/>
+    <path d="M1491 137H1509M1491 144H1509M1491 151H1509" stroke="#F7F8FF" stroke-width="2" stroke-linecap="round"/>
+
+    <rect x="1168" y="195" width="354" height="300" rx="18" fill="url(#hero)" stroke="#303A60"/>
+    <text x="1192" y="230" fill="#D6A542" font-size="8" font-weight="900" letter-spacing="1.5">SARDINIA-FIRST TRAVEL</text>
+    <text x="1192" y="282" class="display white" font-size="31" font-weight="800">Travel with</text>
+    <text x="1192" y="320" class="display" fill="#E98BAF" font-size="31" font-weight="800">clarity.</text>
+    <text x="1192" y="351" class="display white" font-size="27" font-weight="800">Move with</text>
+    <text x="1192" y="383" class="display white" font-size="27" font-weight="800">confidence.</text>
+    <text x="1192" y="414" fill="#AAB4D1" font-size="10">Tools for routes, passenger rights</text>
+    <text x="1192" y="430" fill="#AAB4D1" font-size="10">and better journeys.</text>
+    <g transform="translate(1470 230)">
+      <circle r="27" fill="#1B2444" stroke="#D6A542"/>
+      <path d="M0 -15L12 0L0 15L-12 0Z" fill="none" stroke="#E98BAF" stroke-width="1.7"/>
+      <path d="M0 -8L6 0L0 8L-6 0Z" fill="#FFD700"/>
+      <ellipse rx="39" ry="12" fill="none" stroke="#67E8F9" stroke-width="1" transform="rotate(-25)"/>
+      <circle cx="33" cy="-20" r="3" fill="#67E8F9"/>
+    </g>
+
+    <rect x="1184" y="447" width="322" height="34" rx="8" fill="#FFFFFF"/>
+    <text x="1198" y="460" fill="#B77991" font-size="7" font-weight="900" letter-spacing="1">FROM · CAGLIARI (CAG)</text>
+    <text x="1198" y="473" fill="#66708A" font-size="8">Choose destination and date</text>
+
+    <text x="1186" y="531" fill="#D6A542" font-size="8" font-weight="900" letter-spacing="1.4">QUICK ACCESS</text>
+    <g>
+      <rect x="1184" y="548" width="151" height="102" rx="12" fill="#18213D" stroke="#303A60"/>
+      <circle cx="1207" cy="572" r="11" fill="#67E8F9" fill-opacity=".15" stroke="#67E8F9" stroke-opacity=".6"/>
+      <path d="M1200 573L1214 569L1210 576L1206 577Z" fill="#67E8F9"/>
+      <text x="1200" y="604" fill="#F7F8FF" font-size="11" font-weight="800">Flight finder</text>
+      <text x="1200" y="620" fill="#AAB4D1" font-size="8">Route options</text>
+
+      <rect x="1345" y="548" width="161" height="102" rx="12" fill="#18213D" stroke="#303A60"/>
+      <circle cx="1368" cy="572" r="11" fill="#D6A542" fill-opacity=".15" stroke="#D6A542" stroke-opacity=".6"/>
+      <path d="M1368 562L1375 566V573C1375 578 1372 582 1368 584C1364 582 1361 578 1361 573V566Z" fill="none" stroke="#D6A542" stroke-width="1.3"/>
+      <text x="1361" y="604" fill="#F7F8FF" font-size="10" font-weight="800">Passenger rights</text>
+      <text x="1361" y="620" fill="#AAB4D1" font-size="8">Know your options</text>
+
+      <rect x="1184" y="662" width="151" height="102" rx="12" fill="#18213D" stroke="#303A60"/>
+      <circle cx="1207" cy="686" r="11" fill="#E98BAF" fill-opacity=".15" stroke="#E98BAF" stroke-opacity=".6"/>
+      <path d="M1200 682C1204 677 1210 677 1214 682M1200 690C1204 695 1210 695 1214 690" fill="none" stroke="#E98BAF" stroke-width="1.4"/>
+      <text x="1200" y="718" fill="#F7F8FF" font-size="11" font-weight="800">Connectivity</text>
+      <text x="1200" y="734" fill="#AAB4D1" font-size="8">Stay connected</text>
+
+      <rect x="1345" y="662" width="161" height="102" rx="12" fill="#18213D" stroke="#303A60"/>
+      <circle cx="1368" cy="686" r="11" fill="#7851A9" fill-opacity=".2" stroke="#B9A1E0" stroke-opacity=".7"/>
+      <path d="M1368 675L1376 688L1368 697L1360 688Z" fill="none" stroke="#C9B6E9" stroke-width="1.3"/>
+      <text x="1361" y="718" fill="#F7F8FF" font-size="11" font-weight="800">Local guides</text>
+      <text x="1361" y="734" fill="#AAB4D1" font-size="8">Discover places</text>
+    </g>
+    <path d="M1184 789H1506" stroke="#303A60"/>
+    <text x="1186" y="816" fill="#67E8F9" font-size="8" font-weight="900" letter-spacing="1">MAIN WEBSITE</text>
+    <text x="1186" y="834" fill="#F7F8FF" font-size="10" font-weight="700">BLOG · DOCS · PROOF</text>
+    <text x="1186" y="864" fill="#AAB4D1" font-size="8">VoyageHub is a separate app surface.</text>
+    <text x="1186" y="879" fill="#D6A542" font-size="8" font-weight="800">DESIGN PREVIEW · NOT DEPLOYED</text>
+  </g>
+
+  <text x="54" y="976" fill="#AAB4D1" font-family="Inter,Arial,sans-serif" font-size="10">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text>
+  <text x="1546" y="976" fill="#D6A542" font-family="Inter,Arial,sans-serif" font-size="10" text-anchor="end">STATIC DESIGN SOURCE · NO LIVE SEARCH / BOOKING / DATA CONNECTION</text>
+</svg>
