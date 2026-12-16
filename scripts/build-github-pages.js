@@ -173,6 +173,30 @@ spiderPageSource = spiderPageSource.replace(
   'Loading public repository directory…',
   spiderRegistry.nodes.length + ' public repositories · Search and filter the directory.'
 );
+// Publish a machine-readable CollectionPage and ItemList using only the public registry.
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'TRTT Voyage Public Spider Web',
+  description: 'Public repository directory for TRTT Voyage projects, tools, technology and publishing.',
+  url: BASE_URL + 'spider-web.html',
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: spiderRegistry.nodes.length,
+    itemListElement: spiderRegistry.nodes.map((node, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: String(node.name || node.id),
+      url: node.url
+    }))
+  }
+};
+const jsonLd = JSON.stringify(structuredData)
+  .replace(/</g, '\\\\u003c')
+  .replace(/>/g, '\\\\u003e')
+  .replace(/&/g, '\\\\u0026');
+if (!spiderPageSource.includes('</head>')) throw new Error('Spider Web head element is missing for structured data.');
+spiderPageSource = spiderPageSource.replace('</head>', '<script type="application/ld+json">' + jsonLd + '</script>\\n</head>');
 fs.writeFileSync(spiderPageFile, spiderPageSource, 'utf8');
 const renderedCardCount = (spiderPageSource.match(/<article class="repo(?: primary)?" data-repo-id="/g) || []).length;
 if (renderedCardCount !== spiderRegistry.nodes.length ||
