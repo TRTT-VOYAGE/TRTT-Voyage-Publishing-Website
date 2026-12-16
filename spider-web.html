@@ -62,7 +62,7 @@
 (async function(){
   const root=document.getElementById('repositories'),search=document.getElementById('search'),filter=document.getElementById('category'),status=document.getElementById('results');
   try{
-    const response=await fetch('data/public-spider-web.json',{cache:'no-store'});
+    const response=await fetch('public-spider-web.json',{cache:'no-store'});
     if(!response.ok)throw new Error('Public registry could not be loaded.');
     const graph=await response.json();
     if(graph.visibility!=='public_only'||graph.nodes.length!==89||graph.edges.length!==88)throw new Error('Registry integrity check failed.');
