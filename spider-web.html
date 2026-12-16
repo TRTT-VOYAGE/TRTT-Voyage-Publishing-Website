@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11152D">
+  <title>TRTT Voyage Public Spider Web | 89 Public Repositories</title>
+  <meta name="description" content="Explore the public TRTT Voyage repository ecosystem: projects, tools, technology, publishing and the Clintflow product. Private repositories are excluded.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html">
+  <style>
+    :root{color-scheme:dark;--navy:#11152D;--canvas:#0B0E1C;--gold:#D6A542;--rose:#E98BAF;--muted:#aab1c5;--cyan:#67E8F9;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit}.wrap{width:min(1160px,calc(100% - 32px));margin:auto}
+    header{padding:22px 0;border-bottom:1px solid #ffffff20;background:var(--navy)}.brand{font-weight:800;letter-spacing:.08em;text-decoration:none}.brand span{color:var(--gold)}
+    .hero{padding:54px 0 34px}.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.16em;font-weight:700}
+    h1{font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.04;margin:.5rem 0 1rem;letter-spacing:-.04em}
+    h1 em{color:var(--rose);font-style:normal}.intro{max-width:760px;color:#d4d8e5}
+    .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+    .stat,.panel,.repo{background:#151a34;border:1px solid #ffffff18;border-radius:16px}.stat{padding:18px}.stat strong{display:block;font-size:2rem;color:var(--gold)}.stat small{color:var(--muted)}
+    .panel{padding:18px;margin:24px 0}.graph{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+    .controls{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}.controls input,.controls select{min-height:46px;padding:10px 14px;border:1px solid #ffffff35;border-radius:10px;background:#0B0E1C;color:#fff;font:inherit}.controls input{flex:1;min-width:220px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:12px}.repo{padding:16px;min-width:0}.repo h3{font-size:1rem;margin:0 0 8px;overflow-wrap:anywhere}.repo p{font-size:.88rem;color:var(--muted);margin:0 0 14px}.repo a{color:var(--cyan);font-size:.88rem;text-decoration:none}.repo a:hover{text-decoration:underline}
+    .tag{display:inline-block;color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}.primary{border-color:#D6A54280;background:linear-gradient(145deg,#29213a,#151a34)}.primary .tag{color:var(--rose)}
+    .note{color:var(--muted);font-size:.9rem}.notice{border-left:3px solid var(--gold);padding:12px 16px;background:#D6A54212;color:#e8e4d8}
+    footer{padding:32px 0 50px;color:var(--muted);font-size:.85rem}
+    @media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.hero{padding-top:38px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html">TRTT <span>VOYAGE</span> · PUBLIC SPIDER WEB</a></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">PUBLIC REPOSITORY ECOSYSTEM · EVIDENCE FIRST</div>
+    <h1>One ecosystem.<br><em>Many independent projects.</em></h1>
+    <p class="intro">Explore TRTT Voyage’s public repositories by purpose. This is a portfolio and navigation directory—not a claim that every repository is a finished product or technically integrated. Clintflow is the primary product focus; other repositories are presented according to their actual project role.</p>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><strong id="public-count">89</strong><small>Public repositories</small></div>
+      <div class="stat"><strong id="edge-count">88</strong><small>Navigation links</small></div>
+      <div class="stat"><strong>0</strong><small>Private repositories exposed</small></div>
+    </div>
+    <p class="notice">Privacy boundary: only public repository names, categories and GitHub URLs are included. Private repository identifiers and metadata are not published.</p>
+  </section>
+  <section class="panel" aria-labelledby="graph-heading">
+    <h2 id="graph-heading">Spider Web overview</h2>
+    <p class="note">The graph is a directory map. Lines represent portfolio navigation, not verified software dependencies or runtime integrations.</p>
+    <img class="graph" src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/docs/assets/public-spider-web-graph-2026-12-16.svg" alt="TRTT Voyage public repository Spider Web graph showing public projects and navigation links" loading="lazy">
+    <p class="note">Source: <a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json">TheRules public registry</a>.</p>
+  </section>
+  <section>
+    <h2>Explore public repositories</h2>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search repository names or categories…" aria-label="Search public repositories">
+      <select id="category" aria-label="Filter by project category"><option value="">All categories</option></select>
+    </div>
+    <p class="note" id="results" aria-live="polite">Loading public repository directory…</p>
+    <div class="grid" id="repositories"></div>
+  </section>
+  <footer><strong>HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</strong><br>Public-only snapshot · 16 December 2026 · <a href="https://github.com/TRTT-VOYAGE">TRTT-VOYAGE on GitHub</a></footer>
+</main>
+<script>
+(async function(){
+  const root=document.getElementById('repositories'),search=document.getElementById('search'),filter=document.getElementById('category'),status=document.getElementById('results');
+  try{
+    const response=await fetch('data/public-spider-web.json',{cache:'no-store'});
+    if(!response.ok)throw new Error('Public registry could not be loaded.');
+    const graph=await response.json();
+    if(graph.visibility!=='public_only'||graph.nodes.length!==89||graph.edges.length!==88)throw new Error('Registry integrity check failed.');
+    document.getElementById('public-count').textContent=graph.nodes.length;
+    document.getElementById('edge-count').textContent=graph.edges.length;
+    const categories=[...new Set(graph.nodes.map(n=>n.category))].sort();
+    categories.forEach(value=>{const option=document.createElement('option');option.value=value;option.textContent=value.replaceAll('_',' ');filter.append(option);});
+    const render=()=>{
+      const q=search.value.trim().toLowerCase(),cat=filter.value;
+      const matches=graph.nodes.filter(n=>(!cat||n.category===cat)&&(!q||(n.name+' '+n.category).toLowerCase().includes(q)));
+      root.replaceChildren();
+      matches.sort((a,b)=>(a.hub? -1:0)-(b.hub? -1:0)||a.name.localeCompare(b.name)).forEach(n=>{
+        const card=document.createElement('article');card.className='repo'+(n.id==='TRTT-VOYAGE/TRTT-CLIENTFLOW'?' primary':'');
+        const tag=document.createElement('span');tag.className='tag';tag.textContent=n.hub?'Operational hub':n.id==='TRTT-VOYAGE/TRTT-CLIENTFLOW'?'Primary product focus':n.category.replaceAll('_',' ');
+        const title=document.createElement('h3');title.textContent=n.name;
+        const desc=document.createElement('p');desc.textContent=n.category.replaceAll('_',' ')+' · '+(n.classification==='NOT_CLASSIFIED'?'Purpose not yet classified from README evidence':'README category recorded');
+        const link=document.createElement('a');link.href=n.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open public repository ↗';
+        card.append(tag,title,desc,link);root.append(card);
+      });
+      status.textContent=matches.length+' of '+graph.nodes.length+' public repositories';
+    };
+    search.addEventListener('input',render);filter.addEventListener('change',render);render();
+  }catch(error){status.textContent='Directory unavailable: '+error.message;root.replaceChildren();}
+})();
+</script>
+</body></html>
