@@ -173,6 +173,22 @@ spiderPageSource = spiderPageSource.replace(
   'Loading public repository directory…',
   spiderRegistry.nodes.length + ' public repositories · Search and filter the directory.'
 );
+// Keep page metadata and no-JavaScript statistics synchronized with the public registry.
+const repositoryCount = spiderRegistry.nodes.length;
+const navigationLinkCount = spiderRegistry.edges.length;
+spiderPageSource = spiderPageSource.replace(
+  /<title>[^<]*<\/title>/i,
+  '<title>TRTT Voyage Public Spider Web | ' + repositoryCount + ' Public Repositories</title>'
+);
+spiderPageSource = spiderPageSource.replace(
+  /(<strong id="public-count">)[^<]*(<\/strong>)/,
+  '$1' + repositoryCount + '$2'
+);
+spiderPageSource = spiderPageSource.replace(
+  /(<strong id="edge-count">)[^<]*(<\/strong>)/,
+  '$1' + navigationLinkCount + '$2'
+);
+
 // Publish a machine-readable CollectionPage and ItemList using only the public registry.
 const structuredData = {
   '@context': 'https://schema.org',
