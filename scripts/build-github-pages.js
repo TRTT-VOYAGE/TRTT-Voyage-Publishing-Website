@@ -173,11 +173,48 @@ spiderPageSource = spiderPageSource.replace(
   'Loading public repository directory…',
   spiderRegistry.nodes.length + ' public repositories · Search and filter the directory.'
 );
+// Publish a machine-readable CollectionPage and ItemList using only the public registry.
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'TRTT Voyage Public Spider Web',
+  description: 'Public repository directory for TRTT Voyage projects, tools, technology and publishing.',
+  url: BASE_URL + 'spider-web.html',
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: spiderRegistry.nodes.length,
+    itemListElement: spiderRegistry.nodes.map((node, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: String(node.name || node.id),
+      url: node.url
+    }))
+  }
+};
+const jsonLd = JSON.stringify(structuredData)
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026');
+if (!spiderPageSource.includes('</head>')) throw new Error('Spider Web head element is missing for structured data.');
+spiderPageSource = spiderPageSource.replace('</head>', '<script type="application/ld+json">' + jsonLd + '</script>\n</head>');
 fs.writeFileSync(spiderPageFile, spiderPageSource, 'utf8');
 const renderedCardCount = (spiderPageSource.match(/<article class="repo(?: primary)?" data-repo-id="/g) || []).length;
 if (renderedCardCount !== spiderRegistry.nodes.length ||
     !spiderPageSource.includes('data-repo-id="' + owner + '/TRTT-CLIENTFLOW"')) {
   throw new Error('Static Spider Web HTML directory is incomplete or missing the primary product.');
+}
+const jsonLdMatch = spiderPageSource.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+if (!jsonLdMatch) throw new Error('Spider Web JSON-LD structured data is missing.');
+const parsedJsonLd = JSON.parse(jsonLdMatch[1]);
+if (parsedJsonLd['@type'] !== 'CollectionPage' ||
+    parsedJsonLd.url !== BASE_URL + 'spider-web.html' ||
+    parsedJsonLd.mainEntity?.['@type'] !== 'ItemList' ||
+    parsedJsonLd.mainEntity.numberOfItems !== spiderRegistry.nodes.length ||
+    parsedJsonLd.mainEntity.itemListElement.length !== spiderRegistry.nodes.length ||
+    parsedJsonLd.mainEntity.itemListElement.some((item, index) =>
+      item['@type'] !== 'ListItem' || item.position !== index + 1 ||
+      !spiderRegistry.nodes.some(node => node.url === item.url && String(node.name || node.id) === item.name))) {
+  throw new Error('Spider Web JSON-LD does not accurately describe the public repository collection.');
 }
 
 for (const rel of listFiles(OUT)) {
