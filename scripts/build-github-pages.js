@@ -192,11 +192,11 @@ const structuredData = {
   }
 };
 const jsonLd = JSON.stringify(structuredData)
-  .replace(/</g, '\\\\u003c')
-  .replace(/>/g, '\\\\u003e')
-  .replace(/&/g, '\\\\u0026');
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026');
 if (!spiderPageSource.includes('</head>')) throw new Error('Spider Web head element is missing for structured data.');
-spiderPageSource = spiderPageSource.replace('</head>', '<script type="application/ld+json">' + jsonLd + '</script>\\n</head>');
+spiderPageSource = spiderPageSource.replace('</head>', '<script type="application/ld+json">' + jsonLd + '</script>\n</head>');
 fs.writeFileSync(spiderPageFile, spiderPageSource, 'utf8');
 const renderedCardCount = (spiderPageSource.match(/<article class="repo(?: primary)?" data-repo-id="/g) || []).length;
 if (renderedCardCount !== spiderRegistry.nodes.length ||
