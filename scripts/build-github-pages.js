@@ -168,7 +168,7 @@ if (!spiderHtml.includes('<meta name="robots" content="index,follow">')) {
 if (!spiderHtml.includes('<link rel="canonical" href="' + canonical + '">')) {
   throw new Error('Spider Web canonical URL does not match the GitHub Pages base URL.');
 }
-if (!/<title>[^<]{12,}<\\/title>/i.test(spiderHtml) ||
+if (!/<title>[^<]{12,}<\/title>/i.test(spiderHtml) ||
     !/<meta name="description" content="[^"]{40,}">/i.test(spiderHtml)) {
   throw new Error('Spider Web title or meta description is missing or too short.');
 }
@@ -201,7 +201,7 @@ for (const edge of publicGraph.edges) {
   }
 }
 const sitemapXml = fs.readFileSync(sitemapPath, 'utf8');
-const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(match => match[1]);
+const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 const expectedSitemapUrls = new Set([BASE_URL, ...htmlFiles.map(file => BASE_URL + file)]);
 if (sitemapUrls.length !== expectedSitemapUrls.size ||
     sitemapUrls.some(url => !expectedSitemapUrls.has(url)) ||
@@ -213,7 +213,7 @@ if (sitemapXml.includes('cocvghuj-trtt-news-bot.vercel.app') ||
   throw new Error('Generated GitHub Pages sitemap contains an unverified alternate host.');
 }
 const robotsText = fs.readFileSync(robotsPath, 'utf8');
-if (!robotsText.includes('User-agent: *\\nAllow: /\\nSitemap: ' + BASE_URL + 'sitemap.xml\\n') ||
+if (!robotsText.includes('User-agent: *\nAllow: /\nSitemap: ' + BASE_URL + 'sitemap.xml\n') ||
     robotsText.includes('cocvghuj-trtt-news-bot.vercel.app')) {
   throw new Error('Generated robots.txt sitemap declaration is missing or points to a legacy host.');
 }
