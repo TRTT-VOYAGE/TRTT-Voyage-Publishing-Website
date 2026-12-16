@@ -23,6 +23,12 @@ test("GitHub Pages build pre-renders every public Spider Web repository safely",
   const renderedIds = articles.map(match => match[1]);
 
   assert.equal(articles.length, registry.nodes.length, "one static card must exist for every registry node");
+  assert.match(html, new RegExp("<title>TRTT Voyage Public Spider Web \\| " + registry.nodes.length + " Public Repositories</title>"),
+    "page title must use the live public registry count");
+  assert.match(html, new RegExp('<strong id="public-count">' + registry.nodes.length + '</strong>'),
+    "no-JavaScript repository statistic must use the registry count");
+  assert.match(html, new RegExp('<strong id="edge-count">' + registry.edges.length + '</strong>'),
+    "no-JavaScript navigation statistic must use the registry edge count");
   assert.equal(new Set(renderedIds).size, renderedIds.length, "static repository cards must be unique");
 
   for (const node of registry.nodes) {
