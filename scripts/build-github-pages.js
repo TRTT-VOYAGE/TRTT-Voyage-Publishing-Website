@@ -203,6 +203,19 @@ if (renderedCardCount !== spiderRegistry.nodes.length ||
     !spiderPageSource.includes('data-repo-id="' + owner + '/TRTT-CLIENTFLOW"')) {
   throw new Error('Static Spider Web HTML directory is incomplete or missing the primary product.');
 }
+const jsonLdMatch = spiderPageSource.match(/<script type="application\/ld\+json">([\\s\\S]*?)<\/script>/);
+if (!jsonLdMatch) throw new Error('Spider Web JSON-LD structured data is missing.');
+const parsedJsonLd = JSON.parse(jsonLdMatch[1]);
+if (parsedJsonLd['@type'] !== 'CollectionPage' ||
+    parsedJsonLd.url !== BASE_URL + 'spider-web.html' ||
+    parsedJsonLd.mainEntity?.['@type'] !== 'ItemList' ||
+    parsedJsonLd.mainEntity.numberOfItems !== spiderRegistry.nodes.length ||
+    parsedJsonLd.mainEntity.itemListElement.length !== spiderRegistry.nodes.length ||
+    parsedJsonLd.mainEntity.itemListElement.some((item, index) =>
+      item['@type'] !== 'ListItem' || item.position !== index + 1 ||
+      !spiderRegistry.nodes.some(node => node.url === item.url && String(node.name || node.id) === item.name))) {
+  throw new Error('Spider Web JSON-LD does not accurately describe the public repository collection.');
+}
 
 for (const rel of listFiles(OUT)) {
   if (BLOCKED_OUTPUT.test(rel)) throw new Error('Blocked private path in output: ' + rel);
