@@ -129,6 +129,51 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 for (const file of ROOT_FILES) copyFile(file);
 for (const [dir, matcher] of DIRECTORY_RULES) copyDirectory(dir, matcher);
+
+for (const [dir, matcher] of DIRECTORY_RULES) copyDirectory(dir, matcher);
+
+// Pre-render the public repository directory into HTML so it remains discoverable
+// when JavaScript is unavailable or has not yet executed.
+const spiderRegistry = JSON.parse(fs.readFileSync(path.join(OUT, 'public-spider-web.json'), 'utf8'));
+if (spiderRegistry.visibility !== 'public_only' || !Array.isArray(spiderRegistry.nodes) || spiderRegistry.nodes.length === 0) {
+  throw new Error('Cannot pre-render an invalid public Spider Web registry.');
+}
+const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+})[char]);
+const staticCards = [...spiderRegistry.nodes]
+  .sort((a, b) => (a.hub ? -1 : 0) - (b.hub ? -1 : 0) || a.name.localeCompare(b.name))
+  .map(node => {
+    if (!node || typeof node.id !== 'string' || !node.id.startsWith(owner + '/') ||
+        node.url !== 'https://github.com/' + node.id) {
+      throw new Error('Cannot pre-render an invalid or non-public Spider Web node.');
+    }
+    const primary = node.id === owner + '/TRTT-CLIENTFLOW';
+    const category = String(node.category || 'uncategorized').replaceAll('_', ' ');
+    const tag = node.hub ? 'Operational hub' : primary ? 'Primary product focus' : category;
+    const description = category + ' · ' +
+      (node.classification === 'NOT_CLASSIFIED'
+        ? 'Purpose not yet classified from README evidence'
+        : 'README category recorded');
+    return '<article class="repo' + (primary ? ' primary' : '') + '" data-repo-id="' + escapeHtml(node.id) + '">' +
+      '<span class="tag">' + escapeHtml(tag) + '</span>' +
+      '<h3>' + escapeHtml(node.name || node.id.split('/').pop()) + '</h3>' +
+      '<p>' + escapeHtml(description) + '</p>' +
+      '<a href="' + escapeHtml(node.url) + '" target="_blank" rel="noopener noreferrer">Open public repository ↗</a>' +
+      '</article>';
+  }).join('\\n');
+const spiderPageFile = path.join(OUT, 'spider-web.html');
+let spiderPageSource = fs.readFileSync(spiderPageFile, 'utf8');
+const emptyGrid = '<div class="grid" id="repositories"></div>';
+if (!spiderPageSource.includes(emptyGrid)) {
+  throw new Error('Spider Web repository grid placeholder is missing or already rendered.');
+}
+spiderPageSource = spiderPageSource.replace(emptyGrid, '<div class="grid" id="repositories">\\n' + staticCards + '\\n</div>');
+spiderPageSource = spiderPageSource.replace(
+  'Loading public repository directory…',
+  spiderRegistry.nodes.length + ' public repositories · Search and filter the directory.'
+);
+fs.writeFileSync(spiderPageFile, spiderPageSource, 'utf8');
 for (const rel of listFiles(OUT)) {
   if (BLOCKED_OUTPUT.test(rel)) throw new Error('Blocked private path in output: ' + rel);
   if (!PUBLIC_EXT.has(path.extname(rel).toLowerCase())) throw new Error('Unexpected public file type: ' + rel);
