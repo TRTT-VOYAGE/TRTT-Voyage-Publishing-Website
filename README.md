@@ -22,6 +22,20 @@ This repository is part of the TRTT Voyage Cosmic GitOps Crown. The six hubs sha
 | Discovery | [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Discovery |
 | Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Governance |
 
+## Public Spider Web Connection
+
+[Explore TRTT Voyage Publishing Website in the public TRTT Voyage Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html).
+
+- **Registry identity:** `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`
+- **Spider Web role:** `publishing`
+- **Directory relationship:** `public_portfolio_listing`
+- **Connection status:** public navigation and discovery
+- **Technical dependency:** `false`
+
+This is a public navigation and portfolio-discovery connection only. It does not claim a runtime integration, shared database, API dependency, deployment coupling, or production data exchange.
+
+[Inspect the public Spider Web registry](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).
+
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
 [Master Cosmic GitOps Crown artwork](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png)
 
