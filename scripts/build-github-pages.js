@@ -142,7 +142,7 @@ const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
 const staticCards = [...spiderRegistry.nodes]
-  .sort((a, b) => (a.hub ? -1 : 0) - (b.hub ? -1 : 0) || a.name.localeCompare(b.name))
+  .sort((a, b) => (a.hub ? -1 : 0) - (b.hub ? -1 : 0) || String(a.name || a.id).localeCompare(String(b.name || b.id)))
   .map(node => {
     if (!node || typeof node.id !== 'string' || !node.id.startsWith(owner + '/') ||
         node.url !== 'https://github.com/' + node.id) {
@@ -174,6 +174,12 @@ spiderPageSource = spiderPageSource.replace(
   spiderRegistry.nodes.length + ' public repositories · Search and filter the directory.'
 );
 fs.writeFileSync(spiderPageFile, spiderPageSource, 'utf8');
+const renderedCardCount = (spiderPageSource.match(/<article class="repo(?: primary)?" data-repo-id="/g) || []).length;
+if (renderedCardCount !== spiderRegistry.nodes.length ||
+    !spiderPageSource.includes('data-repo-id="' + owner + '/TRTT-CLIENTFLOW"')) {
+  throw new Error('Static Spider Web HTML directory is incomplete or missing the primary product.');
+}
+
 for (const rel of listFiles(OUT)) {
   if (BLOCKED_OUTPUT.test(rel)) throw new Error('Blocked private path in output: ' + rel);
   if (!PUBLIC_EXT.has(path.extname(rel).toLowerCase())) throw new Error('Unexpected public file type: ' + rel);
