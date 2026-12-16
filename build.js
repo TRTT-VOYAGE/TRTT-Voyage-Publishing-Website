@@ -3,7 +3,7 @@ const path = require('path');
 const root = __dirname;
 const dist = path.join(root, 'dist');
 const PUBLIC_EXTENSIONS = new Set(['.html','.css','.js','.mjs','.svg','.png','.jpg','.jpeg','.webp','.gif','.ico','.woff','.woff2','.ttf','.otf','.xml','.webmanifest']);
-const PUBLIC_JSON_FILES = new Set(['affiliate-services.json','manifest.json','blog-control.json']);
+const PUBLIC_JSON_FILES = new Set(['affiliate-services.json','manifest.json','blog-control.json','public-spider-web.json']);
 const PUBLIC_TEXT_FILES = new Set(['robots.txt','sitemap.txt']);
 const PRIVATE_FILES = new Set(['build.js']);
 // Draft workspaces must never enter the root static build, even when they contain public file extensions.

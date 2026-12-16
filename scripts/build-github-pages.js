@@ -11,7 +11,7 @@ const BASE_URL = 'https://' + owner.toLowerCase() + '.github.io' + BASE_PATH;
 
 // Explicit public allowlist: never publish arbitrary root HTML, admin pages, diaries or vault files.
 const ROOT_FILES = [
-  'index.html', 'about.html', 'app.html', 'contact.html', 'disclaimer.html',
+  'index.html', 'spider-web.html', 'public-spider-web.json', 'about.html', 'app.html', 'contact.html', 'disclaimer.html',
   'ashes-king-command-center.html',
   'os-ai-command-center.html',
   'privacy.html', 'terms.html', 'travel-guide.html', 'latest_travel_news.html',
