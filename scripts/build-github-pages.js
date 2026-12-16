@@ -203,7 +203,7 @@ if (renderedCardCount !== spiderRegistry.nodes.length ||
     !spiderPageSource.includes('data-repo-id="' + owner + '/TRTT-CLIENTFLOW"')) {
   throw new Error('Static Spider Web HTML directory is incomplete or missing the primary product.');
 }
-const jsonLdMatch = spiderPageSource.match(/<script type="application\/ld\+json">([\\s\\S]*?)<\/script>/);
+const jsonLdMatch = spiderPageSource.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
 if (!jsonLdMatch) throw new Error('Spider Web JSON-LD structured data is missing.');
 const parsedJsonLd = JSON.parse(jsonLdMatch[1]);
 if (parsedJsonLd['@type'] !== 'CollectionPage' ||
