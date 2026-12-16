@@ -151,6 +151,74 @@ const index = fs.readFileSync(path.join(OUT, 'index.html'), 'utf8');
 if (!index.includes('TRTT Voyage') || !index.includes('787950 LOCKED')) throw new Error('Brand or marker validation failed.');
 if (files.some(file => BLOCKED_OUTPUT.test(file))) throw new Error('Private/admin path detected in public output.');
 validateLocalLinks(files);
+
+// Spider Web crawlability and public-registry integrity gate.
+const spiderPagePath = path.join(OUT, 'spider-web.html');
+const registryPath = path.join(OUT, 'public-spider-web.json');
+const robotsPath = path.join(OUT, 'robots.txt');
+const sitemapPath = path.join(OUT, 'sitemap.xml');
+for (const required of ['spider-web.html', 'public-spider-web.json']) {
+  if (!files.includes(required)) throw new Error('Spider Web SEO asset missing from Pages output: ' + required);
+}
+const spiderHtml = fs.readFileSync(spiderPagePath, 'utf8');
+const canonical = BASE_URL + 'spider-web.html';
+if (!spiderHtml.includes('<meta name="robots" content="index,follow">')) {
+  throw new Error('Spider Web page must be explicitly indexable.');
+}
+if (!spiderHtml.includes('<link rel="canonical" href="' + canonical + '">')) {
+  throw new Error('Spider Web canonical URL does not match the GitHub Pages base URL.');
+}
+if (!/<title>[^<]{12,}<\\/title>/i.test(spiderHtml) ||
+    !/<meta name="description" content="[^"]{40,}">/i.test(spiderHtml)) {
+  throw new Error('Spider Web title or meta description is missing or too short.');
+}
+if (!spiderHtml.includes("fetch('public-spider-web.json'") ||
+    !spiderHtml.includes('aria-label="Search public repositories"') ||
+    !spiderHtml.includes('aria-label="Filter by project category"')) {
+  throw new Error('Spider Web registry fetch or accessible search controls are missing.');
+}
+const publicGraph = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
+if (publicGraph.visibility !== 'public_only' ||
+    !Array.isArray(publicGraph.nodes) || !Array.isArray(publicGraph.edges) ||
+    publicGraph.nodes.length === 0) {
+  throw new Error('Spider Web registry public-only contract is invalid.');
+}
+const nodeIds = new Set();
+for (const node of publicGraph.nodes) {
+  if (!node || typeof node.id !== 'string' || nodeIds.has(node.id) ||
+      node.url !== 'https://github.com/' + node.id ||
+      !node.id.startsWith(owner + '/')) {
+    throw new Error('Spider Web registry contains an invalid, duplicate, or non-owner node.');
+  }
+  nodeIds.add(node.id);
+}
+if (!nodeIds.has(owner + '/TRTT-CLIENTFLOW')) {
+  throw new Error('Primary Clintflow product node is missing from the public registry.');
+}
+for (const edge of publicGraph.edges) {
+  if (!nodeIds.has(edge.source) || !nodeIds.has(edge.target) || edge.dependency !== false) {
+    throw new Error('Spider Web edge is unresolved or incorrectly presented as a technical dependency.');
+  }
+}
+const sitemapXml = fs.readFileSync(sitemapPath, 'utf8');
+const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(match => match[1]);
+const expectedSitemapUrls = new Set([BASE_URL, ...htmlFiles.map(file => BASE_URL + file)]);
+if (sitemapUrls.length !== expectedSitemapUrls.size ||
+    sitemapUrls.some(url => !expectedSitemapUrls.has(url)) ||
+    !expectedSitemapUrls.has(canonical)) {
+  throw new Error('Generated sitemap is incomplete, duplicated, or missing spider-web.html.');
+}
+if (sitemapXml.includes('cocvghuj-trtt-news-bot.vercel.app') ||
+    sitemapXml.includes('trttvoyage.com')) {
+  throw new Error('Generated GitHub Pages sitemap contains an unverified alternate host.');
+}
+const robotsText = fs.readFileSync(robotsPath, 'utf8');
+if (!robotsText.includes('User-agent: *\\nAllow: /\\nSitemap: ' + BASE_URL + 'sitemap.xml\\n') ||
+    robotsText.includes('cocvghuj-trtt-news-bot.vercel.app')) {
+  throw new Error('Generated robots.txt sitemap declaration is missing or points to a legacy host.');
+}
+console.log('PASS: Spider Web page is indexable, canonicalized, searchable, and included in sitemap.xml.');
+console.log('PASS: Public Spider Web registry has unique public nodes, resolved navigation-only edges, and Clintflow focus.');
 const missingNetworkNav = htmlFiles.filter(file => !fs.readFileSync(path.join(OUT, file), 'utf8').includes(BASE_PATH + 'trtt-owned-navigation.js'));
 if (missingNetworkNav.length) throw new Error('Owned-network navigation missing from ' + missingNetworkNav.length + ' public HTML page(s).');
 console.log('Owned-network navigation injected into ' + htmlFiles.length + ' public HTML page(s).');
