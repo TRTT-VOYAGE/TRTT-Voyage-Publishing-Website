@@ -402,6 +402,18 @@ These six official hub artwork previews link directly to the corresponding hub's
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 
+## System Map Reference — Publishing Hub Boundary
+
+The layered TRTT Voyage architecture is proposed in the [DR-DK SOVEREIGN AI OS System Map PR #596](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/596), which remains pending Owner review and merge. This repository's Hub role is **Publishing**:
+
+- Own the TRTT Voyage website, editorial source workspace, content preparation, validation and publishing handoff.
+- Keep research, drafts, editorial review and publishing actions within the documented content workflow.
+- Require human editorial approval before live publication; a generated draft is not a published article.
+- Keep Blogger theme/layout changes, Telegram delivery, Vercel deployment, DNS and production routing behind their separate explicit Owner approvals.
+- Treat OS-AI as the governance/orchestration layer, not as the publishing runtime or a substitute for editorial review.
+- Preserve this repository's separate source, tests, content provenance, licenses and deployment boundaries.
+
+A repository link or architecture diagram does not prove autonomous end-to-end publishing, live Blogger changes, deployment or external-service integration.
 ## Repository System Map
 
 ![TRTT VOYAGE PUBLISHING system map](assets/diagrams/publishing-governance.svg)
