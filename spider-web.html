@@ -19,6 +19,7 @@
     .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
     .stat,.panel,.repo{background:#151a34;border:1px solid #ffffff18;border-radius:16px}.stat{padding:18px}.stat strong{display:block;font-size:2rem;color:var(--gold)}.stat small{color:var(--muted)}
     .panel{padding:18px;margin:24px 0}.graph{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+    .system-map{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
     .controls{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}.controls input,.controls select{min-height:46px;padding:10px 14px;border:1px solid #ffffff35;border-radius:10px;background:#0B0E1C;color:#fff;font:inherit}.controls input{flex:1;min-width:220px}
     .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:12px}.repo{padding:16px;min-width:0}.repo h3{font-size:1rem;margin:0 0 8px;overflow-wrap:anywhere}.repo p{font-size:.88rem;color:var(--muted);margin:0 0 14px}.repo a{color:var(--cyan);font-size:.88rem;text-decoration:none}.repo a:hover{text-decoration:underline}
     .tag{display:inline-block;color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}.primary{border-color:#D6A54280;background:linear-gradient(145deg,#29213a,#151a34)}.primary .tag{color:var(--rose)}
@@ -44,6 +45,11 @@
   <section class="panel" aria-labelledby="graph-heading">
     <h2 id="graph-heading">Spider Web overview</h2>
     <p class="note">The graph is a directory map. Lines represent portfolio navigation, not verified software dependencies or runtime integrations.</p>
+    <h3>Full system map</h3>
+    <p class="note">The system map is an architectural reference for the wider TRTT Voyage ecosystem. It does not by itself establish that every project is integrated, deployed or operational.</p>
+    <a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/SYSTEM%20MAP.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open the original Spider Web system map on GitHub">
+      <img class="system-map" src="https://raw.githubusercontent.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/main/SYSTEM%20MAP.jpeg" alt="TRTT Voyage Spider Web system map — ecosystem architecture reference" loading="lazy">
+    </a>
     <img class="graph" src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/docs/assets/public-spider-web-graph-2026-12-16.svg" alt="TRTT Voyage public repository Spider Web graph showing public projects and navigation links" loading="lazy">
     <p class="note">Source: <a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json">TheRules public registry</a>.</p>
   </section>
