@@ -414,3 +414,8 @@ The layered TRTT Voyage architecture is proposed in the [DR-DK SOVEREIGN AI OS S
 - Preserve this repository's separate source, tests, content provenance, licenses and deployment boundaries.
 
 A repository link or architecture diagram does not prove autonomous end-to-end publishing, live Blogger changes, deployment or external-service integration.
+## Repository System Map
+
+![TRTT VOYAGE PUBLISHING system map](assets/diagrams/publishing-governance.svg)
+
+This repository-specific diagram summarizes intended responsibilities and governance boundaries. It is conceptual documentation only; it does not claim that external integrations, security controls, tests, or production deployment are live or verified.
