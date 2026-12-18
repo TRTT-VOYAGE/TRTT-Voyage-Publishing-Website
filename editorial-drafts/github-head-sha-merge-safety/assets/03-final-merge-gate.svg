@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Final pull request merge verification gate</title><desc id="desc">Refresh PR, identify current head and base, verify required checks and reviews, compare approved head SHA, then guarded merge or stop and re-verify.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#0B0E1C"/></linearGradient></defs><rect width="1600" height="1000" rx="38" fill="url(#bg)"/>
+<text x="100" y="105" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="46" font-weight="700">The final merge verification gate</text>
+<text x="100" y="155" fill="#AEB8D0" font-family="Inter,Arial,sans-serif" font-size="24">A repeatable control sequence—not a GitHub-native feature.</text>
+<g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+<g fill="#1B2442" stroke="#67E8F9" stroke-width="3">
+<rect x="470" y="220" width="660" height="95" rx="18"/><rect x="470" y="360" width="660" height="95" rx="18"/><rect x="470" y="500" width="660" height="95" rx="18"/>
+</g>
+<g fill="#FFFFFF" font-size="29" font-weight="700"><text x="800" y="280">1 · REFRESH THE PULL REQUEST</text><text x="800" y="420">2 · IDENTIFY CURRENT HEAD + BASE SHA</text><text x="800" y="560">3 · VERIFY REQUIRED CHECKS + REVIEWS</text></g>
+<path d="M800 315 V360 M800 455 V500 M800 595 V650" stroke="#71809F" stroke-width="5"/>
+<path d="M800 650 L800 680" stroke="#71809F" stroke-width="5"/>
+<path d="M800 680 L730 740 M800 680 L870 740" stroke="#71809F" stroke-width="5" fill="none"/>
+<rect x="480" y="740" width="640" height="95" rx="18" fill="#342A1D" stroke="#D6A542" stroke-width="3"/>
+<text x="800" y="800" fill="#FFD700" font-size="28" font-weight="700">4 · COMPARE APPROVED SHA WITH CURRENT SHA</text>
+<path d="M800 835 V875" stroke="#71809F" stroke-width="5"/>
+<rect x="130" y="875" width="560" height="85" rx="18" fill="#1C2C2B" stroke="#67E8F9" stroke-width="3"/><text x="410" y="929" fill="#FFFFFF" font-size="26" font-weight="700">MATCH + ALL GATES PASS → GUARDED MERGE</text>
+<rect x="910" y="875" width="560" height="85" rx="18" fill="#3A202E" stroke="#E98BAF" stroke-width="3"/><text x="1190" y="929" fill="#FFFFFF" font-size="26" font-weight="700">MISMATCH / UNKNOWN → STOP + RE-VERIFY</text>
+</g>
+</svg>
