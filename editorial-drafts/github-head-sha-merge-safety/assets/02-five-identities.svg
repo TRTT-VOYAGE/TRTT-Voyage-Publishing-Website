@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Five identities in a pull request merge</title><desc id="desc">PR number identifies the conversation; head SHA and base SHA identify source and target commits; a merge-group candidate may be tested; merge commit SHA identifies the resulting commit.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#0B0E1C"/></linearGradient></defs>
+<rect width="1600" height="900" rx="38" fill="url(#bg)"/>
+<text x="100" y="112" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="46" font-weight="700">Five identities. Five different jobs.</text>
+<text x="100" y="164" fill="#AEB8D0" font-family="Inter,Arial,sans-serif" font-size="25">Do not use one identifier as a substitute for another.</text>
+<g font-family="Inter,Arial,sans-serif">
+<rect x="110" y="245" width="1380" height="100" rx="20" fill="#1B2442" stroke="#67E8F9" stroke-width="3"/><text x="155" y="305" fill="#67E8F9" font-size="27" font-weight="700">01 · PR NUMBER</text><text x="600" y="305" fill="#FFFFFF" font-size="26">Conversation and review thread identity</text>
+<path d="M800 345 V390" stroke="#71809F" stroke-width="4"/>
+<rect x="110" y="390" width="665" height="120" rx="20" fill="#1B2442" stroke="#D6A542" stroke-width="3"/><text x="155" y="445" fill="#FFD700" font-size="27" font-weight="700">02 · HEAD SHA</text><text x="155" y="482" fill="#FFFFFF" font-size="23">Exact source-branch tip commit</text>
+<rect x="825" y="390" width="665" height="120" rx="20" fill="#1B2442" stroke="#67E8F9" stroke-width="3"/><text x="870" y="445" fill="#67E8F9" font-size="27" font-weight="700">03 · BASE SHA</text><text x="870" y="482" fill="#FFFFFF" font-size="23">Target-branch commit observed</text>
+<path d="M442 510 V565 H800 M1157 510 V565 H800 V610" stroke="#71809F" stroke-width="4" fill="none"/>
+<rect x="430" y="610" width="740" height="100" rx="20" fill="#342A1D" stroke="#D6A542" stroke-width="3"/><text x="800" y="650" fill="#FFD700" text-anchor="middle" font-size="26" font-weight="700">04 · MERGE-GROUP CANDIDATE</text><text x="800" y="684" fill="#FFFFFF" text-anchor="middle" font-size="22">Temporary combined commit tested by a merge queue, when used</text>
+<path d="M800 710 V755" stroke="#71809F" stroke-width="4"/>
+<rect x="430" y="755" width="740" height="85" rx="20" fill="#1C2C2B" stroke="#67E8F9" stroke-width="3"/><text x="800" y="808" fill="#FFFFFF" text-anchor="middle" font-size="27" font-weight="700">05 · MERGE COMMIT SHA — resulting commit</text>
+</g>
+<text x="800" y="875" fill="#AEB8D0" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18">Conceptual map · merge-queue candidate is conditional</text>
+</svg>
