@@ -25,6 +25,17 @@ Open a feature request in this repository. Explain the user problem, proposed ou
 
 The approved affiliate marker `787950 LOCKED` must be preserved where affiliate integration requires it. Do not add credentials or private account data.
 
+### Local checks
+
+Run the aggregate test suite and build from the repository root:
+
+```bash
+npm test
+npm run build
+```
+
+`npm test` currently runs the command-center, legacy, identity, PRAN invoice, Telegram serverless, and Spider Web static-render suites. For a focused change, run the matching script listed in `package.json` as well. Report any unavailable check as **NOT TESTED**; a successful local build does not prove a live deployment.
+
 ## Editorial and content standards
 
 - Date and source-check factual/news content.
