@@ -219,7 +219,7 @@ Third-party projects and services retain their own ownership, licenses, trademar
 
 ## About this repository
 
-TRTT Voyage ALL-LIVE is the source repository for the TRTT Voyage website, publishing support, browser tools, content workflows and related web assets. It is not a single monolithic SaaS runtime: its components have distinct build, data, publishing and deployment boundaries.
+TRTT Voyage Publishing Website is the canonical source repository for the TRTT Voyage website, publishing support, browser tools, content workflows and related web assets. The historical ALL-LIVE label is a reserved logical module name, not a separate repository assignment. This is not a single monolithic SaaS runtime: its components have distinct build, data, publishing and deployment boundaries.
 
 ## Forkable, multi-repository architecture
 
@@ -249,7 +249,7 @@ Use this network index to move between verified public TRTT Voyage destinations.
 - [TRTT Voyage website](https://www.trttvoyage.com)
 - [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
 - [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
-- [TRTT Voyage source repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE)
+- [TRTT Voyage source repository](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
 - [Founder profile](https://github.com/TRTT-VOYAGE/ABU-TAHER)
 - [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 - [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
