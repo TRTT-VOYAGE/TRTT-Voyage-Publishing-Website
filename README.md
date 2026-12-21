@@ -81,6 +81,13 @@ This is a public navigation and portfolio-discovery connection only. It does not
 
 > **Repository role:** the primary TRTT Voyage website, editorial source workspace, digital tools and controlled headless-content handoff. This repository is not the parent governance control plane; that role belongs to [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS).
 
+> **Repo Name:** TRTT-VOYAGE/TRTT-Voyage-Publishing-Website  
+> **Job:** Own the TRTT Voyage website, editorial source workspace, travel resources, digital tools and controlled headless-content handoff; it is not the parent governance control plane.  
+> **Connects To:** DR-DK SOVEREIGN AI OS for documented governance/handoff; TheRules for policy; the public Spider Web directory for navigation only. No runtime, shared-database, API or deployment dependency is verified by these links.  
+> **Input:** Owner-approved briefs, source URLs and research records, approved content/media assets, and this repository's website and publishing source files.  
+> **Output:** Website/PWA and tool source, editorial drafts, and validated publishing-handoff artifacts. Drafts are not live publications.  
+> **Rule:** Follow [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md), this repository's [AGENTS.md](AGENTS.md), and the explicit Owner editorial/production approval boundaries.
+
 ## What this workspace does
 
 - **Website & pages** — TRTT Voyage web experience and supporting page templates.
