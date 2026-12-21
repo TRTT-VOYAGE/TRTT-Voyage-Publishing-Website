@@ -77,6 +77,23 @@ This is a public navigation and portfolio-discovery connection only. It does not
 
 # TRTT Voyage — Website, Publishing & Digital Tools
 
+## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
+
+<div align="center">
+
+**DIAMOND KING ASSISTANT**
+
+AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
+
+Supports repository research, planning, documentation, implementation assistance, and evidence review within Owner-authorized scope. The human Owner retains final authority; the assistant does not claim human identity, self-approve, merge, or bypass repository rules, required reviews, or security controls.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+
+</div>
+
+
 ![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white)
 
 > **Repository role:** the primary TRTT Voyage website, editorial source workspace, digital tools and controlled headless-content handoff. This repository is not the parent governance control plane; that role belongs to [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS).
