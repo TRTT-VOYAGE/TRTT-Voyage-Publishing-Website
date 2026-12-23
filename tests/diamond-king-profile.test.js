@@ -29,7 +29,7 @@ test('profile includes structured WebPage and Thing identity data', () => {
   assert.equal(data.mainEntity['@type'], 'Thing');
   assert.equal(data.mainEntity.name, 'Diamond King');
   assert.equal(data.publisher['@type'], 'Organization');
-  assert.ok(data.publisher.sameAs.includes('https://github.com/TRTT-VOYAGE'));
+  assert.ok(data.publisher.sameAs.some((url) => url === 'https://github.com/TRTT-VOYAGE'));
 });
 
 test('homepage links to the profile and GitHub Pages allowlist publishes it', () => {
