@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11152D">
   <title>TRTT Voyage Public Spider Web | Public Repository Directory</title>
-  <meta name="description" content="Explore the public TRTT Voyage repository ecosystem: projects, tools, technology, publishing and the Clintflow product. Private repositories are excluded.">
+  <meta name="description" content="Explore the public TRTT Voyage repository ecosystem: projects, tools, technology, publishing and the TRTT LOOP BOSS CRM product. Private repositories are excluded.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html">
   <style>
@@ -34,7 +34,7 @@
   <section class="hero">
     <div class="eyebrow">PUBLIC REPOSITORY ECOSYSTEM · EVIDENCE FIRST</div>
     <h1>One ecosystem.<br><em>Many independent projects.</em></h1>
-    <p class="intro">Explore TRTT Voyage’s public repositories by purpose. This is a portfolio and navigation directory—not a claim that every repository is a finished product or technically integrated. Clintflow is the primary product focus; other repositories are presented according to their actual project role.</p>
+    <p class="intro">Explore TRTT Voyage’s public repositories by purpose. This is a portfolio and navigation directory—not a claim that every repository is a finished product or technically integrated. TRTT LOOP BOSS CRM is the primary product focus; other repositories are presented according to their actual project role.</p>
     <div class="stats" aria-live="polite">
       <div class="stat"><strong id="public-count">0</strong><small>Public repositories</small></div>
       <div class="stat"><strong id="edge-count">0</strong><small>Navigation links</small></div>
@@ -81,8 +81,8 @@
       const matches=graph.nodes.filter(n=>(!cat||n.category===cat)&&(!q||(n.name+' '+n.category).toLowerCase().includes(q)));
       root.replaceChildren();
       matches.sort((a,b)=>(a.hub? -1:0)-(b.hub? -1:0)||a.name.localeCompare(b.name)).forEach(n=>{
-        const card=document.createElement('article');card.className='repo'+(n.id==='TRTT-VOYAGE/TRTT-CLIENTFLOW'?' primary':'');
-        const tag=document.createElement('span');tag.className='tag';tag.textContent=n.hub?'Operational hub':n.id==='TRTT-VOYAGE/TRTT-CLIENTFLOW'?'Primary product focus':n.category.replaceAll('_',' ');
+        const card=document.createElement('article');card.className='repo'+(n.id==='TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM'?' primary':'');
+        const tag=document.createElement('span');tag.className='tag';tag.textContent=n.hub?'Operational hub':n.id==='TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM'?'Primary product focus':n.category.replaceAll('_',' ');
         const title=document.createElement('h3');title.textContent=n.name;
         const desc=document.createElement('p');desc.textContent=n.category.replaceAll('_',' ')+' · '+(n.classification==='NOT_CLASSIFIED'?'Purpose not yet classified from README evidence':'README category recorded');
         const link=document.createElement('a');link.href=n.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open public repository ↗';
