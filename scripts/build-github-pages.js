@@ -148,7 +148,7 @@ const staticCards = [...spiderRegistry.nodes]
         node.url !== 'https://github.com/' + node.id) {
       throw new Error('Cannot pre-render an invalid or non-public Spider Web node.');
     }
-    const primary = node.id === owner + '/TRTT-CLIENTFLOW';
+    const primary = node.id === owner + '/TRTT-LOOP-BOSS-CRM';
     const category = String(node.category || 'uncategorized').replaceAll('_', ' ');
     const tag = node.hub ? 'Operational hub' : primary ? 'Primary product focus' : category;
     const description = category + ' · ' +
@@ -216,7 +216,7 @@ spiderPageSource = spiderPageSource.replace('</head>', '<script type="applicatio
 fs.writeFileSync(spiderPageFile, spiderPageSource, 'utf8');
 const renderedCardCount = (spiderPageSource.match(/<article class="repo(?: primary)?" data-repo-id="/g) || []).length;
 if (renderedCardCount !== spiderRegistry.nodes.length ||
-    !spiderPageSource.includes('data-repo-id="' + owner + '/TRTT-CLIENTFLOW"')) {
+    !spiderPageSource.includes('data-repo-id="' + owner + '/TRTT-LOOP-BOSS-CRM"')) {
   throw new Error('Static Spider Web HTML directory is incomplete or missing the primary product.');
 }
 const jsonLdMatch = spiderPageSource.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
@@ -296,8 +296,8 @@ for (const node of publicGraph.nodes) {
   }
   nodeIds.add(node.id);
 }
-if (!nodeIds.has(owner + '/TRTT-CLIENTFLOW')) {
-  throw new Error('Primary Clintflow product node is missing from the public registry.');
+if (!nodeIds.has(owner + '/TRTT-LOOP-BOSS-CRM')) {
+  throw new Error('Primary TRTT LOOP BOSS CRM product node is missing from the public registry.');
 }
 for (const edge of publicGraph.edges) {
   if (!nodeIds.has(edge.source) || !nodeIds.has(edge.target) || edge.dependency !== false) {
@@ -322,7 +322,7 @@ if (!robotsText.includes('User-agent: *\nAllow: /\nSitemap: ' + BASE_URL + 'site
   throw new Error('Generated robots.txt sitemap declaration is missing or points to a legacy host.');
 }
 console.log('PASS: Spider Web page is indexable, canonicalized, searchable, and included in sitemap.xml.');
-console.log('PASS: Public Spider Web registry has unique public nodes, resolved navigation-only edges, and Clintflow focus.');
+console.log('PASS: Public Spider Web registry has unique public nodes, resolved navigation-only edges, and TRTT LOOP BOSS CRM focus.');
 const missingNetworkNav = htmlFiles.filter(file => !fs.readFileSync(path.join(OUT, file), 'utf8').includes(BASE_PATH + 'trtt-owned-navigation.js'));
 if (missingNetworkNav.length) throw new Error('Owned-network navigation missing from ' + missingNetworkNav.length + ' public HTML page(s).');
 console.log('Owned-network navigation injected into ' + htmlFiles.length + ' public HTML page(s).');

@@ -38,9 +38,9 @@ test("GitHub Pages build pre-renders every public Spider Web repository safely",
     assert.ok(card.includes('rel="noopener noreferrer"'), "external repository links must be isolated: " + node.id);
   }
 
-  const primary = articles.find(match => match[1] === "TRTT-VOYAGE/TRTT-CLIENTFLOW");
-  assert.ok(primary, "primary Clintflow product card must be pre-rendered");
-  assert.match(primary[0], /class="repo primary"/, "Clintflow must retain primary-product emphasis");
+  const primary = articles.find(match => match[1] === "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM");
+  assert.ok(primary, "primary TRTT LOOP BOSS CRM product card must be pre-rendered");
+  assert.match(primary[0], /class="repo primary"/, "TRTT LOOP BOSS CRM must retain primary-product emphasis");
   assert.match(html, /aria-label="Search public repositories"/, "accessible search control must remain");
   assert.match(html, /aria-label="Filter by project category"/, "accessible category filter must remain");
   assert.match(html, /fetch\('public-spider-web\.json'/, "client-side enhancement must retain registry fetch");
