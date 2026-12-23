@@ -2,11 +2,11 @@
   "schema_version": "1.0.0",
   "source_repository": "TRTT-VOYAGE/TheRules",
   "source_registry": "registry/public-spider-web-graph.json",
-  "source_snapshot_commit": "5af47c107b47303595d0253dd882e25da9c8f886",
-  "observed_date": "2026-12-16",
+  "source_snapshot_commit": "c484e20154aded1cc06bbb794e442665a0ed852c",
+  "observed_date": "2026-12-22",
   "visibility": "public_only",
   "private_repositories": "excluded_without_identifiers_or_counts",
-  "semantics": "Edges are navigation-only portfolio listings; not technical dependencies or runtime integrations.",
+  "semantics": "Edges are public README portfolio references only; they are navigation links, not technical dependencies, API integrations, or runtime connections.",
   "nodes": [
     {
       "id": "TRTT-VOYAGE/ABU-TAHER",
@@ -33,6 +33,22 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
+      "id": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "name": "DK-IDEAS-GODOWN",
+      "url": "https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "category": "idea_research_warehouse",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "name": "DR-DK-AGENT-REGISTRY",
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
       "id": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
       "name": "DR-DK-CORE-KERNEL",
       "url": "https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL",
@@ -57,22 +73,6 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
-      "id": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
-      "name": "DR-DK-SOVEREIGN-AI-OS",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
-      "category": "ai_os_factory",
-      "hub": "factory",
-      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION"
-    },
-    {
-      "id": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "name": "GitHub-SEO-Spider-Web-",
-      "url": "https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "category": "public_repository_discovery",
-      "hub": "discovery",
-      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION"
-    },
-    {
       "id": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
       "name": "Immutable-Audit-Trail-Changelog-Vault",
       "url": "https://github.com/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
@@ -93,6 +93,14 @@
       "name": "news-automation",
       "url": "https://github.com/TRTT-VOYAGE/news-automation",
       "category": "publishing_automation",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "name": "Personal-AI-Governance-Memory-Vault",
+      "url": "https://github.com/TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "category": "ai_governance_memory_vault",
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
@@ -141,6 +149,14 @@
       "name": "trtt-ai-model-framework",
       "url": "https://github.com/TRTT-VOYAGE/trtt-ai-model-framework",
       "category": "ai_model_framework_workspace",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "name": "TRTT-AI-TEAM-PLATFORM",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "category": "ai_team_platform_blueprint",
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
@@ -233,17 +249,9 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
-      "id": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
-      "name": "TRTT-CLIENTFLOW",
-      "url": "https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW",
-      "category": "crm_product",
-      "hub": "crm_product",
-      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION"
-    },
-    {
-      "id": "TRTT-VOYAGE/trtt-deals-hub",
-      "name": "trtt-deals-hub",
-      "url": "https://github.com/TRTT-VOYAGE/trtt-deals-hub",
+      "id": "TRTT-VOYAGE/TRTT-DEALS-HUB",
+      "name": "TRTT-DEALS-HUB",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-DEALS-HUB",
       "category": "travel_deals_and_personal_recommendations",
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
@@ -300,9 +308,9 @@
       "id": "TRTT-VOYAGE/TRTT-GitHub-Studio",
       "name": "TRTT-GitHub-Studio",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-GitHub-Studio",
-      "category": "not_classified",
+      "category": "github_profile_studio",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
@@ -345,12 +353,84 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "name": "TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "category": "agent_engine_workspace",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "name": "TRTT-LOOP-BOSS-CORE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "category": "control_plane",
+      "hub": "factory",
+      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "name": "TRTT-LOOP-BOSS-CRM",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "category": "crm_product",
+      "hub": "crm_product",
+      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "name": "TRTT-LOOP-BOSS-DISCOVERY",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "category": "repository_discovery",
+      "hub": "discovery",
+      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-FRAMEWORK",
+      "name": "TRTT-LOOP-BOSS-FRAMEWORK",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-FRAMEWORK",
+      "category": "workflow_framework",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "name": "TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "category": "github_insights_workspace",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "name": "TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "category": "spider_graph_engine_workspace",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "name": "TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "category": "project_directory_workspace",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-WORKFLOW-ENGINE",
+      "name": "TRTT-LOOP-BOSS-WORKFLOW-ENGINE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-WORKFLOW-ENGINE",
+      "category": "workflow_engine_contracts",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
       "id": "TRTT-VOYAGE/trtt-motherbox-survival",
       "name": "trtt-motherbox-survival",
       "url": "https://github.com/TRTT-VOYAGE/trtt-motherbox-survival",
-      "category": "not_classified",
+      "category": "recovery_project_placeholder",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
@@ -409,84 +489,44 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
-      "id": "TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
-      "name": "TRTT-Spider-Agent-Engine",
-      "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
-      "category": "not_classified",
-      "hub": null,
-      "classification": "NOT_CLASSIFIED"
-    },
-    {
       "id": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
       "name": "TRTT-Spider-API-Directory",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-API-Directory",
-      "category": "not_classified",
+      "category": "api_directory_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
       "name": "TRTT-Spider-DOM-Parser",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
-      "category": "not_classified",
+      "category": "spider_dom_parser_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
-    },
-    {
-      "id": "TRTT-VOYAGE/TRTT-Spider-GitHub-Insights",
-      "name": "TRTT-Spider-GitHub-Insights",
-      "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-GitHub-Insights",
-      "category": "not_classified",
-      "hub": null,
-      "classification": "NOT_CLASSIFIED"
-    },
-    {
-      "id": "TRTT-VOYAGE/TRTT-Spider-Graph-Engine",
-      "name": "TRTT-Spider-Graph-Engine",
-      "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Graph-Engine",
-      "category": "not_classified",
-      "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
       "name": "TRTT-Spider-Knowledge-Library",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
-      "category": "not_classified",
+      "category": "spider_knowledge_library_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
-    },
-    {
-      "id": "TRTT-VOYAGE/TRTT-Spider-Project-Directory",
-      "name": "TRTT-Spider-Project-Directory",
-      "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Project-Directory",
-      "category": "not_classified",
-      "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
       "name": "TRTT-Spider-Repo-Standards",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
-      "category": "not_classified",
+      "category": "spider_repository_standards_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
       "name": "TRTT-Spider-SEO-Portal",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
-      "category": "not_classified",
+      "category": "spider_seo_portal_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
-    },
-    {
-      "id": "TRTT-VOYAGE/TRTT-Spider-Web-Framework",
-      "name": "TRTT-Spider-Web-Framework",
-      "url": "https://github.com/TRTT-VOYAGE/TRTT-Spider-Web-Framework",
-      "category": "not_classified",
-      "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
@@ -537,6 +577,14 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "name": "TRTT-VOYAGE-ALL-BACK-UP",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "category": "backup_recovery_repository",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
       "name": "TRTT-VOYAGE-AMAZON",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
@@ -556,17 +604,41 @@
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
       "name": "TRTT-VOYAGE-APPS",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "category": "applications_workspace",
+      "hub": null,
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "name": "TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
       "category": "not_classified",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "name": "TRTT-VOYAGE-CODE-BACK-UP",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "name": "TRTT-VOYAGE-CODE-CENTER",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
       "name": "TRTT-VOYAGE-CRM",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-CRM",
-      "category": "not_classified",
+      "category": "crm_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
@@ -609,6 +681,46 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
       "name": "TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
@@ -620,9 +732,9 @@
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
       "name": "TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
-      "category": "not_classified",
+      "category": "news_bot_backup_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION",
@@ -644,9 +756,9 @@
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
       "name": "TRTT-VOYAGE-SOFTWEAR",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
-      "category": "not_classified",
+      "category": "software_project_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
@@ -665,12 +777,20 @@
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "name": "TRTT-VOYAGE-VOLT-OS",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "category": "not_classified",
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY"
+    },
+    {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
       "name": "TRTT-VOYAGE-WEBSITE",
       "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
-      "category": "not_classified",
+      "category": "website_workspace",
       "hub": null,
-      "classification": "NOT_CLASSIFIED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VoyageKit-",
@@ -723,530 +843,4628 @@
   ],
   "edges": [
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/ABU-TAHER",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/news-automation",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/potential-octo-computing-machine",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/Privacy-Ownership-Controls",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TheRules",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-ai-model-framework",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-deals-hub",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-EvidenceLedger",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-free-api-directory",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-free-programming-books-library",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-GitHub-Studio",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-google-search-console-insights",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-legacy",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-local-ai-model-runner",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-motherbox-survival",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-proofdesk",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Python-100",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-python-django-backend-framework",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-react-ui-component-library",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-schema-markup-generator",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-GitHub-Insights",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-Graph-Engine",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-Project-Directory",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-Spider-Web-Framework",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION",
-      "relationship": "public_portfolio_listing",
-      "dependency": false
-    },
-    {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
       "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "target": "TRTT-VOYAGE/TheRules",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "target": "TRTT-VOYAGE/TheRules",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "target": "TRTT-VOYAGE/TheRules",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTT-VoyageKit-",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "target": "TRTT-VOYAGE/TheRules",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/TRTTcontributions",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-AGENT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GRAPH-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-GITHUB-INSIGHTS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-FRAMEWORK",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-FRAMEWORK",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-FRAMEWORK",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-PROJECT-DIRECTORY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
       "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/ABU-TAHER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/news-automation",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/news-automation",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/news-automation",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/news-automation",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/news-automation",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/potential-octo-computing-machine",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/potential-octo-computing-machine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/potential-octo-computing-machine",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/potential-octo-computing-machine",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/potential-octo-computing-machine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "target": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
       "target": "TRTT-VOYAGE/TRTTVOYAGE",
       "relationship": "public_portfolio_listing",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-DEALS-HUB",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-DEALS-HUB",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-DEALS-HUB",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-DEALS-HUB",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-DEALS-HUB",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-EvidenceLedger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-api-directory",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-books-library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-GitHub-Studio",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TRTTVOYAGE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-google-search-console-insights",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTTVOYAGE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-legacy",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-legacy",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-legacy",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-legacy",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-legacy",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-motherbox-survival",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-proofdesk",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Python-100",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-schema-markup-generator",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/trtt-local-ai-model-runner",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAGE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTTVOYAGE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
       "target": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VoyageKit-",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VoyageKit-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VoyageKit-",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VoyageKit-",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VoyageKit-",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTcontributions",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/ABU-TAHER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTTVOYAGE",
+      "target": "TRTT-VOYAGE/TheRules",
+      "relationship": "public_portfolio_listing",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-LOOP-BOSS-WORKFLOW-ENGINE",
+      "target": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
       "relationship": "public_portfolio_listing",
       "dependency": false
     }
