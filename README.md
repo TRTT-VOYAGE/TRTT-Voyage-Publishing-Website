@@ -193,7 +193,7 @@ This repository contains multiple components. Read [AGENTS.md](./AGENTS.md) befo
 
 ## Vercel and deployment
 
-The official site `https://www.trttvoyage.com/` was checked on 27 November 2026 and resolves to `https://www.trttvoyage.com/`, serving the TRTT Voyage Blogger website. The main website domain is Blogger-managed; it is not expected to be attached to the Vercel team. The separate Vercel route the legacy Vercel route (not a canonical TRTT brand URL) was also checked and returned the TRTT VoyageHub Super App page. Vercel reports the latest production deployment as READY while the project-level live flag is false; treat deployment metadata and public route resolution as separate signals.
+The official site `https://www.trttvoyage.com/` was checked on 27 November 2026 and resolved to the TRTT Voyage Blogger website. The main website domain is Blogger-managed and is not expected to be attached to the Vercel team. A separate legacy Vercel route was also reported as resolving to the TRTT VoyageHub Super App page. Vercel deployment metadata and public route resolution are separate signals; neither alone proves that this repository's current production release is live.
 
 No deployment is performed by this documentation change. Production deployment, domain attachment, DNS, and security settings remain owner-approved operations.
 
@@ -278,7 +278,7 @@ Use this network index to move between verified public TRTT Voyage destinations.
 - [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 - [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
 - [WhatsApp](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) · [Telegram](https://t.me/trttnews24bd) · [Facebook](https://www.facebook.com/profile.php?id=61595319351601) · [CodePen](https://codepen.io/Abu-Taher-the-styleful) · [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
-- [Vercel project URL](the legacy Vercel project alias) — public availability not independently verified.
+- Legacy Vercel project alias: not published here; public availability is not independently verified.
 
 Cloudflare public destination URL is not listed yet.
 
@@ -293,7 +293,7 @@ This repository's public HTML build injects the shared TRTT owned-network naviga
 - [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
 - [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
 - [WhatsApp](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) · [Telegram](https://t.me/trttnews24bd) · [Facebook](https://www.facebook.com/profile.php?id=61595319351601) · [CodePen](https://codepen.io/Abu-Taher-the-styleful) · [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
-- [Vercel project URL](the legacy Vercel project alias) — public availability not independently verified.
+- Legacy Vercel project alias: not published here; public availability is not independently verified.
 
 Cloudflare public destination URL is not listed yet. Blogger snippet: [draft only](docs/navigation/BLOGGER-OWNED-NAVIGATION-SNIPPET.md).
 
