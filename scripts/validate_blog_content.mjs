@@ -4,7 +4,7 @@ const isHttpUrl = (value) => {
   if (typeof value !== "string") return false;
   try {
     const parsed = new URL(value);
-    return (parsed.protocol === "http:" || parsed.protocol === "https:") && parsed.hostname.length > 0;
+    return (parsed.protocol === "http:" || parsed.protocol === "https:") && parsed.hostname.length > 0 && !parsed.username && !parsed.password;
   } catch {
     return false;
   }
