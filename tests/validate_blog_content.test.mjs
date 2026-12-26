@@ -25,6 +25,14 @@ test("rejects non-HTTP and malformed URLs when optional links are supplied", () 
   }
 });
 
+test("rejects optional URLs containing embedded credentials", () => {
+  for (const url of ["https://user:pass@example.com/article", "http://token@example.com/image.png"]) {
+    const result = validateBlogPayload({posts:[{title:"Title",html:"body",date:"2026-12-08",marker:"1",category:"News",url}]});
+    assert.equal(result.valid, false, "credential-bearing URL must be rejected");
+    assert.ok(result.errors.some((error) => error.includes(".url")));
+  }
+});
+
 test("accepts valid absolute HTTP(S) URLs", () => {
   const result = validateBlogPayload({posts:[{title:"Title",html:"body",date:"2026-12-08",marker:"1",category:"News",url:"https://example.com/article",imageUrl:"http://example.com/image.png"}]});
   assert.equal(result.valid, true, result.errors.join("\n"));
